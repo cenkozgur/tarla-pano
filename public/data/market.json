@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:04:58.938Z",
+  "updatedAt": "2026-11-28T20:51:13.205Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Türkiye 22 bin 434 baş sığır aldı! Brezilya’nın Tocantins eyaletinde ihracat geliri ikiye katlandı",
+      "url": "https://www.tarimdanhaber.com/turkiye-22-bin-434-bas-sigir-aldi-brezilyanin-tocantins-eyaletinde-ihracat-geliri-ikiye-katlandi",
+      "source": "Tarımdan Haber",
+      "date": "2026-11-28",
+      "summary": "Brezilya’nın Tocantins eyaleti, 2026’nın ilk 10 ayında ihraç ettiği 41 bin 179 baş sığırın tamamını Türkiye ve Fas’a sattı. Türkiye, 37,28 milyon dolarlık alımla ilk sırada yer alırken, Fas’ın aldığı hayvan sayısı bir yılda sekiz katı aştı.",
+      "content": "Brezilya’nın Tocantins eyaleti, 2026’nın ilk 10 ayında ihraç ettiği 41 bin 179 baş sığırın tamamını Türkiye ve Fas’a sattı. Türkiye, 37,28 milyon dolarlık alımla ilk sırada yer alırken, Fas’ın aldığı hayvan sayısı bir yılda sekiz katı aştı."
+    },
     {
       "title": "Şenol Sunat’tan Tarımdan Haber’e erişim engeli tepkisi: “Çiftçinin sesini duyurma hakkına müdahale”",
       "url": "https://www.tarimdanhaber.com/senol-sunattan-tarimdan-habere-erisim-engeli-tepkisi-ciftcinin-sesini-duyurma-hakkina-mudahale",
@@ -93,14 +101,6 @@
       "date": "2026-11-26",
       "summary": "Mersin Taşucu Limanı’nda ithal besilik hayvan teslimatı sırasında yaşanan ve Tarımdan Haber’de gündeme gelen kriz, TBMM bütçe görüşmelerinde Bakan İbrahim Yumaklı’ya soruldu. Yumaklı, istemediği hayvanı almaya kimsenin zorlanmayacağını belirterek almak istemeyenlerin ödemelerinin pazartesi günü yapı",
       "content": "Mersin Taşucu Limanı’nda ithal besilik hayvan teslimatı sırasında yaşanan ve Tarımdan Haber’de gündeme gelen kriz, TBMM bütçe görüşmelerinde Bakan İbrahim Yumaklı’ya soruldu. Yumaklı, istemediği hayvanı almaya kimsenin zorlanmayacağını belirterek almak istemeyenlerin ödemelerinin pazartesi günü yapıldığını söyledi."
-    },
-    {
-      "title": "TARİŞ Pamuk Birliği’ne kayyum atandı: Yönetim Kurulu ve Genel Müdür vekilinin yetkileri askıya alındı",
-      "url": "https://www.tarimdanhaber.com/taris-pamuk-birligine-kayyum-atandi-yonetim-kurulu-ve-genel-mudur-vekilinin-yetkileri-askiya-alindi",
-      "source": "Tarımdan Haber",
-      "date": "2026-11-25",
-      "summary": "İzmir 5. Asliye Ticaret Mahkemesi, SS 131 Nolu Söke Pamuk ve Yağlı Tohumlar Tarım Satış Kooperatifi’nin şikayeti üzerine TARİŞ Pamuk Birliği’ne kayyım atanmasına karar verdi. Karar, yöneticiler hakkında zincirleme görevi kötüye kullanma suçlamasıyla açılan kamu davası ve teftiş-bilirkişi raporları s",
-      "content": "İzmir 5. Asliye Ticaret Mahkemesi, SS 131 Nolu Söke Pamuk ve Yağlı Tohumlar Tarım Satış Kooperatifi’nin şikayeti üzerine TARİŞ Pamuk Birliği’ne kayyım atanmasına karar verdi. Karar, yöneticiler hakkında zincirleme görevi kötüye kullanma suçlamasıyla açılan kamu davası ve teftiş-bilirkişi raporları sürecinde alındı."
     }
   ],
   "commoditiesByBorsa": {
@@ -309,16 +309,6 @@
   "errors": [
     "borsa 5ED10: fetch failed",
     "borsa 5KO10: fetch failed",
-    "borsa 5ES10: fetch failed",
-    "mazot ANKARA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ISTANBUL: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot IZMIR: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot KONYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ADANA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot BURSA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ANTALYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot SAMSUN: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot TEKIRDAG: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot CANAKKALE: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    "borsa 5ES10: fetch failed"
   ]
 }
