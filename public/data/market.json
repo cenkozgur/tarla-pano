@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:54:59.444Z",
+  "updatedAt": "2026-11-29T09:59:38.918Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Gürer’den canlı sığır ithalatı çıkışı: 500 bin baş besilik kotasına karşılık 9 ayda 599 bin baş ithalat",
+      "url": "https://www.tarimdanhaber.com/gurerden-canli-sigir-ithalati-cikisi-500-bin-bas-besilik-kotasina-karsilik-9-ayda-599-bin-bas-ithalat",
+      "source": "Tarımdan Haber",
+      "date": "2026-11-29",
+      "summary": "CHP Niğde Milletvekili Ömer Fethi Gürer, Bakanlığın 2026 için 500 bin baş besilik sığır kotası açıkladığını, yılın ilk dokuz ayında toplam canlı sığır ithalatının 599 bin 477 başa ulaştığını belirtti. Gürer, İskenderun’a getirilen Uruguay menşeli besilik sığırların sağlık durumu ve üreticiye teslimi",
+      "content": "CHP Niğde Milletvekili Ömer Fethi Gürer, Bakanlığın 2026 için 500 bin baş besilik sığır kotası açıkladığını, yılın ilk dokuz ayında toplam canlı sığır ithalatının 599 bin 477 başa ulaştığını belirtti. Gürer, İskenderun’a getirilen Uruguay menşeli besilik sığırların sağlık durumu ve üreticiye teslimiyle ilgili sorularının da yanıtsız kaldığını söyledi."
+    },
     {
       "title": "Türkiye 22 bin 434 baş sığır aldı! Brezilya’nın Tocantins eyaletinde ihracat geliri ikiye katlandı",
       "url": "https://www.tarimdanhaber.com/turkiye-22-bin-434-bas-sigir-aldi-brezilyanin-tocantins-eyaletinde-ihracat-geliri-ikiye-katlandi",
@@ -93,14 +101,6 @@
       "date": "2026-11-26",
       "summary": "Konya Şeker tarafından işletilen Kangal ve Soma termik santrallerinde üretimin durması üzerine işçiler Konya’da eylem yaptı. TES-İŞ Sivas Şube Başkanı Hakan Korkmaz, yaklaşık 950 kişinin mağdur olduğunu belirterek kış gelmeden santralin yeniden faaliyete geçmesini istedi.",
       "content": "Konya Şeker tarafından işletilen Kangal ve Soma termik santrallerinde üretimin durması üzerine işçiler Konya’da eylem yaptı. TES-İŞ Sivas Şube Başkanı Hakan Korkmaz, yaklaşık 950 kişinin mağdur olduğunu belirterek kış gelmeden santralin yeniden faaliyete geçmesini istedi."
-    },
-    {
-      "title": "Mersin Limanı’ndaki ithal hayvan tepkisine Bakan Yumaklı’dan yanıt: \"Almak istemeyenlerin parasını ödedik\"",
-      "url": "https://www.tarimdanhaber.com/mersin-limanindaki-ithal-hayvan-tepkisine-bakan-yumaklidan-yanit-almak-istemeyenlerin-parasini-odedik",
-      "source": "Tarımdan Haber",
-      "date": "2026-11-26",
-      "summary": "Mersin Taşucu Limanı’nda ithal besilik hayvan teslimatı sırasında yaşanan ve Tarımdan Haber’de gündeme gelen kriz, TBMM bütçe görüşmelerinde Bakan İbrahim Yumaklı’ya soruldu. Yumaklı, istemediği hayvanı almaya kimsenin zorlanmayacağını belirterek almak istemeyenlerin ödemelerinin pazartesi günü yapı",
-      "content": "Mersin Taşucu Limanı’nda ithal besilik hayvan teslimatı sırasında yaşanan ve Tarımdan Haber’de gündeme gelen kriz, TBMM bütçe görüşmelerinde Bakan İbrahim Yumaklı’ya soruldu. Yumaklı, istemediği hayvanı almaya kimsenin zorlanmayacağını belirterek almak istemeyenlerin ödemelerinin pazartesi günü yapıldığını söyledi."
     }
   ],
   "commoditiesByBorsa": {
@@ -309,16 +309,6 @@
   "errors": [
     "borsa 5ED10: fetch failed",
     "borsa 5KO10: fetch failed",
-    "borsa 5ES10: fetch failed",
-    "mazot ANKARA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ISTANBUL: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot IZMIR: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot KONYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ADANA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot BURSA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ANTALYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot SAMSUN: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot TEKIRDAG: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot CANAKKALE: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    "borsa 5ES10: fetch failed"
   ]
 }
