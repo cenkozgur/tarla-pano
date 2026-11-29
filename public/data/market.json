@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:59:38.918Z",
+  "updatedAt": "2026-11-29T18:35:18.610Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Tarımdan Haber’in eski X hesabına neden erişim engeli getirildi?",
+      "url": "https://www.tarimdanhaber.com/tarimdan-haberin-eski-x-hesabina-neden-erisim-engeli-getirildi",
+      "source": "Tarımdan Haber",
+      "date": "2026-11-29",
+      "summary": "Tarımdan Haber Genel Yayın Yönetmeni Sadettin İnan, sitenin önceki X hesabının tamamına erişim engeli getiren kararın kamu vicdanını yaraladığını ve halkın haber alma özgürlüğüne ölçüsüz bir müdahale olduğunu söyledi. İnan, kararda listelenen altı paylaşıma ayrı ayrı müdahalenin neden yetersiz görül",
+      "content": "Tarımdan Haber Genel Yayın Yönetmeni Sadettin İnan, sitenin önceki X hesabının tamamına erişim engeli getiren kararın kamu vicdanını yaraladığını ve halkın haber alma özgürlüğüne ölçüsüz bir müdahale olduğunu söyledi. İnan, kararda listelenen altı paylaşıma ayrı ayrı müdahalenin neden yetersiz görüldüğünün somut biçimde açıklanmadığını belirtti."
+    },
     {
       "title": "Gürer’den canlı sığır ithalatı çıkışı: 500 bin baş besilik kotasına karşılık 9 ayda 599 bin baş ithalat",
       "url": "https://www.tarimdanhaber.com/gurerden-canli-sigir-ithalati-cikisi-500-bin-bas-besilik-kotasina-karsilik-9-ayda-599-bin-bas-ithalat",
@@ -93,14 +101,6 @@
       "date": "2026-11-27",
       "summary": "Miras kalan tarlanın tamamını satmak için bütün maliklerin onayı gerekiyor. Kendi hissesini satmak isteyen mirasçı için ise cevap tapudaki mülkiyet türüne bağlı. Paylı mülkiyette hissenin devri mümkünken, elbirliği mülkiyetinde miras payının devri farklı sonuçlar doğuruyor.",
       "content": "Miras kalan tarlanın tamamını satmak için bütün maliklerin onayı gerekiyor. Kendi hissesini satmak isteyen mirasçı için ise cevap tapudaki mülkiyet türüne bağlı. Paylı mülkiyette hissenin devri mümkünken, elbirliği mülkiyetinde miras payının devri farklı sonuçlar doğuruyor."
-    },
-    {
-      "title": "Soma ve Kangal’dan gelen işçiler Konya’da eylem yaptı: \"950 kişi mağdur, geleceğimizi savunmak için buradayız\"",
-      "url": "https://www.tarimdanhaber.com/soma-ve-kangaldan-gelen-isciler-konyada-eylem-yapti-950-kisi-magdur-gelecegimizi-savunmak-icin-buradayiz",
-      "source": "Tarımdan Haber",
-      "date": "2026-11-26",
-      "summary": "Konya Şeker tarafından işletilen Kangal ve Soma termik santrallerinde üretimin durması üzerine işçiler Konya’da eylem yaptı. TES-İŞ Sivas Şube Başkanı Hakan Korkmaz, yaklaşık 950 kişinin mağdur olduğunu belirterek kış gelmeden santralin yeniden faaliyete geçmesini istedi.",
-      "content": "Konya Şeker tarafından işletilen Kangal ve Soma termik santrallerinde üretimin durması üzerine işçiler Konya’da eylem yaptı. TES-İŞ Sivas Şube Başkanı Hakan Korkmaz, yaklaşık 950 kişinin mağdur olduğunu belirterek kış gelmeden santralin yeniden faaliyete geçmesini istedi."
     }
   ],
   "commoditiesByBorsa": {
