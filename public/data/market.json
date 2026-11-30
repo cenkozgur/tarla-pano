@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-11-30T00:49:57.062Z",
+  "updatedAt": "2026-11-30T09:05:45.312Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
       "buy": 50.81,
-      "sell": 50.81,
-      "change": 0.08
+      "sell": 50.82,
+      "change": 0.09
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.53,
-      "sell": 55.59,
-      "change": -0.01
+      "buy": 55.52,
+      "sell": 55.52,
+      "change": -0.09
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5998.63,
-      "sell": 5999.61,
-      "change": 0.58
+      "buy": 5970.57,
+      "sell": 5971.55,
+      "change": 0.11
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 10017,
-      "sell": 10232,
-      "change": 2.1
+      "buy": 9875,
+      "sell": 10116,
+      "change": 0.94
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 41053,
-      "sell": 41361,
-      "change": 2.1
+      "buy": 40471,
+      "sell": 40892,
+      "change": 0.95
     }
   ],
   "news": [
+    {
+      "title": "Hububatta fiyat makası açıldı! Ekmeklik buğday yükseldi, çavdarda düşüş yüzde 5’e yaklaştı",
+      "url": "https://www.tarimdanhaber.com/hububatta-fiyat-makasi-acildi-ekmeklik-bugday-yukseldi-cavdarda-dusus-yuzde-5e-yaklasti",
+      "source": "Tarımdan Haber",
+      "date": "2026-11-30",
+      "summary": "Dikkat! Bu haber kamu düzenini bozabilir! Tarımdan Haber’in X hesabına “kamu düzeni” gerekçesiyle erişim engeli getirildi. O hesapta ne mi paylaşıyorduk? İşte böyle haberler. Ticaret borsalarında ekmeklik buğday yükseldi, çavdarın tonu 755 TL geriledi, mısır 14 bin TL’nin altına indi. İşte günlük, h",
+      "content": "Dikkat! Bu haber kamu düzenini bozabilir! Tarımdan Haber’in X hesabına “kamu düzeni” gerekçesiyle erişim engeli getirildi. O hesapta ne mi paylaşıyorduk? İşte böyle haberler. Ticaret borsalarında ekmeklik buğday yükseldi, çavdarın tonu 755 TL geriledi, mısır 14 bin TL’nin altına indi. İşte günlük, haftalık ve aylık hububat fiyatları."
+    },
     {
       "title": "Tarımdan Haber’in eski X hesabına neden erişim engeli getirildi?",
       "url": "https://www.tarimdanhaber.com/tarimdan-haberin-eski-x-hesabina-neden-erisim-engeli-getirildi",
@@ -93,14 +101,6 @@
       "date": "2026-11-27",
       "summary": "İspanyol NT Sensors’ın geliştirdiği Imacimus Multi ION, toprak örneğinden hazırlanan sıvıda yedi farklı iyonu ve pH’ı aynı anda ölçebiliyor. Gübreleme öncesi ve sonrası ya da hasadın iki farklı döneminde alınan örnekler karşılaştırılarak topraktaki değişim izlenebiliyor.",
       "content": "İspanyol NT Sensors’ın geliştirdiği Imacimus Multi ION, toprak örneğinden hazırlanan sıvıda yedi farklı iyonu ve pH’ı aynı anda ölçebiliyor. Gübreleme öncesi ve sonrası ya da hasadın iki farklı döneminde alınan örnekler karşılaştırılarak topraktaki değişim izlenebiliyor."
-    },
-    {
-      "title": "Kardeşim tarlayı satmak istemiyor! Miras kalan tarlada kendi hissemi satabilir miyim?",
-      "url": "https://www.tarimdanhaber.com/kardesim-tarlayi-satmak-istemiyor-miras-kalan-tarlada-kendi-hissemi-satabilir-miyim",
-      "source": "Tarımdan Haber",
-      "date": "2026-11-27",
-      "summary": "Miras kalan tarlanın tamamını satmak için bütün maliklerin onayı gerekiyor. Kendi hissesini satmak isteyen mirasçı için ise cevap tapudaki mülkiyet türüne bağlı. Paylı mülkiyette hissenin devri mümkünken, elbirliği mülkiyetinde miras payının devri farklı sonuçlar doğuruyor.",
-      "content": "Miras kalan tarlanın tamamını satmak için bütün maliklerin onayı gerekiyor. Kendi hissesini satmak isteyen mirasçı için ise cevap tapudaki mülkiyet türüne bağlı. Paylı mülkiyette hissenin devri mümkünken, elbirliği mülkiyetinde miras payının devri farklı sonuçlar doğuruyor."
     }
   ],
   "commoditiesByBorsa": {
