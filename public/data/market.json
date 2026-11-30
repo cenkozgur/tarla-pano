@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-11-30T09:05:45.312Z",
+  "updatedAt": "2026-11-30T22:37:34.064Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
       "buy": 50.81,
-      "sell": 50.82,
-      "change": 0.09
+      "sell": 50.85,
+      "change": 0.07
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.52,
-      "sell": 55.52,
-      "change": -0.09
+      "buy": 55.34,
+      "sell": 55.42,
+      "change": 0.08
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5970.57,
-      "sell": 5971.55,
-      "change": 0.11
+      "buy": 5927.94,
+      "sell": 5928.79,
+      "change": 0.1
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9875,
-      "sell": 10116,
-      "change": 0.94
+      "buy": 9812,
+      "sell": 10018,
+      "change": 0.15
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40471,
-      "sell": 40892,
-      "change": 0.95
+      "buy": 40150,
+      "sell": 40680,
+      "change": 0.15
     }
   ],
   "news": [
+    {
+      "title": "TMO arpa satışı 2026 Aralık: Arpa kaçtan satılıyor, nasıl alınır, gerekli evraklar neler?",
+      "url": "https://www.tarimdanhaber.com/tmo-arpa-satisi-2026-aralik-arpa-kactan-satiliyor-nasil-alinir-gerekli-evraklar-neler",
+      "source": "Tarımdan Haber",
+      "date": "2026-11-30",
+      "summary": "Toprak Mahsulleri Ofisi (TMO), Aralık 2026 dönemine ilişkin arpa satış esaslarını, fiyat tarifesini, takvimini ve stok listesini duyurdu. Satışlar 1 Aralık 2026 itibarıyla 1 aylık fiili tüketim esasına göre başlatılırken, hem üreticinin hem yem sanayinin en çok merak ettiği sorular tek tek yanıtland",
+      "content": "Toprak Mahsulleri Ofisi (TMO), Aralık 2026 dönemine ilişkin arpa satış esaslarını, fiyat tarifesini, takvimini ve stok listesini duyurdu. Satışlar 1 Aralık 2026 itibarıyla 1 aylık fiili tüketim esasına göre başlatılırken, hem üreticinin hem yem sanayinin en çok merak ettiği sorular tek tek yanıtlandı."
+    },
     {
       "title": "Hububatta fiyat makası açıldı! Ekmeklik buğday yükseldi, çavdarda düşüş yüzde 5’e yaklaştı",
       "url": "https://www.tarimdanhaber.com/hububatta-fiyat-makasi-acildi-ekmeklik-bugday-yukseldi-cavdarda-dusus-yuzde-5e-yaklasti",
@@ -93,14 +101,6 @@
       "date": "2026-11-27",
       "summary": "TÜRKYED Genel Başkanı Nihat Çelik, yavru atan hayvanlar için desteğin büyükbaşta 20 bin TL’ye, küçükbaşta 4 bin TL’ye yükseltildiğini açıkladı. Desteğin kapsamının da genişletildiğini belirten Çelik, yetiştiricilere vakaları gecikmeden il veya ilçe tarım ve orman müdürlüklerine bildirme çağrısı yapt",
       "content": "TÜRKYED Genel Başkanı Nihat Çelik, yavru atan hayvanlar için desteğin büyükbaşta 20 bin TL’ye, küçükbaşta 4 bin TL’ye yükseltildiğini açıkladı. Desteğin kapsamının da genişletildiğini belirten Çelik, yetiştiricilere vakaları gecikmeden il veya ilçe tarım ve orman müdürlüklerine bildirme çağrısı yaptı."
-    },
-    {
-      "title": "Gübre atıldı, toprakta ne değişti? Bu cihaz 7 iyonu ve pH’ı aynı anda ölçüyor",
-      "url": "https://www.tarimdanhaber.com/gubre-atildi-toprakta-ne-degisti-bu-cihaz-7-iyonu-ve-phi-ayni-anda-olcuyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-11-27",
-      "summary": "İspanyol NT Sensors’ın geliştirdiği Imacimus Multi ION, toprak örneğinden hazırlanan sıvıda yedi farklı iyonu ve pH’ı aynı anda ölçebiliyor. Gübreleme öncesi ve sonrası ya da hasadın iki farklı döneminde alınan örnekler karşılaştırılarak topraktaki değişim izlenebiliyor.",
-      "content": "İspanyol NT Sensors’ın geliştirdiği Imacimus Multi ION, toprak örneğinden hazırlanan sıvıda yedi farklı iyonu ve pH’ı aynı anda ölçebiliyor. Gübreleme öncesi ve sonrası ya da hasadın iki farklı döneminde alınan örnekler karşılaştırılarak topraktaki değişim izlenebiliyor."
     }
   ],
   "commoditiesByBorsa": {
@@ -254,24 +254,24 @@
     }
   ],
   "dieselByCity": {
-    "ANKARA": 85.7,
-    "ISTANBUL": 84.55,
-    "IZMIR": 86,
-    "KONYA": 86.9,
-    "ADANA": 86.6,
-    "BURSA": 85.6,
-    "ANTALYA": 87.1,
-    "SAMSUN": 86.3,
-    "TEKIRDAG": 85.5,
-    "CANAKKALE": 86.4
+    "ANKARA": 89.3,
+    "ISTANBUL": 88.15,
+    "IZMIR": 89.6,
+    "KONYA": 90.5,
+    "ADANA": 90.2,
+    "BURSA": 89.2,
+    "ANTALYA": 90.7,
+    "SAMSUN": 89.9,
+    "TEKIRDAG": 89.1,
+    "CANAKKALE": 90
   },
   "inputs": [
     {
       "key": "motorin",
       "name": "Motorin (mazot)",
       "unit": "₺/lt",
-      "price": 86.4,
-      "change": 0,
+      "price": 90,
+      "change": 4.17,
       "source": "CANAKKALE ort."
     },
     {
