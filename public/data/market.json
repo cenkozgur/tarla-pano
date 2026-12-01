@@ -1,43 +1,59 @@
 {
-  "updatedAt": "2026-11-30T22:37:34.064Z",
+  "updatedAt": "2026-12-01T11:12:57.660Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 50.81,
-      "sell": 50.85,
-      "change": 0.07
+      "buy": 50.83,
+      "sell": 50.84,
+      "change": 0.08
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.34,
-      "sell": 55.42,
-      "change": 0.08
+      "buy": 55.56,
+      "sell": 55.56,
+      "change": 0.4
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5927.94,
-      "sell": 5928.79,
-      "change": 0.1
+      "buy": 5981.96,
+      "sell": 5982.79,
+      "change": 1.01
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9812,
-      "sell": 10018,
-      "change": 0.15
+      "buy": 9890,
+      "sell": 10051,
+      "change": 0.48
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40150,
-      "sell": 40680,
-      "change": 0.15
+      "buy": 40470,
+      "sell": 40814,
+      "change": 0.48
     }
   ],
   "news": [
+    {
+      "title": "Tarım Bakanı’nın fidan dikimi ve Tarımdan Haber’e erişim engeli: Bir saksı hikayesi",
+      "url": "https://www.tarimdanhaber.com/tarim-bakaninin-fidan-dikimi-ve-tarimdan-habere-erisim-engeli-bir-saksi-hikayesi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-01",
+      "summary": "Tarımdan Haber’in X hesabına getirilen erişim engeline gerekçe gösterilen paylaşımlardan biri de Tarım ve Orman Bakanı İbrahim Yumaklı’nın Aydın’daki fidan dikimi görüntüleriydi. Kamu düzeni ve milli güvenlik gerekçeli erişim engeli kararını, bu kez bir incir üreticisi üzerinden hikayeleştirdik.",
+      "content": "Tarımdan Haber’in X hesabına getirilen erişim engeline gerekçe gösterilen paylaşımlardan biri de Tarım ve Orman Bakanı İbrahim Yumaklı’nın Aydın’daki fidan dikimi görüntüleriydi. Kamu düzeni ve milli güvenlik gerekçeli erişim engeli kararını, bu kez bir incir üreticisi üzerinden hikayeleştirdik."
+    },
+    {
+      "title": "ABD’de çiftçiye 8 milyar dolarlık yakıt desteği! Ürün ürün ödeme tutarları açıklandı",
+      "url": "https://www.tarimdanhaber.com/abdde-ciftciye-8-milyar-dolarlik-yakit-destegi-urun-urun-odeme-tutarlari-aciklandi",
+      "source": "Tarımdan Haber",
+      "date": "2026-11-30",
+      "summary": "ABD Tarım Bakanlığı (USDA), artan yakıt maliyetleri ve piyasalardaki aksaklıklar nedeniyle çiftçilere yönelik 8 milyar dolara kadar kaynak ayrılması öngörülen Hasat Yakıtı Yardım Programı kapsamında ürün bazlı ödeme tutarlarını açıkladı. Tarım Politikaları Uzmanı Ergin Kahveci’nin paylaştığı veriler",
+      "content": "ABD Tarım Bakanlığı (USDA), artan yakıt maliyetleri ve piyasalardaki aksaklıklar nedeniyle çiftçilere yönelik 8 milyar dolara kadar kaynak ayrılması öngörülen Hasat Yakıtı Yardım Programı kapsamında ürün bazlı ödeme tutarlarını açıkladı. Tarım Politikaları Uzmanı Ergin Kahveci’nin paylaştığı verilere göre en yüksek destek pirince, en düşük destek ise buğdaya verilecek."
+    },
     {
       "title": "TMO arpa satışı 2026 Aralık: Arpa kaçtan satılıyor, nasıl alınır, gerekli evraklar neler?",
       "url": "https://www.tarimdanhaber.com/tmo-arpa-satisi-2026-aralik-arpa-kactan-satiliyor-nasil-alinir-gerekli-evraklar-neler",
@@ -85,22 +101,6 @@
       "date": "2026-11-27",
       "summary": "İYİ Parti Genel Başkan Yardımcısı ve Manisa Milletvekili Şenol Sunat, Tarımdan Haber’in X hesabına getirilen erişim engelini kınadı. Kararın çiftçinin sesini duyurma ve kamuoyunun haber alma hakkına müdahale olduğunu belirten Sunat, kararın ivedilikle gözden geçirilmesini istedi.",
       "content": "İYİ Parti Genel Başkan Yardımcısı ve Manisa Milletvekili Şenol Sunat, Tarımdan Haber’in X hesabına getirilen erişim engelini kınadı. Kararın çiftçinin sesini duyurma ve kamuoyunun haber alma hakkına müdahale olduğunu belirten Sunat, kararın ivedilikle gözden geçirilmesini istedi."
-    },
-    {
-      "title": "Tarımdan Haber’in X hesabına getirilen erişim engeli Meclis gündeminde!",
-      "url": "https://www.tarimdanhaber.com/tarimdan-haberin-x-hesabina-getirilen-erisim-engeli-meclis-gundeminde",
-      "source": "Tarımdan Haber",
-      "date": "2026-11-27",
-      "summary": "DEVA Partisi Genel Başkan Yardımcısı ve Mersin Milletvekili Mehmet Emin Ekmen, TBMM Genel Kurulu'nda yaptığı konuşmada Tarımdan Haber’in X (Twitter) hesabına Siber Güvenlik Başkanlığı başvurusuyla getirilen erişim engeline tepki gösterdi. Engellemeye gerekçe gösterilen haberleri tek tek sıralayan Ek",
-      "content": "DEVA Partisi Genel Başkan Yardımcısı ve Mersin Milletvekili Mehmet Emin Ekmen, TBMM Genel Kurulu'nda yaptığı konuşmada Tarımdan Haber’in X (Twitter) hesabına Siber Güvenlik Başkanlığı başvurusuyla getirilen erişim engeline tepki gösterdi. Engellemeye gerekçe gösterilen haberleri tek tek sıralayan Ekmen, \"Allah aşkına, bunlar nasıl bir ulusal güvenlik sorunu yaratmış olabilir?\" diye sordu."
-    },
-    {
-      "title": "Hayvanı yavru atan yetiştirici dikkat! Sebebi ne olursa olsun destek alınabilecek",
-      "url": "https://www.tarimdanhaber.com/hayvani-yavru-atan-yetistirici-dikkat-sebebi-ne-olursa-olsun-destek-alinabilecek",
-      "source": "Tarımdan Haber",
-      "date": "2026-11-27",
-      "summary": "TÜRKYED Genel Başkanı Nihat Çelik, yavru atan hayvanlar için desteğin büyükbaşta 20 bin TL’ye, küçükbaşta 4 bin TL’ye yükseltildiğini açıkladı. Desteğin kapsamının da genişletildiğini belirten Çelik, yetiştiricilere vakaları gecikmeden il veya ilçe tarım ve orman müdürlüklerine bildirme çağrısı yapt",
-      "content": "TÜRKYED Genel Başkanı Nihat Çelik, yavru atan hayvanlar için desteğin büyükbaşta 20 bin TL’ye, küçükbaşta 4 bin TL’ye yükseltildiğini açıkladı. Desteğin kapsamının da genişletildiğini belirten Çelik, yetiştiricilere vakaları gecikmeden il veya ilçe tarım ve orman müdürlüklerine bildirme çağrısı yaptı."
     }
   ],
   "commoditiesByBorsa": {
@@ -271,7 +271,7 @@
       "name": "Motorin (mazot)",
       "unit": "₺/lt",
       "price": 90,
-      "change": 4.17,
+      "change": 0,
       "source": "CANAKKALE ort."
     },
     {
