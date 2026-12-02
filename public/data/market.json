@@ -1,43 +1,67 @@
 {
-  "updatedAt": "2026-12-01T11:12:57.660Z",
+  "updatedAt": "2026-12-02T09:01:50.782Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 50.83,
-      "sell": 50.84,
-      "change": 0.08
+      "buy": 50.86,
+      "sell": 50.87,
+      "change": 0.06
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.56,
-      "sell": 55.56,
-      "change": 0.4
+      "buy": 55.28,
+      "sell": 55.29,
+      "change": 0.07
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5981.96,
-      "sell": 5982.79,
-      "change": 1.01
+      "buy": 5927.48,
+      "sell": 5928.41,
+      "change": 0.48
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9890,
-      "sell": 10051,
-      "change": 0.48
+      "buy": 9840,
+      "sell": 9941,
+      "change": -0.41
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40470,
-      "sell": 40814,
-      "change": 0.48
+      "buy": 40267,
+      "sell": 40611,
+      "change": 0.2
     }
   ],
   "news": [
+    {
+      "title": "Gürer’den Tarımdan Haber’in X hesabına erişim engeli tepkisi: Soru önergeleri de mi yasaklanacak?",
+      "url": "https://www.tarimdanhaber.com/gurerden-tarimdan-haberin-x-hesabina-erisim-engeli-tepkisi-soru-onergeleri-de-mi-yasaklanacak",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-02",
+      "summary": "CHP Niğde Milletvekili Ömer Fethi Gürer, Meclis’te düzenlediği basın toplantısında Tarımdan Haber’in X hesabına getirilen erişim engeline tepki gösterdi. Sahte gübre konusunda verdiği soru önergesinin Bakan tarafından yanıtlandığını ve konuyla ilgili yargıya intikal eden olayların bulunduğunu hatırl",
+      "content": "CHP Niğde Milletvekili Ömer Fethi Gürer, Meclis’te düzenlediği basın toplantısında Tarımdan Haber’in X hesabına getirilen erişim engeline tepki gösterdi. Sahte gübre konusunda verdiği soru önergesinin Bakan tarafından yanıtlandığını ve konuyla ilgili yargıya intikal eden olayların bulunduğunu hatırlatan Gürer, erişim engeli kararını “akıl tutulması” olarak değerlendirdi."
+    },
+    {
+      "title": "Miras kalan tarlası olanlar dikkat! Anayasa Mahkemesi paylı mülkiyete geçişte Bakanlık izni şartını kaldırdı",
+      "url": "https://www.tarimdanhaber.com/miras-kalan-tarlasi-olanlar-dikkat-anayasa-mahkemesi-payli-mulkiyete-geciste-bakanlik-izni-sartini-kaldirdi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-01",
+      "summary": "Anayasa Mahkemesi, miras kalan tarım arazilerinde elbirliği mülkiyetinden paylı mülkiyete geçişi Tarım ve Orman Bakanlığının iznine bağlayan düzenlemeyi oy birliğiyle iptal etti. Bakanlığa sınırları belirlenmemiş yetki tanındığına dikkat çeken Yüksek Mahkeme, mülkiyet hakkına ölçüsüz sınırlama getir",
+      "content": "Anayasa Mahkemesi, miras kalan tarım arazilerinde elbirliği mülkiyetinden paylı mülkiyete geçişi Tarım ve Orman Bakanlığının iznine bağlayan düzenlemeyi oy birliğiyle iptal etti. Bakanlığa sınırları belirlenmemiş yetki tanındığına dikkat çeken Yüksek Mahkeme, mülkiyet hakkına ölçüsüz sınırlama getirildiğine hükmetti. Peki, Resmi Gazete’de yayımlanan karar mirasçıların tapu işlemlerini nasıl etkileyecek?"
+    },
+    {
+      "title": "Dünya tohumculuğunun gözü Antalya’da! Türkiye tohum ticaretinde yeni bir dönemin kapısını aralıyor",
+      "url": "https://www.tarimdanhaber.com/dunya-tohumculugunun-gozu-antalyada-turkiye-tohum-ticaretinde-yeni-bir-donemin-kapisini-araliyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-01",
+      "summary": "Türkiye’nin ilk kez ev sahipliği yaptığı Asya Tohumculuk Kongresi, Antalya’da başladı. 45 ülke ve bölgeden yaklaşık 1700 katılımcının katıldığı kongrede, Türkiye’nin küresel tohumculuk sektöründeki hedefleri masaya yatırıldı. Bakan Yumaklı, 80 milyon liralık faiz indirimli kredi limitinin artırılaca",
+      "content": "Türkiye’nin ilk kez ev sahipliği yaptığı Asya Tohumculuk Kongresi, Antalya’da başladı. 45 ülke ve bölgeden yaklaşık 1700 katılımcının katıldığı kongrede, Türkiye’nin küresel tohumculuk sektöründeki hedefleri masaya yatırıldı. Bakan Yumaklı, 80 milyon liralık faiz indirimli kredi limitinin artırılacağını açıklarken, sektör temsilcileri Asya-Pasifik ülkeleriyle klasik alıcı-satıcı ilişkisinin ötesine geçilmesi çağrısında bulundu."
+    },
     {
       "title": "Tarım Bakanı’nın fidan dikimi ve Tarımdan Haber’e erişim engeli: Bir saksı hikayesi",
       "url": "https://www.tarimdanhaber.com/tarim-bakaninin-fidan-dikimi-ve-tarimdan-habere-erisim-engeli-bir-saksi-hikayesi",
@@ -77,30 +101,6 @@
       "date": "2026-11-29",
       "summary": "Tarımdan Haber Genel Yayın Yönetmeni Sadettin İnan, sitenin önceki X hesabının tamamına erişim engeli getiren kararın kamu vicdanını yaraladığını ve halkın haber alma özgürlüğüne ölçüsüz bir müdahale olduğunu söyledi. İnan, kararda listelenen altı paylaşıma ayrı ayrı müdahalenin neden yetersiz görül",
       "content": "Tarımdan Haber Genel Yayın Yönetmeni Sadettin İnan, sitenin önceki X hesabının tamamına erişim engeli getiren kararın kamu vicdanını yaraladığını ve halkın haber alma özgürlüğüne ölçüsüz bir müdahale olduğunu söyledi. İnan, kararda listelenen altı paylaşıma ayrı ayrı müdahalenin neden yetersiz görüldüğünün somut biçimde açıklanmadığını belirtti."
-    },
-    {
-      "title": "Gürer’den canlı sığır ithalatı çıkışı: 500 bin baş besilik kotasına karşılık 9 ayda 599 bin baş ithalat",
-      "url": "https://www.tarimdanhaber.com/gurerden-canli-sigir-ithalati-cikisi-500-bin-bas-besilik-kotasina-karsilik-9-ayda-599-bin-bas-ithalat",
-      "source": "Tarımdan Haber",
-      "date": "2026-11-29",
-      "summary": "CHP Niğde Milletvekili Ömer Fethi Gürer, Bakanlığın 2026 için 500 bin baş besilik sığır kotası açıkladığını, yılın ilk dokuz ayında toplam canlı sığır ithalatının 599 bin 477 başa ulaştığını belirtti. Gürer, İskenderun’a getirilen Uruguay menşeli besilik sığırların sağlık durumu ve üreticiye teslimi",
-      "content": "CHP Niğde Milletvekili Ömer Fethi Gürer, Bakanlığın 2026 için 500 bin baş besilik sığır kotası açıkladığını, yılın ilk dokuz ayında toplam canlı sığır ithalatının 599 bin 477 başa ulaştığını belirtti. Gürer, İskenderun’a getirilen Uruguay menşeli besilik sığırların sağlık durumu ve üreticiye teslimiyle ilgili sorularının da yanıtsız kaldığını söyledi."
-    },
-    {
-      "title": "Türkiye 22 bin 434 baş sığır aldı! Brezilya’nın Tocantins eyaletinde ihracat geliri ikiye katlandı",
-      "url": "https://www.tarimdanhaber.com/turkiye-22-bin-434-bas-sigir-aldi-brezilyanin-tocantins-eyaletinde-ihracat-geliri-ikiye-katlandi",
-      "source": "Tarımdan Haber",
-      "date": "2026-11-28",
-      "summary": "Brezilya’nın Tocantins eyaleti, 2026’nın ilk 10 ayında ihraç ettiği 41 bin 179 baş sığırın tamamını Türkiye ve Fas’a sattı. Türkiye, 37,28 milyon dolarlık alımla ilk sırada yer alırken, Fas’ın aldığı hayvan sayısı bir yılda sekiz katı aştı.",
-      "content": "Brezilya’nın Tocantins eyaleti, 2026’nın ilk 10 ayında ihraç ettiği 41 bin 179 baş sığırın tamamını Türkiye ve Fas’a sattı. Türkiye, 37,28 milyon dolarlık alımla ilk sırada yer alırken, Fas’ın aldığı hayvan sayısı bir yılda sekiz katı aştı."
-    },
-    {
-      "title": "Şenol Sunat’tan Tarımdan Haber’e erişim engeli tepkisi: “Çiftçinin sesini duyurma hakkına müdahale”",
-      "url": "https://www.tarimdanhaber.com/senol-sunattan-tarimdan-habere-erisim-engeli-tepkisi-ciftcinin-sesini-duyurma-hakkina-mudahale",
-      "source": "Tarımdan Haber",
-      "date": "2026-11-27",
-      "summary": "İYİ Parti Genel Başkan Yardımcısı ve Manisa Milletvekili Şenol Sunat, Tarımdan Haber’in X hesabına getirilen erişim engelini kınadı. Kararın çiftçinin sesini duyurma ve kamuoyunun haber alma hakkına müdahale olduğunu belirten Sunat, kararın ivedilikle gözden geçirilmesini istedi.",
-      "content": "İYİ Parti Genel Başkan Yardımcısı ve Manisa Milletvekili Şenol Sunat, Tarımdan Haber’in X hesabına getirilen erişim engelini kınadı. Kararın çiftçinin sesini duyurma ve kamuoyunun haber alma hakkına müdahale olduğunu belirten Sunat, kararın ivedilikle gözden geçirilmesini istedi."
     }
   ],
   "commoditiesByBorsa": {
