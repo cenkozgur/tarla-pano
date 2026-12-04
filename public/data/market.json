@@ -1,43 +1,67 @@
 {
-  "updatedAt": "2026-12-03T11:15:03.125Z",
+  "updatedAt": "2026-12-04T07:18:52.690Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 50.86,
-      "sell": 50.87,
-      "change": 0.06
+      "buy": 50.99,
+      "sell": 51,
+      "change": 0.23
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.28,
-      "sell": 55.29,
-      "change": 0.07
+      "buy": 55.14,
+      "sell": 55.14,
+      "change": -0.04
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5927.48,
-      "sell": 5928.41,
-      "change": 0.48
+      "buy": 5967.48,
+      "sell": 5968.46,
+      "change": -2.52
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9840,
-      "sell": 9941,
-      "change": -0.41
+      "buy": 9818,
+      "sell": 9958,
+      "change": -2.08
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40267,
-      "sell": 40611,
-      "change": 0.2
+      "buy": 40176,
+      "sell": 40589,
+      "change": -2.09
     }
   ],
   "news": [
+    {
+      "title": "İsviçre tarımda bilgiye Türkiye’nin 107 katı oranında kaynak ayırıyor!",
+      "url": "https://www.tarimdanhaber.com/isvicre-tarimda-bilgiye-turkiyenin-107-kati-oraninda-kaynak-ayiriyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-04",
+      "summary": "Tarım Politikaları Uzmanı Ergin Kahveci, OECD verileri üzerinden Türkiye’nin tarımsal bilgi ve inovasyon yatırımlarındaki çarpıcı tabloyu ortaya koydu. Tarımsal üretim değerine oranla bilgi ve inovasyona ayrılan kaynak İsviçre’de yüzde 3,96, Türkiye’de ise yüzde 0,0369 seviyesinde kaldı. Türkiye, bu",
+      "content": "Tarım Politikaları Uzmanı Ergin Kahveci, OECD verileri üzerinden Türkiye’nin tarımsal bilgi ve inovasyon yatırımlarındaki çarpıcı tabloyu ortaya koydu. Tarımsal üretim değerine oranla bilgi ve inovasyona ayrılan kaynak İsviçre’de yüzde 3,96, Türkiye’de ise yüzde 0,0369 seviyesinde kaldı. Türkiye, bu alanda 29 ekonomi arasında sondan ikinci sırada yer aldı."
+    },
+    {
+      "title": "Tarım ihracatı 33,8 milyar dolara ulaştı! Fındıkta yüzde 26 artış, zeytin ve zeytinyağında yüzde 23 düşüş",
+      "url": "https://www.tarimdanhaber.com/tarim-ihracati-338-milyar-dolara-ulasti-findikta-yuzde-26-artis-zeytin-ve-zeytinyaginda-yuzde-23-dusus",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-03",
+      "summary": "Tarım Politikaları Uzmanı Ergin Kahveci, Türkiye’nin 2026 yılı Ocak-Kasım dönemi tarım ihracatı verilerini değerlendirdi. Tarım sektörü ihracatı geçen yılın aynı dönemine göre yüzde 3,78 artarak 33 milyar 777 milyon dolara ulaştı. Fındık ve mamulleri ihracatında yüzde 25,89 artış yaşanırken, zeytin ",
+      "content": "Tarım Politikaları Uzmanı Ergin Kahveci, Türkiye’nin 2026 yılı Ocak-Kasım dönemi tarım ihracatı verilerini değerlendirdi. Tarım sektörü ihracatı geçen yılın aynı dönemine göre yüzde 3,78 artarak 33 milyar 777 milyon dolara ulaştı. Fındık ve mamulleri ihracatında yüzde 25,89 artış yaşanırken, zeytin ve zeytinyağı ihracatındaki yüzde 23’lük düşüş dikkat çekti."
+    },
+    {
+      "title": "Tarım ve Orman Bakanlığı 406 personel alacak! İşte kadro ve branş dağılımı",
+      "url": "https://www.tarimdanhaber.com/tarim-ve-orman-bakanligi-406-personel-alacak-iste-kadro-ve-brans-dagilimi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-03",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Doğa Koruma ve Milli Parklar Genel Müdürlüğünün merkez ve taşra teşkilatında görevlendirilmek üzere 406 sözleşmeli personel alımı yapılacağını açıkladı. Alım kapsamında mühendis, veteriner hekim, orman muhafaza memuru, biyolog ve destek personelinin de araların",
+      "content": "Tarım ve Orman Bakanı İbrahim Yumaklı, Doğa Koruma ve Milli Parklar Genel Müdürlüğünün merkez ve taşra teşkilatında görevlendirilmek üzere 406 sözleşmeli personel alımı yapılacağını açıkladı. Alım kapsamında mühendis, veteriner hekim, orman muhafaza memuru, biyolog ve destek personelinin de aralarında bulunduğu 9 farklı branşta istihdam sağlanacak."
+    },
     {
       "title": "İki bakan, iki yeğen, iki atama! Tarım Bakanlığında özel kalem üzerinden memuriyet",
       "url": "https://www.tarimdanhaber.com/iki-bakan-iki-yegen-iki-atama-tarim-bakanliginda-ozel-kalem-uzerinden-memuriyet",
@@ -77,30 +101,6 @@
       "date": "2026-12-02",
       "summary": "CHP Niğde Milletvekili Ömer Fethi Gürer, Meclis’te düzenlediği basın toplantısında Tarımdan Haber’in X hesabına getirilen erişim engeline tepki gösterdi. Sahte gübre konusunda verdiği soru önergesinin Bakan tarafından yanıtlandığını ve konuyla ilgili yargıya intikal eden olayların bulunduğunu hatırl",
       "content": "CHP Niğde Milletvekili Ömer Fethi Gürer, Meclis’te düzenlediği basın toplantısında Tarımdan Haber’in X hesabına getirilen erişim engeline tepki gösterdi. Sahte gübre konusunda verdiği soru önergesinin Bakan tarafından yanıtlandığını ve konuyla ilgili yargıya intikal eden olayların bulunduğunu hatırlatan Gürer, erişim engeli kararını “akıl tutulması” olarak değerlendirdi."
-    },
-    {
-      "title": "Miras kalan tarlası olanlar dikkat! Anayasa Mahkemesi paylı mülkiyete geçişte Bakanlık izni şartını kaldırdı",
-      "url": "https://www.tarimdanhaber.com/miras-kalan-tarlasi-olanlar-dikkat-anayasa-mahkemesi-payli-mulkiyete-geciste-bakanlik-izni-sartini-kaldirdi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-01",
-      "summary": "Anayasa Mahkemesi, miras kalan tarım arazilerinde elbirliği mülkiyetinden paylı mülkiyete geçişi Tarım ve Orman Bakanlığının iznine bağlayan düzenlemeyi oy birliğiyle iptal etti. Bakanlığa sınırları belirlenmemiş yetki tanındığına dikkat çeken Yüksek Mahkeme, mülkiyet hakkına ölçüsüz sınırlama getir",
-      "content": "Anayasa Mahkemesi, miras kalan tarım arazilerinde elbirliği mülkiyetinden paylı mülkiyete geçişi Tarım ve Orman Bakanlığının iznine bağlayan düzenlemeyi oy birliğiyle iptal etti. Bakanlığa sınırları belirlenmemiş yetki tanındığına dikkat çeken Yüksek Mahkeme, mülkiyet hakkına ölçüsüz sınırlama getirildiğine hükmetti. Peki, Resmi Gazete’de yayımlanan karar mirasçıların tapu işlemlerini nasıl etkileyecek?"
-    },
-    {
-      "title": "Dünya tohumculuğunun gözü Antalya’da! Türkiye tohum ticaretinde yeni bir dönemin kapısını aralıyor",
-      "url": "https://www.tarimdanhaber.com/dunya-tohumculugunun-gozu-antalyada-turkiye-tohum-ticaretinde-yeni-bir-donemin-kapisini-araliyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-01",
-      "summary": "Türkiye’nin ilk kez ev sahipliği yaptığı Asya Tohumculuk Kongresi, Antalya’da başladı. 45 ülke ve bölgeden yaklaşık 1700 katılımcının katıldığı kongrede, Türkiye’nin küresel tohumculuk sektöründeki hedefleri masaya yatırıldı. Bakan Yumaklı, 80 milyon liralık faiz indirimli kredi limitinin artırılaca",
-      "content": "Türkiye’nin ilk kez ev sahipliği yaptığı Asya Tohumculuk Kongresi, Antalya’da başladı. 45 ülke ve bölgeden yaklaşık 1700 katılımcının katıldığı kongrede, Türkiye’nin küresel tohumculuk sektöründeki hedefleri masaya yatırıldı. Bakan Yumaklı, 80 milyon liralık faiz indirimli kredi limitinin artırılacağını açıklarken, sektör temsilcileri Asya-Pasifik ülkeleriyle klasik alıcı-satıcı ilişkisinin ötesine geçilmesi çağrısında bulundu."
-    },
-    {
-      "title": "Tarım Bakanı’nın fidan dikimi ve Tarımdan Haber’e erişim engeli: Bir saksı hikayesi",
-      "url": "https://www.tarimdanhaber.com/tarim-bakaninin-fidan-dikimi-ve-tarimdan-habere-erisim-engeli-bir-saksi-hikayesi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-01",
-      "summary": "Tarımdan Haber’in X hesabına getirilen erişim engeline gerekçe gösterilen paylaşımlardan biri de Tarım ve Orman Bakanı İbrahim Yumaklı’nın Aydın’daki fidan dikimi görüntüleriydi. Kamu düzeni ve milli güvenlik gerekçeli erişim engeli kararını, bu kez bir incir üreticisi üzerinden hikayeleştirdik.",
-      "content": "Tarımdan Haber’in X hesabına getirilen erişim engeline gerekçe gösterilen paylaşımlardan biri de Tarım ve Orman Bakanı İbrahim Yumaklı’nın Aydın’daki fidan dikimi görüntüleriydi. Kamu düzeni ve milli güvenlik gerekçeli erişim engeli kararını, bu kez bir incir üreticisi üzerinden hikayeleştirdik."
     }
   ],
   "commoditiesByBorsa": {
@@ -271,7 +271,7 @@
       "name": "Motorin (mazot)",
       "unit": "₺/lt",
       "price": 93.2,
-      "change": 3.56,
+      "change": 0,
       "source": "CANAKKALE ort."
     },
     {
@@ -307,7 +307,6 @@
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
   "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
   "errors": [
-    "fx: fetch failed",
     "borsa 5ED10: fetch failed",
     "borsa 5KO10: fetch failed",
     "borsa 5ES10: fetch failed"
