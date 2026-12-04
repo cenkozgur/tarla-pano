@@ -1,43 +1,91 @@
 {
-  "updatedAt": "2026-12-04T16:03:23.499Z",
+  "updatedAt": "2026-12-04T23:07:20.565Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 50.99,
-      "sell": 51,
-      "change": 0.23
+      "buy": 50.98,
+      "sell": 50.99,
+      "change": 0.21
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.34,
-      "sell": 55.35,
-      "change": 0.32
+      "buy": 55.25,
+      "sell": 55.27,
+      "change": 0.18
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6131,
-      "sell": 6132.02,
-      "change": 0.15
+      "buy": 6207.42,
+      "sell": 6208.45,
+      "change": 1.4
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 10108,
-      "sell": 10289,
-      "change": 1.17
+      "buy": 10230,
+      "sell": 10414,
+      "change": 2.4
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 41363,
-      "sell": 41814,
-      "change": 0.86
+      "buy": 41860,
+      "sell": 42319,
+      "change": 2.08
     }
   ],
   "news": [
+    {
+      "title": "Hollanda bir dekardan 48 ton, Türkiye 8 ton domates alıyor! Ergin Kahveci’den çarpıcı verimlilik uyarısı",
+      "url": "https://www.tarimdanhaber.com/hollanda-bir-dekardan-48-ton-turkiye-8-ton-domates-aliyor-ergin-kahveciden-carpici-verimlilik-uyarisi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-04",
+      "summary": "Domates üretiminde dünyanın önde gelen ülkeleri arasında yer alan Türkiye’nin verimlilik karnesi dikkat çekti. Tarımdan Haber yazarı Ergin Kahveci, FAO verileri üzerinden Türkiye, Hollanda ve İspanya’nın domates üretimini karşılaştırdı. Hollanda’nın bir dekardan Türkiye’nin yaklaşık 6 katı ürün aldı",
+      "content": "Domates üretiminde dünyanın önde gelen ülkeleri arasında yer alan Türkiye’nin verimlilik karnesi dikkat çekti. Tarımdan Haber yazarı Ergin Kahveci, FAO verileri üzerinden Türkiye, Hollanda ve İspanya’nın domates üretimini karşılaştırdı. Hollanda’nın bir dekardan Türkiye’nin yaklaşık 6 katı ürün aldığına dikkat çeken Kahveci, Türkiye’nin asıl rakibinin Fas değil, düşük verimlilik olabileceğini belirtti."
+    },
+    {
+      "title": "Kadın ve genç girişimcilere 2027’de yeni hibe desteği! Bakan Yumaklı 30 milyon TL sınırını açıkladı",
+      "url": "https://www.tarimdanhaber.com/kadin-ve-genc-girisimcilere-2027de-yeni-hibe-destegi-bakan-yumakli-30-milyon-tl-sinirini-acikladi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-04",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, 2027 yılında kırsal kalkınma desteklerinin beş kategoriye ayrıldığını açıkladı. Kadın ve genç girişimcilerin tarımsal üretime yönelik yatırımlarında 30 milyon TL’ye kadar yüzde 50 ile 70 arasında değişen oranlarda hibe desteği uygulanacağını bildirdi.",
+      "content": "Tarım ve Orman Bakanı İbrahim Yumaklı, 2027 yılında kırsal kalkınma desteklerinin beş kategoriye ayrıldığını açıkladı. Kadın ve genç girişimcilerin tarımsal üretime yönelik yatırımlarında 30 milyon TL’ye kadar yüzde 50 ile 70 arasında değişen oranlarda hibe desteği uygulanacağını bildirdi."
+    },
+    {
+      "title": "İtalya’da 100 ineği olan Porsche alıyor, Türkiye’de batıyor! Sencer Solakoğlu’ndan çarpıcı hayvancılık çıkışı",
+      "url": "https://www.tarimdanhaber.com/italyada-100-inegi-olan-porsche-aliyor-turkiyede-batiyor-sencer-solakoglundan-carpici-hayvancilik-cikisi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-04",
+      "summary": "Feyz Çiftliği’nin sahibi ve Yeni Parti’nin gölge Tarım Bakanı Sencer Solakoğlu, Türkiye’de hayvancılık yatırımlarının karlılığını tartışmaya açtı. Mevcut ekonomik koşullarda hayvancılık yerine parayı faize yatırmanın daha kazançlı olduğunu savunan Solakoğlu, İtalya ile Türkiye’deki üreticilerin kaza",
+      "content": "Feyz Çiftliği’nin sahibi ve Yeni Parti’nin gölge Tarım Bakanı Sencer Solakoğlu, Türkiye’de hayvancılık yatırımlarının karlılığını tartışmaya açtı. Mevcut ekonomik koşullarda hayvancılık yerine parayı faize yatırmanın daha kazançlı olduğunu savunan Solakoğlu, İtalya ile Türkiye’deki üreticilerin kazançları arasında dikkat çeken bir karşılaştırma yaptı."
+    },
+    {
+      "title": "Konya Ovası’nda kar sevinci, mısır endişesi! Hasat yapamayan çiftçi alternatif ürün arıyor",
+      "url": "https://www.tarimdanhaber.com/konya-ovasinda-kar-sevinci-misir-endisesi-hasat-yapamayan-ciftci-alternatif-urun-ariyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-04",
+      "summary": "Konya Ovası’nda yer yer 25-30 santimetreye ulaşan kar örtüsü, hububatı don riskine karşı korurken, mısırını henüz hasat edemeyen çiftçileri ise yeni bir sorunla karşı karşıya bıraktı. Üretim planlaması kapsamında hububat ekmesi gereken ancak ekim yapamayan çiftçiler, alternatif ürün arayışına girdi.",
+      "content": "Konya Ovası’nda yer yer 25-30 santimetreye ulaşan kar örtüsü, hububatı don riskine karşı korurken, mısırını henüz hasat edemeyen çiftçileri ise yeni bir sorunla karşı karşıya bıraktı. Üretim planlaması kapsamında hububat ekmesi gereken ancak ekim yapamayan çiftçiler, alternatif ürün arayışına girdi."
+    },
+    {
+      "title": "Besiciler dikkat: 14 Aralık’a kadar imza atmayanın hakkı yanıyor!",
+      "url": "https://www.tarimdanhaber.com/besiciler-dikkat-14-aralika-kadar-imza-atmayanin-hakki-yaniyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-04",
+      "summary": "Et ve Süt Kurumunun 2027 yılı ithal besilik sığır satışlarında davet listesindeki besiciler 14 Aralık'a kadar sözleşme imzalayacak, ödemeyi 28 Aralık'a kadar yapacak. Süreye uymayanların talep ve sözleşmeleri iptal edilecek.",
+      "content": "Et ve Süt Kurumunun 2027 yılı ithal besilik sığır satışlarında davet listesindeki besiciler 14 Aralık'a kadar sözleşme imzalayacak, ödemeyi 28 Aralık'a kadar yapacak. Süreye uymayanların talep ve sözleşmeleri iptal edilecek."
+    },
+    {
+      "title": "Çiftçilere 781 milyon TL destek ödemesi! Bakan Yumaklı kalem kalem açıkladı",
+      "url": "https://www.tarimdanhaber.com/ciftcilere-781-milyon-tl-destek-odemesi-bakan-yumakli-kalem-kalem-acikladi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-04",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, 781 milyon 21 bin TL tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarıldığını duyurdu. Dört farklı kalemde yapılan destekleme ödemelerinde en büyük payı 511,4 milyon TL ile hayvan gen kaynakları desteği aldı.",
+      "content": "Tarım ve Orman Bakanı İbrahim Yumaklı, 781 milyon 21 bin TL tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarıldığını duyurdu. Dört farklı kalemde yapılan destekleme ödemelerinde en büyük payı 511,4 milyon TL ile hayvan gen kaynakları desteği aldı."
+    },
     {
       "title": "Tarımdan Haber’e erişim engelini kim istedi? Adalet Bakanına 7 kritik soru!",
       "url": "https://www.tarimdanhaber.com/tarimdan-habere-erisim-engelini-kim-istedi-adalet-bakanina-7-kritik-soru",
@@ -53,54 +101,6 @@
       "date": "2026-12-04",
       "summary": "Yeni Parti PM üyesi Cem Karakeçili, 100 dönümlük mısır üretiminin maliyet ve gelir tablosunu paylaştı. Üretim maliyetinin 1 milyon 315 bin liraya ulaştığını belirten Karakeçili, verimin yüksek olmasına rağmen çiftçinin en az 165 bin lira zarar ettiğine dikkat çekti.",
       "content": "Yeni Parti PM üyesi Cem Karakeçili, 100 dönümlük mısır üretiminin maliyet ve gelir tablosunu paylaştı. Üretim maliyetinin 1 milyon 315 bin liraya ulaştığını belirten Karakeçili, verimin yüksek olmasına rağmen çiftçinin en az 165 bin lira zarar ettiğine dikkat çekti."
-    },
-    {
-      "title": "İsviçre tarımda bilgiye Türkiye’nin 107 katı oranında kaynak ayırıyor!",
-      "url": "https://www.tarimdanhaber.com/isvicre-tarimda-bilgiye-turkiyenin-107-kati-oraninda-kaynak-ayiriyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-04",
-      "summary": "Tarım Politikaları Uzmanı Ergin Kahveci, OECD verileri üzerinden Türkiye’nin tarımsal bilgi ve inovasyon yatırımlarındaki çarpıcı tabloyu ortaya koydu. Tarımsal üretim değerine oranla bilgi ve inovasyona ayrılan kaynak İsviçre’de yüzde 3,96, Türkiye’de ise yüzde 0,0369 seviyesinde kaldı. Türkiye, bu",
-      "content": "Tarım Politikaları Uzmanı Ergin Kahveci, OECD verileri üzerinden Türkiye’nin tarımsal bilgi ve inovasyon yatırımlarındaki çarpıcı tabloyu ortaya koydu. Tarımsal üretim değerine oranla bilgi ve inovasyona ayrılan kaynak İsviçre’de yüzde 3,96, Türkiye’de ise yüzde 0,0369 seviyesinde kaldı. Türkiye, bu alanda 29 ekonomi arasında sondan ikinci sırada yer aldı."
-    },
-    {
-      "title": "Tarım ihracatı 33,8 milyar dolara ulaştı! Fındıkta yüzde 26 artış, zeytin ve zeytinyağında yüzde 23 düşüş",
-      "url": "https://www.tarimdanhaber.com/tarim-ihracati-338-milyar-dolara-ulasti-findikta-yuzde-26-artis-zeytin-ve-zeytinyaginda-yuzde-23-dusus",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-03",
-      "summary": "Tarım Politikaları Uzmanı Ergin Kahveci, Türkiye’nin 2026 yılı Ocak-Kasım dönemi tarım ihracatı verilerini değerlendirdi. Tarım sektörü ihracatı geçen yılın aynı dönemine göre yüzde 3,78 artarak 33 milyar 777 milyon dolara ulaştı. Fındık ve mamulleri ihracatında yüzde 25,89 artış yaşanırken, zeytin ",
-      "content": "Tarım Politikaları Uzmanı Ergin Kahveci, Türkiye’nin 2026 yılı Ocak-Kasım dönemi tarım ihracatı verilerini değerlendirdi. Tarım sektörü ihracatı geçen yılın aynı dönemine göre yüzde 3,78 artarak 33 milyar 777 milyon dolara ulaştı. Fındık ve mamulleri ihracatında yüzde 25,89 artış yaşanırken, zeytin ve zeytinyağı ihracatındaki yüzde 23’lük düşüş dikkat çekti."
-    },
-    {
-      "title": "Tarım ve Orman Bakanlığı 406 personel alacak! İşte kadro ve branş dağılımı",
-      "url": "https://www.tarimdanhaber.com/tarim-ve-orman-bakanligi-406-personel-alacak-iste-kadro-ve-brans-dagilimi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-03",
-      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Doğa Koruma ve Milli Parklar Genel Müdürlüğünün merkez ve taşra teşkilatında görevlendirilmek üzere 406 sözleşmeli personel alımı yapılacağını açıkladı. Alım kapsamında mühendis, veteriner hekim, orman muhafaza memuru, biyolog ve destek personelinin de araların",
-      "content": "Tarım ve Orman Bakanı İbrahim Yumaklı, Doğa Koruma ve Milli Parklar Genel Müdürlüğünün merkez ve taşra teşkilatında görevlendirilmek üzere 406 sözleşmeli personel alımı yapılacağını açıkladı. Alım kapsamında mühendis, veteriner hekim, orman muhafaza memuru, biyolog ve destek personelinin de aralarında bulunduğu 9 farklı branşta istihdam sağlanacak."
-    },
-    {
-      "title": "İki bakan, iki yeğen, iki atama! Tarım Bakanlığında özel kalem üzerinden memuriyet",
-      "url": "https://www.tarimdanhaber.com/iki-bakan-iki-yegen-iki-atama-tarim-bakanliginda-ozel-kalem-uzerinden-memuriyet",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-02",
-      "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan’ın iki yeğeninin Tarım ve Orman Bakanlığı Özel Kalem Müdürlüğü üzerinden valiliklerdeki memur kadrolarına geçirildiği öğrenildi. Tarımdan Haber’in Bakanlık kaynaklarından edindiği bilgilere göre Bakan Yumaklı’nın onayıyla gerçekleştirilen atamalarda bi",
-      "content": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan’ın iki yeğeninin Tarım ve Orman Bakanlığı Özel Kalem Müdürlüğü üzerinden valiliklerdeki memur kadrolarına geçirildiği öğrenildi. Tarımdan Haber’in Bakanlık kaynaklarından edindiği bilgilere göre Bakan Yumaklı’nın onayıyla gerçekleştirilen atamalarda biri 5, diğeri 2 gün olmak üzere son derece kısa süreler dikkat çekiyor. Atamalardan birinde tebellüğ işlemlerinin dahi başka bir bakanlık görevlisi tarafından yapıldığı bilgisine ulaşıldı."
-    },
-    {
-      "title": "Süt üreticileri dikkat! Çiğ süt desteği için bugün son gün!",
-      "url": "https://www.tarimdanhaber.com/sut-ureticileri-dikkat-cig-sut-destegi-icin-bugun-son-gun",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-02",
-      "summary": "Uşak’ta 2026 yılı Temmuz, Ağustos ve Eylül aylarına ait çiğ süt desteği askı icmalleri bugün (3 Aralık Perşembe) askıdan indirilecek. Destekleme listesinde adı bulunmayan veya süt satış bilgileri eksik ya da hatalı olan üreticilerin bugün ilgili il veya ilçe tarım ve orman müdürlüğüne yazılı olarak ",
-      "content": "Uşak’ta 2026 yılı Temmuz, Ağustos ve Eylül aylarına ait çiğ süt desteği askı icmalleri bugün (3 Aralık Perşembe) askıdan indirilecek. Destekleme listesinde adı bulunmayan veya süt satış bilgileri eksik ya da hatalı olan üreticilerin bugün ilgili il veya ilçe tarım ve orman müdürlüğüne yazılı olarak başvurması gerekiyor."
-    },
-    {
-      "title": "Türkşeker'den 3,5 milyar liralık zarar hamlesi: 250 bin ton şeker C kapsamına aktarıldı!",
-      "url": "https://www.tarimdanhaber.com/turksekerden-35-milyar-liralik-zarar-hamlesi-250-bin-ton-seker-c-kapsamina-aktarildi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-02",
-      "summary": "Türkiye’de giderek büyüyen şeker stoku, Türkşeker’in mali tablosunu tehdit ediyor. İç piyasada satamadığı A kapsamındaki 250 bin ton şekeri C kapsamına aktaran Türkşeker, bu şekerin satış fiyatını kilogram başına 31 lira olarak belirledi. Maliyet üzerinden yapılan hesaplamaya göre Türkşeker’in zarar",
-      "content": "Türkiye’de giderek büyüyen şeker stoku, Türkşeker’in mali tablosunu tehdit ediyor. İç piyasada satamadığı A kapsamındaki 250 bin ton şekeri C kapsamına aktaran Türkşeker, bu şekerin satış fiyatını kilogram başına 31 lira olarak belirledi. Maliyet üzerinden yapılan hesaplamaya göre Türkşeker’in zararı 3,5 milyar lirayı bulabilecek. Üstelik belirlenen satış fiyatı dünya fiyatlarının üzerinde kalırken ihracatçı firmalar da rekabet etmekte zorlanıyor."
     }
   ],
   "commoditiesByBorsa": {
