@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:18:52.690Z",
+  "updatedAt": "2026-12-04T16:03:23.499Z",
   "fx": [
     {
       "code": "USD",
@@ -11,33 +11,49 @@
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.14,
-      "sell": 55.14,
-      "change": -0.04
+      "buy": 55.34,
+      "sell": 55.35,
+      "change": 0.32
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5967.48,
-      "sell": 5968.46,
-      "change": -2.52
+      "buy": 6131,
+      "sell": 6132.02,
+      "change": 0.15
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9818,
-      "sell": 9958,
-      "change": -2.08
+      "buy": 10108,
+      "sell": 10289,
+      "change": 1.17
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40176,
-      "sell": 40589,
-      "change": -2.09
+      "buy": 41363,
+      "sell": 41814,
+      "change": 0.86
     }
   ],
   "news": [
+    {
+      "title": "Tarımdan Haber’e erişim engelini kim istedi? Adalet Bakanına 7 kritik soru!",
+      "url": "https://www.tarimdanhaber.com/tarimdan-habere-erisim-engelini-kim-istedi-adalet-bakanina-7-kritik-soru",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-04",
+      "summary": "Saadet Partisi Antalya Milletvekili Şerafettin Kılıç, Tarımdan Haber’in X hesabına getirilen erişim engelini TBMM gündemine taşıdı. Adalet Bakanı Akın Gürlek’in yanıtlaması istemiyle soru önergesi veren Kılıç, erişim engeli başvurusunun hangi kurum tarafından yapıldığını ve Tarım ve Orman Bakanlığın",
+      "content": "Saadet Partisi Antalya Milletvekili Şerafettin Kılıç, Tarımdan Haber’in X hesabına getirilen erişim engelini TBMM gündemine taşıdı. Adalet Bakanı Akın Gürlek’in yanıtlaması istemiyle soru önergesi veren Kılıç, erişim engeli başvurusunun hangi kurum tarafından yapıldığını ve Tarım ve Orman Bakanlığının bu süreçte herhangi bir talebi veya girişimi olup olmadığını sordu."
+    },
+    {
+      "title": "100 dönüm mısır ekti, 165 bin TL zarar etti! Verim yüksek olsa da çiftçinin hesabı tutmadı",
+      "url": "https://www.tarimdanhaber.com/100-donum-misir-ekti-165-bin-tl-zarar-etti-verim-yuksek-olsa-da-ciftcinin-hesabi-tutmadi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-04",
+      "summary": "Yeni Parti PM üyesi Cem Karakeçili, 100 dönümlük mısır üretiminin maliyet ve gelir tablosunu paylaştı. Üretim maliyetinin 1 milyon 315 bin liraya ulaştığını belirten Karakeçili, verimin yüksek olmasına rağmen çiftçinin en az 165 bin lira zarar ettiğine dikkat çekti.",
+      "content": "Yeni Parti PM üyesi Cem Karakeçili, 100 dönümlük mısır üretiminin maliyet ve gelir tablosunu paylaştı. Üretim maliyetinin 1 milyon 315 bin liraya ulaştığını belirten Karakeçili, verimin yüksek olmasına rağmen çiftçinin en az 165 bin lira zarar ettiğine dikkat çekti."
+    },
     {
       "title": "İsviçre tarımda bilgiye Türkiye’nin 107 katı oranında kaynak ayırıyor!",
       "url": "https://www.tarimdanhaber.com/isvicre-tarimda-bilgiye-turkiyenin-107-kati-oraninda-kaynak-ayiriyor",
@@ -85,22 +101,6 @@
       "date": "2026-12-02",
       "summary": "Türkiye’de giderek büyüyen şeker stoku, Türkşeker’in mali tablosunu tehdit ediyor. İç piyasada satamadığı A kapsamındaki 250 bin ton şekeri C kapsamına aktaran Türkşeker, bu şekerin satış fiyatını kilogram başına 31 lira olarak belirledi. Maliyet üzerinden yapılan hesaplamaya göre Türkşeker’in zarar",
       "content": "Türkiye’de giderek büyüyen şeker stoku, Türkşeker’in mali tablosunu tehdit ediyor. İç piyasada satamadığı A kapsamındaki 250 bin ton şekeri C kapsamına aktaran Türkşeker, bu şekerin satış fiyatını kilogram başına 31 lira olarak belirledi. Maliyet üzerinden yapılan hesaplamaya göre Türkşeker’in zararı 3,5 milyar lirayı bulabilecek. Üstelik belirlenen satış fiyatı dünya fiyatlarının üzerinde kalırken ihracatçı firmalar da rekabet etmekte zorlanıyor."
-    },
-    {
-      "title": "Hüseyin Aydın yönetimindeki Tarım Kredi’de bu kez sigorta krizi! Bereket Sigorta’ya yıllık karından daha büyük ceza",
-      "url": "https://www.tarimdanhaber.com/huseyin-aydin-yonetimindeki-tarim-kredide-bu-kez-sigorta-krizi-bereket-sigortaya-yillik-karindan-daha-buyuk-ceza",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-02",
-      "summary": "Tarım Kredi Grubu bünyesindeki Bereket Sigorta’ya, trafik sigortalarında ek teminatların primlerinin belirlenmesine ilişkin denetim sonucunda 1 milyar 13 milyon TL idari para cezası kesildi. Şirketin 2025 yılı net karını aşan ceza, Hüseyin Aydın yönetimindeki Tarım Kredi Grubu’nda şirketlerin yöneti",
-      "content": "Tarım Kredi Grubu bünyesindeki Bereket Sigorta’ya, trafik sigortalarında ek teminatların primlerinin belirlenmesine ilişkin denetim sonucunda 1 milyar 13 milyon TL idari para cezası kesildi. Şirketin 2025 yılı net karını aşan ceza, Hüseyin Aydın yönetimindeki Tarım Kredi Grubu’nda şirketlerin yönetimi ve denetimini yeniden gündeme taşıdı. Mayıs ayında Gübretaş hissedarları da SPK’nın şirkete kestiği cezanın sorumlu yöneticilere rücu edilmesi yönünde tavır ortaya koymuştu."
-    },
-    {
-      "title": "Gürer’den Tarımdan Haber’in X hesabına erişim engeli tepkisi: Soru önergeleri de mi yasaklanacak?",
-      "url": "https://www.tarimdanhaber.com/gurerden-tarimdan-haberin-x-hesabina-erisim-engeli-tepkisi-soru-onergeleri-de-mi-yasaklanacak",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-02",
-      "summary": "CHP Niğde Milletvekili Ömer Fethi Gürer, Meclis’te düzenlediği basın toplantısında Tarımdan Haber’in X hesabına getirilen erişim engeline tepki gösterdi. Sahte gübre konusunda verdiği soru önergesinin Bakan tarafından yanıtlandığını ve konuyla ilgili yargıya intikal eden olayların bulunduğunu hatırl",
-      "content": "CHP Niğde Milletvekili Ömer Fethi Gürer, Meclis’te düzenlediği basın toplantısında Tarımdan Haber’in X hesabına getirilen erişim engeline tepki gösterdi. Sahte gübre konusunda verdiği soru önergesinin Bakan tarafından yanıtlandığını ve konuyla ilgili yargıya intikal eden olayların bulunduğunu hatırlatan Gürer, erişim engeli kararını “akıl tutulması” olarak değerlendirdi."
     }
   ],
   "commoditiesByBorsa": {
