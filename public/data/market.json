@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:38:30.621Z",
+  "updatedAt": "2026-12-05T21:31:47.861Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Türkiye pamuktan vaz mı geçiyor? Üretim yarıya indi, ithalat 1 milyon tonu aştı!",
+      "url": "https://www.tarimdanhaber.com/turkiye-pamuktan-vaz-mi-geciyor-uretim-yariya-indi-ithalat-1-milyon-tonu-asti",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-05",
+      "summary": "Tarımdan Haber yazarı Ergin Kahveci, Türkiye’nin pamuk üretiminde yaşanan dramatik gerilemeyi rakamlarla ortaya koydu. Ege’de pamuk ekim alanlarının son 75 yılın en düşük seviyesine indiğine dikkat çeken Kahveci, Türkiye genelinde ise üç sezonda ekim alanlarının yüzde 44, üretimin yüzde 50’den fazla",
+      "content": "Tarımdan Haber yazarı Ergin Kahveci, Türkiye’nin pamuk üretiminde yaşanan dramatik gerilemeyi rakamlarla ortaya koydu. Ege’de pamuk ekim alanlarının son 75 yılın en düşük seviyesine indiğine dikkat çeken Kahveci, Türkiye genelinde ise üç sezonda ekim alanlarının yüzde 44, üretimin yüzde 50’den fazla gerilemesinin beklendiğini belirtti. Üreticinin tarladan uzaklaşmasına karşılık ithalat artarken, tekstil sanayisinde de kapasite ve istihdam kaybı yaşanıyor."
+    },
     {
       "title": "Gübre fiyatları ve sahte gübre Meclis gündemindeydi: Bakan Yumaklı 5 kritik soruyu yanıtsız bıraktı!",
       "url": "https://www.tarimdanhaber.com/gubre-fiyatlari-ve-sahte-gubre-meclis-gundemindeydi-bakan-yumakli-5-kritik-soruyu-yanitsiz-birakti",
@@ -93,14 +101,6 @@
       "date": "2026-12-04",
       "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, 781 milyon 21 bin TL tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarıldığını duyurdu. Dört farklı kalemde yapılan destekleme ödemelerinde en büyük payı 511,4 milyon TL ile hayvan gen kaynakları desteği aldı.",
       "content": "Tarım ve Orman Bakanı İbrahim Yumaklı, 781 milyon 21 bin TL tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarıldığını duyurdu. Dört farklı kalemde yapılan destekleme ödemelerinde en büyük payı 511,4 milyon TL ile hayvan gen kaynakları desteği aldı."
-    },
-    {
-      "title": "Tarımdan Haber’e erişim engelini kim istedi? Adalet Bakanına 7 kritik soru!",
-      "url": "https://www.tarimdanhaber.com/tarimdan-habere-erisim-engelini-kim-istedi-adalet-bakanina-7-kritik-soru",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-04",
-      "summary": "Saadet Partisi Antalya Milletvekili Şerafettin Kılıç, Tarımdan Haber’in X hesabına getirilen erişim engelini TBMM gündemine taşıdı. Adalet Bakanı Akın Gürlek’in yanıtlaması istemiyle soru önergesi veren Kılıç, erişim engeli başvurusunun hangi kurum tarafından yapıldığını ve Tarım ve Orman Bakanlığın",
-      "content": "Saadet Partisi Antalya Milletvekili Şerafettin Kılıç, Tarımdan Haber’in X hesabına getirilen erişim engelini TBMM gündemine taşıdı. Adalet Bakanı Akın Gürlek’in yanıtlaması istemiyle soru önergesi veren Kılıç, erişim engeli başvurusunun hangi kurum tarafından yapıldığını ve Tarım ve Orman Bakanlığının bu süreçte herhangi bir talebi veya girişimi olup olmadığını sordu."
     }
   ],
   "commoditiesByBorsa": {
