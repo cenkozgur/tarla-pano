@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:23:29.906Z",
+  "updatedAt": "2026-12-05T13:38:30.621Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Gübre fiyatları ve sahte gübre Meclis gündemindeydi: Bakan Yumaklı 5 kritik soruyu yanıtsız bıraktı!",
+      "url": "https://www.tarimdanhaber.com/gubre-fiyatlari-ve-sahte-gubre-meclis-gundemindeydi-bakan-yumakli-5-kritik-soruyu-yanitsiz-birakti",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-05",
+      "summary": "Gübre fiyatlarındaki artış, sahte gübre tehlikesi ve 2027 yılında buğday üretiminde yaşanabilecek rekolte kaybı Meclis gündemine taşındı. İzmir Milletvekili Haydar Altıntaş’ın, çiftçiye faizsiz gübre avansı verilmesinden sahte gübre denetimlerine kadar yönelttiği 5 kritik soru, Tarım ve Orman Bakanı",
+      "content": "Gübre fiyatlarındaki artış, sahte gübre tehlikesi ve 2027 yılında buğday üretiminde yaşanabilecek rekolte kaybı Meclis gündemine taşındı. İzmir Milletvekili Haydar Altıntaş’ın, çiftçiye faizsiz gübre avansı verilmesinden sahte gübre denetimlerine kadar yönelttiği 5 kritik soru, Tarım ve Orman Bakanı İbrahim Yumaklı tarafından yanıtlanmadı."
+    },
     {
       "title": "Hollanda bir dekardan 48 ton, Türkiye 8 ton domates alıyor! Ergin Kahveci’den çarpıcı verimlilik uyarısı",
       "url": "https://www.tarimdanhaber.com/hollanda-bir-dekardan-48-ton-turkiye-8-ton-domates-aliyor-ergin-kahveciden-carpici-verimlilik-uyarisi",
@@ -93,14 +101,6 @@
       "date": "2026-12-04",
       "summary": "Saadet Partisi Antalya Milletvekili Şerafettin Kılıç, Tarımdan Haber’in X hesabına getirilen erişim engelini TBMM gündemine taşıdı. Adalet Bakanı Akın Gürlek’in yanıtlaması istemiyle soru önergesi veren Kılıç, erişim engeli başvurusunun hangi kurum tarafından yapıldığını ve Tarım ve Orman Bakanlığın",
       "content": "Saadet Partisi Antalya Milletvekili Şerafettin Kılıç, Tarımdan Haber’in X hesabına getirilen erişim engelini TBMM gündemine taşıdı. Adalet Bakanı Akın Gürlek’in yanıtlaması istemiyle soru önergesi veren Kılıç, erişim engeli başvurusunun hangi kurum tarafından yapıldığını ve Tarım ve Orman Bakanlığının bu süreçte herhangi bir talebi veya girişimi olup olmadığını sordu."
-    },
-    {
-      "title": "100 dönüm mısır ekti, 165 bin TL zarar etti! Verim yüksek olsa da çiftçinin hesabı tutmadı",
-      "url": "https://www.tarimdanhaber.com/100-donum-misir-ekti-165-bin-tl-zarar-etti-verim-yuksek-olsa-da-ciftcinin-hesabi-tutmadi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-04",
-      "summary": "Yeni Parti PM üyesi Cem Karakeçili, 100 dönümlük mısır üretiminin maliyet ve gelir tablosunu paylaştı. Üretim maliyetinin 1 milyon 315 bin liraya ulaştığını belirten Karakeçili, verimin yüksek olmasına rağmen çiftçinin en az 165 bin lira zarar ettiğine dikkat çekti.",
-      "content": "Yeni Parti PM üyesi Cem Karakeçili, 100 dönümlük mısır üretiminin maliyet ve gelir tablosunu paylaştı. Üretim maliyetinin 1 milyon 315 bin liraya ulaştığını belirten Karakeçili, verimin yüksek olmasına rağmen çiftçinin en az 165 bin lira zarar ettiğine dikkat çekti."
     }
   ],
   "commoditiesByBorsa": {
