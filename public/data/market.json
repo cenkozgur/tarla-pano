@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-12-07T09:51:35.007Z",
+  "updatedAt": "2026-12-07T23:40:23.143Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.02,
-      "sell": 51.02,
-      "change": 0.08
+      "buy": 51.01,
+      "sell": 51.04,
+      "change": 0.04
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.41,
-      "sell": 55.42,
-      "change": 0.28
+      "buy": 55.46,
+      "sell": 55.56,
+      "change": 0.03
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6196.88,
-      "sell": 6197.8,
-      "change": -0.17
+      "buy": 6199.76,
+      "sell": 6200.82,
+      "change": 0
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 10161,
-      "sell": 10292,
-      "change": 1.2
+      "buy": 10132,
+      "sell": 10307,
+      "change": 0.05
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 41578,
-      "sell": 41824,
-      "change": 0.89
+      "buy": 41461,
+      "sell": 41884,
+      "change": 0.04
     }
   ],
   "news": [
+    {
+      "title": "Kaçak pancara karşı kanun çıkarıldı ama değişen ne oldu? Karapınar'dan Çorum’a gece pancar sevkiyatı!",
+      "url": "https://www.tarimdanhaber.com/kacak-pancara-karsi-kanun-cikarildi-ama-degisen-ne-oldu-karapinardan-coruma-gece-pancar-sevkiyati",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-07",
+      "summary": "Tarım ve Orman Bakanlığının kaçak pancar temininin önüne geçmek amacıyla hazırladığı Şeker Kanunu değişikliği geçtiğimiz aylarda yasalaşmıştı. Ancak Tarımdan Haber’in geçtiğimiz yıl belgeleriyle gündeme getirdiği Türkşeker’in ekim sahasından Çorum Şeker Fabrikasına pancar taşınmasının bu yıl da deva",
+      "content": "Tarım ve Orman Bakanlığının kaçak pancar temininin önüne geçmek amacıyla hazırladığı Şeker Kanunu değişikliği geçtiğimiz aylarda yasalaşmıştı. Ancak Tarımdan Haber’in geçtiğimiz yıl belgeleriyle gündeme getirdiği Türkşeker’in ekim sahasından Çorum Şeker Fabrikasına pancar taşınmasının bu yıl da devam ettiği ortaya çıktı."
+    },
     {
       "title": "Bakan Yumaklı Meclis’te güvence vermişti! İthal hayvanların teslim edildiği ahırlardan çarpıcı görüntüler",
       "url": "https://www.tarimdanhaber.com/bakan-yumakli-mecliste-guvence-vermisti-ithal-hayvanlarin-teslim-edildigi-ahirlardan-carpici-goruntuler",
@@ -93,14 +101,6 @@
       "date": "2026-12-05",
       "summary": "Tarımdan Haber yazarı Ergin Kahveci, Türkiye’nin pamuk üretiminde yaşanan dramatik gerilemeyi rakamlarla ortaya koydu. Ege’de pamuk ekim alanlarının son 75 yılın en düşük seviyesine indiğine dikkat çeken Kahveci, Türkiye genelinde ise üç sezonda ekim alanlarının yüzde 44, üretimin yüzde 50’den fazla",
       "content": "Tarımdan Haber yazarı Ergin Kahveci, Türkiye’nin pamuk üretiminde yaşanan dramatik gerilemeyi rakamlarla ortaya koydu. Ege’de pamuk ekim alanlarının son 75 yılın en düşük seviyesine indiğine dikkat çeken Kahveci, Türkiye genelinde ise üç sezonda ekim alanlarının yüzde 44, üretimin yüzde 50’den fazla gerilemesinin beklendiğini belirtti. Üreticinin tarladan uzaklaşmasına karşılık ithalat artarken, tekstil sanayisinde de kapasite ve istihdam kaybı yaşanıyor."
-    },
-    {
-      "title": "Gübre fiyatları ve sahte gübre Meclis gündemindeydi: Bakan Yumaklı 5 kritik soruyu yanıtsız bıraktı!",
-      "url": "https://www.tarimdanhaber.com/gubre-fiyatlari-ve-sahte-gubre-meclis-gundemindeydi-bakan-yumakli-5-kritik-soruyu-yanitsiz-birakti",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-05",
-      "summary": "Gübre fiyatlarındaki artış, sahte gübre tehlikesi ve 2027 yılında buğday üretiminde yaşanabilecek rekolte kaybı Meclis gündemine taşındı. İzmir Milletvekili Haydar Altıntaş’ın, çiftçiye faizsiz gübre avansı verilmesinden sahte gübre denetimlerine kadar yönelttiği 5 kritik soru, Tarım ve Orman Bakanı",
-      "content": "Gübre fiyatlarındaki artış, sahte gübre tehlikesi ve 2027 yılında buğday üretiminde yaşanabilecek rekolte kaybı Meclis gündemine taşındı. İzmir Milletvekili Haydar Altıntaş’ın, çiftçiye faizsiz gübre avansı verilmesinden sahte gübre denetimlerine kadar yönelttiği 5 kritik soru, Tarım ve Orman Bakanı İbrahim Yumaklı tarafından yanıtlanmadı."
     }
   ],
   "commoditiesByBorsa": {
@@ -254,24 +254,24 @@
     }
   ],
   "dieselByCity": {
-    "ANKARA": 92.5,
-    "ISTANBUL": 91.35,
-    "IZMIR": 92.8,
-    "KONYA": 93.7,
-    "ADANA": 93.4,
-    "BURSA": 92.4,
-    "ANTALYA": 93.9,
-    "SAMSUN": 93.1,
-    "TEKIRDAG": 92.3,
-    "CANAKKALE": 93.2
+    "ANKARA": 86.8,
+    "ISTANBUL": 85.65,
+    "IZMIR": 87.1,
+    "KONYA": 88,
+    "ADANA": 87.7,
+    "BURSA": 86.7,
+    "ANTALYA": 88.2,
+    "SAMSUN": 87.4,
+    "TEKIRDAG": 86.6,
+    "CANAKKALE": 87.5
   },
   "inputs": [
     {
       "key": "motorin",
       "name": "Motorin (mazot)",
       "unit": "₺/lt",
-      "price": 93.2,
-      "change": 0,
+      "price": 87.5,
+      "change": -6.12,
       "source": "CANAKKALE ort."
     },
     {
