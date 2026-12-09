@@ -1,43 +1,67 @@
 {
-  "updatedAt": "2026-12-09T05:23:06.433Z",
+  "updatedAt": "2026-12-09T19:17:21.253Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 510345,
-      "sell": 510468,
-      "change": 7
+      "buy": 51.06,
+      "sell": 51.07,
+      "change": 0.05
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 555075,
-      "sell": 555267,
-      "change": 5
+      "buy": 55.27,
+      "sell": 55.3,
+      "change": -0.42
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 617911,
-      "sell": 617991,
-      "change": -34
+      "buy": 6116.64,
+      "sell": 6117.58,
+      "change": -0.92
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 10110,
-      "sell": 10258,
-      "change": -43
+      "buy": 9996,
+      "sell": 10125,
+      "change": -1.21
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 41370,
-      "sell": 41717,
-      "change": -36
+      "buy": 40905,
+      "sell": 41300,
+      "change": -0.91
     }
   ],
   "news": [
+    {
+      "title": "Türkiye’nin tarım haritası değişiyor! Konya lider ama İzmir aradaki farkı kapatıyor",
+      "url": "https://www.tarimdanhaber.com/turkiyenin-tarim-haritasi-degisiyor-konya-lider-ama-izmir-aradaki-farki-kapatiyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-09",
+      "summary": "TÜİK’in 2025 yılı il bazında GSYH verilerine göre Türkiye’nin tarımsal katma değeri 3,3 trilyon lirayı aştı. Tarımdan Haber yazarı Ergin Kahveci’nin değerlendirmesine göre Konya liderliğini korurken İzmir ile arasındaki fark 5,1 milyar liraya kadar geriledi. Aydın yüzde 57,1’lik artışla iki basamak ",
+      "content": "TÜİK’in 2025 yılı il bazında GSYH verilerine göre Türkiye’nin tarımsal katma değeri 3,3 trilyon lirayı aştı. Tarımdan Haber yazarı Ergin Kahveci’nin değerlendirmesine göre Konya liderliğini korurken İzmir ile arasındaki fark 5,1 milyar liraya kadar geriledi. Aydın yüzde 57,1’lik artışla iki basamak yükseldi, Balıkesir ilk 10’a girdi, Ankara ise 12’nci sıraya geriledi."
+    },
+    {
+      "title": "Önce X hesabı, şimdi fon haberleri! Tarımdan Haber’in Gizligider ile ilgili iki haberine erişim engeli kararı",
+      "url": "https://www.tarimdanhaber.com/once-x-hesabi-simdi-fon-haberleri-tarimdan-haberin-gizligider-ile-ilgili-iki-haberine-erisim-engeli-karari",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-09",
+      "summary": "Tarımdan Haber’in 65 binin üzerinde takipçisi bulunan X hesabına Türkiye’den erişim engeli getirilmesinin ardından, şimdi de Tarım ve Orman Bakan Yardımcısı Ebubekir Gizligider hakkındaki fon iddialarını konu alan iki haberi hakkında 5651 sayılı Kanun’un 8/A maddesi kapsamında karar verildi. Türkiye",
+      "content": "Tarımdan Haber’in 65 binin üzerinde takipçisi bulunan X hesabına Türkiye’den erişim engeli getirilmesinin ardından, şimdi de Tarım ve Orman Bakan Yardımcısı Ebubekir Gizligider hakkındaki fon iddialarını konu alan iki haberi hakkında 5651 sayılı Kanun’un 8/A maddesi kapsamında karar verildi. Türkiye’den zaten erişilemeyen eski X hesabındaki fon haberinin paylaşımına da ayrıca erişim engeli getirildi."
+    },
+    {
+      "title": "Süt fiyatı yerinde sayıyor, maliyet 30 lirayı aştı! TÜSEDAD’dan Ulusal Süt Konseyi’ne çifte tepki",
+      "url": "https://www.tarimdanhaber.com/sut-fiyati-yerinde-sayiyor-maliyet-30-lirayi-asti-tusedaddan-ulusal-sut-konseyine-cifte-tepki",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-09",
+      "summary": "TÜSEDAD, Kasım ayında bir litre sıcak çiğ sütün üretim maliyetinin 30,70 TL’ye yükseldiğini açıkladı. Üretim maliyeti ile tavsiye fiyatı arasındaki fark litre başına 6,40 TL’ye çıkarken dernek, Ulusal Süt Konseyi’nin yeni süt fiyatının yanı sıra Ekim ve Kasım ayı üretim maliyetlerini de açıklamaması",
+      "content": "TÜSEDAD, Kasım ayında bir litre sıcak çiğ sütün üretim maliyetinin 30,70 TL’ye yükseldiğini açıkladı. Üretim maliyeti ile tavsiye fiyatı arasındaki fark litre başına 6,40 TL’ye çıkarken dernek, Ulusal Süt Konseyi’nin yeni süt fiyatının yanı sıra Ekim ve Kasım ayı üretim maliyetlerini de açıklamamasına tepki gösterdi."
+    },
     {
       "title": "Tarımdan Haber dört ay önce gündeme taşımıştı! Gönen’de tarım arazisine dökülen atığa 105 milyon TL ceza",
       "url": "https://www.tarimdanhaber.com/tarimdan-haber-dort-ay-once-gundeme-tasimisti-gonende-tarim-arazisine-dokulen-atiga-105-milyon-tl-ceza",
@@ -77,30 +101,6 @@
       "date": "2026-12-08",
       "summary": "Birleşmiş Milletler Gıda ve Tarım Örgütünün (FAO) 2026 yılı Gıda ve Tarımın Durumu raporunu değerlendiren Tarımdan Haber yazarı Ergin Kahveci, küresel tarımsal gıda sistemlerinde yaşanan yapısal dönüşümü Türkiye açısından ele aldı.",
       "content": "Birleşmiş Milletler Gıda ve Tarım Örgütünün (FAO) 2026 yılı Gıda ve Tarımın Durumu raporunu değerlendiren Tarımdan Haber yazarı Ergin Kahveci, küresel tarımsal gıda sistemlerinde yaşanan yapısal dönüşümü Türkiye açısından ele aldı."
-    },
-    {
-      "title": "2027 yılında geçerli birinci derece tarımsal örgütler listesi açıklandı! İşte belge almaya hak kazanan 268 kuruluş",
-      "url": "https://www.tarimdanhaber.com/2027-yilinda-gecerli-birinci-derece-tarimsal-orgutler-listesi-aciklandi-iste-belge-almaya-hak-kazanan-268-kurulus",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-08",
-      "summary": "Tarım ve Orman Bakanlığı, 2026 yılı tarımsal amaçlı örgütlerin derecelendirme sonuçlarını açıkladı. Türkiye genelinde 268 birlik ve kooperatif birinci derece tarımsal örgüt belgesi almaya hak kazandı. 2027 yılı boyunca geçerli olacak belgeler TODES üzerinden alınabilecek. İşte birinci derece tarımsa",
-      "content": "Tarım ve Orman Bakanlığı, 2026 yılı tarımsal amaçlı örgütlerin derecelendirme sonuçlarını açıkladı. Türkiye genelinde 268 birlik ve kooperatif birinci derece tarımsal örgüt belgesi almaya hak kazandı. 2027 yılı boyunca geçerli olacak belgeler TODES üzerinden alınabilecek. İşte birinci derece tarımsal örgütlerin tam listesi."
-    },
-    {
-      "title": "Birliğin ihmalinin faturası yetiştiriciye çıktı! Çorum’da koyun keçi üreticileri ilave destekten mahrum kaldı!",
-      "url": "https://www.tarimdanhaber.com/birligin-ihmalinin-faturasi-yetistiriciye-cikti-corumda-koyun-keci-ureticileri-ilave-destekten-mahrum-kaldi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-08",
-      "summary": "Tarım ve Orman Bakanlığının açıkladığı 2026 yılı birinci derece tarımsal örgütler listesinde Çorum Damızlık Koyun Keçi Yetiştiricileri Birliğinin yer almamasının arkasından dikkat çekici bir ihmal iddiası çıktı. Birliğin gerekli şartları karşılamasına rağmen evrakların zamanında sisteme yüklenmemesi",
-      "content": "Tarım ve Orman Bakanlığının açıkladığı 2026 yılı birinci derece tarımsal örgütler listesinde Çorum Damızlık Koyun Keçi Yetiştiricileri Birliğinin yer almamasının arkasından dikkat çekici bir ihmal iddiası çıktı. Birliğin gerekli şartları karşılamasına rağmen evrakların zamanında sisteme yüklenmemesi nedeniyle değerlendirmeye alınmadığı öğrenildi. Yönetim ve personelden kaynaklandığı belirtilen hatanın ekonomik faturası ise yetiştiriciye çıktı."
-    },
-    {
-      "title": "Hububat piyasasında dikkat çeken ayrışma! İki ürün arasındaki fiyat farkı bir haftada üç katına çıktı!",
-      "url": "https://www.tarimdanhaber.com/hububat-piyasasinda-dikkat-ceken-ayrisma-iki-urun-arasindaki-fiyat-farki-bir-haftada-uc-katina-cikti",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-08",
-      "summary": "Ticaret borsalarının 30 Kasım–4 Aralık haftasına ilişkin hububat fiyatları, ürünler arasındaki fiyat dengelerinde dikkat çekici değişimleri ortaya koydu. Çavdarın tonu bir haftada 1.278 TL yükselirken mısırın tonu 624 TL geriledi. İki ürün arasındaki fiyat farkı 914 TL'den 2.816 TL'ye çıktı. Ekmekli",
-      "content": "Ticaret borsalarının 30 Kasım–4 Aralık haftasına ilişkin hububat fiyatları, ürünler arasındaki fiyat dengelerinde dikkat çekici değişimleri ortaya koydu. Çavdarın tonu bir haftada 1.278 TL yükselirken mısırın tonu 624 TL geriledi. İki ürün arasındaki fiyat farkı 914 TL'den 2.816 TL'ye çıktı. Ekmeklik buğdayın son işlem gününde makarnalık buğdayı geçmesi ise haftanın bir diğer önemli gelişmesi oldu."
     }
   ],
   "commoditiesByBorsa": {
@@ -307,7 +307,6 @@
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
   "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
   "errors": [
-    "fx: fetch failed",
     "borsa 5ED10: fetch failed",
     "borsa 5KO10: fetch failed",
     "borsa 5ES10: fetch failed"
