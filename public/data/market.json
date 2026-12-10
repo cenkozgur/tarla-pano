@@ -1,43 +1,67 @@
 {
-  "updatedAt": "2026-12-09T19:17:21.253Z",
+  "updatedAt": "2026-12-10T08:19:22.146Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.06,
-      "sell": 51.07,
-      "change": 0.05
+      "buy": 51.09,
+      "sell": 51.1,
+      "change": 0.09
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.27,
-      "sell": 55.3,
-      "change": -0.42
+      "buy": 55.57,
+      "sell": 55.58,
+      "change": -0.14
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6116.64,
-      "sell": 6117.58,
-      "change": -0.92
+      "buy": 6185.35,
+      "sell": 6186.32,
+      "change": -2.14
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9996,
-      "sell": 10125,
-      "change": -1.21
+      "buy": 10086,
+      "sell": 10203,
+      "change": -2.64
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40905,
-      "sell": 41300,
-      "change": -0.91
+      "buy": 41429,
+      "sell": 41727,
+      "change": -2.4
     }
   ],
   "news": [
+    {
+      "title": "2027 yılı tarım sigortaları belli oldu! Çiftçiye hangi sigortada ne kadar devlet desteği verilecek?",
+      "url": "https://www.tarimdanhaber.com/2027-yili-tarim-sigortalari-belli-oldu-ciftciye-hangi-sigortada-ne-kadar-devlet-destegi-verilecek",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-10",
+      "summary": "2027 yılında TARSİM kapsamında sigortalanacak ürünler, riskler ve devlet prim desteği oranları Resmi Gazete’de yayımlandı. Tarım sigortalarında genel prim desteği yüzde 50 olarak belirlenirken, don riski ve köy bazlı verim sigortasında yüzde 70, belirli büyükbaş hayvan sigortalarında ise yüzde 60 de",
+      "content": "2027 yılında TARSİM kapsamında sigortalanacak ürünler, riskler ve devlet prim desteği oranları Resmi Gazete’de yayımlandı. Tarım sigortalarında genel prim desteği yüzde 50 olarak belirlenirken, don riski ve köy bazlı verim sigortasında yüzde 70, belirli büyükbaş hayvan sigortalarında ise yüzde 60 destek sağlanacak. Üç ilde köy bazlı verim sigortası parsel bazında uygulanacak."
+    },
+    {
+      "title": "Gelir koruma sigortasında yeni karar! Beş üründe fiyat ve verim kaybına yüzde 60 prim desteği",
+      "url": "https://www.tarimdanhaber.com/gelir-koruma-sigortasinda-yeni-karar-bes-urunde-fiyat-ve-verim-kaybina-yuzde-60-prim-destegi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-09",
+      "summary": "Tarım sigortalarına ilişkin Cumhurbaşkanı Kararı Resmi Gazete’de yayımlandı. Ekmeklik ve makarnalık buğday, arpa, çavdar ve tritikalede verim değişimi ve fiyat düşüşünden kaynaklanan gelir kaybı sigorta kapsamına alınırken, sigorta priminin yüzde 60’ı devlet tarafından karşılanacak. Düzenleme 1 Kası",
+      "content": "Tarım sigortalarına ilişkin Cumhurbaşkanı Kararı Resmi Gazete’de yayımlandı. Ekmeklik ve makarnalık buğday, arpa, çavdar ve tritikalede verim değişimi ve fiyat düşüşünden kaynaklanan gelir kaybı sigorta kapsamına alınırken, sigorta priminin yüzde 60’ı devlet tarafından karşılanacak. Düzenleme 1 Kasım 2026 tarihinden geçerli olacak."
+    },
+    {
+      "title": "Şekerde kriz derinleşiyor! Zam için Maliye’ye başvuran TÜRKŞEKER, 48 liralık şekeri 39,60 liraya düşürdü!",
+      "url": "https://www.tarimdanhaber.com/sekerde-kriz-derinlesiyor-zam-icin-maliyeye-basvuran-turkseker-48-liralik-sekeri-3960-liraya-dusurdu",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-09",
+      "summary": "Türkiye’de ihtiyaç fazlası şekerin 600 bin tonu bulduğu tahmin edilirken, artan üretim maliyetleri nedeniyle zam için Maliye’ye başvuran TÜRKŞEKER, Susurluk Şeker Fabrikasında yüzde 17,49 indirime giderek 60 gün vadeli satışa başladı. Piyasayı düzenlemesi beklenen TÜRKŞEKER’in bizzat fiyat kırması, ",
+      "content": "Türkiye’de ihtiyaç fazlası şekerin 600 bin tonu bulduğu tahmin edilirken, artan üretim maliyetleri nedeniyle zam için Maliye’ye başvuran TÜRKŞEKER, Susurluk Şeker Fabrikasında yüzde 17,49 indirime giderek 60 gün vadeli satışa başladı. Piyasayı düzenlemesi beklenen TÜRKŞEKER’in bizzat fiyat kırması, kamu, özel sektör ve kooperatif ayrımı olmaksızın bütün şeker sektöründeki mali krizi daha da derinleştirecek."
+    },
     {
       "title": "Türkiye’nin tarım haritası değişiyor! Konya lider ama İzmir aradaki farkı kapatıyor",
       "url": "https://www.tarimdanhaber.com/turkiyenin-tarim-haritasi-degisiyor-konya-lider-ama-izmir-aradaki-farki-kapatiyor",
@@ -77,30 +101,6 @@
       "date": "2026-12-08",
       "summary": "Brezilya, 2026 yılının ilk 11 ayında 1,3 milyon baş canlı sığır ihraç ederek yıllık ihracat rekorunu kırdı. Kasım ayında Brezilya’dan 67 bin 780 baş canlı sığır ithal eden Türkiye, ülkenin aylık ihracatının yüzde 49,69’unu tek başına karşıladı. Brezilya’nın canlı sığır ihracatından elde ettiği gelir",
       "content": "Brezilya, 2026 yılının ilk 11 ayında 1,3 milyon baş canlı sığır ihraç ederek yıllık ihracat rekorunu kırdı. Kasım ayında Brezilya’dan 67 bin 780 baş canlı sığır ithal eden Türkiye, ülkenin aylık ihracatının yüzde 49,69’unu tek başına karşıladı. Brezilya’nın canlı sığır ihracatından elde ettiği gelir ise 1,69 milyar dolara ulaştı."
-    },
-    {
-      "title": "Dünya piyasalarında üre fiyatları geriledi! Türkiye’de gübre fiyatları düşecek mi?",
-      "url": "https://www.tarimdanhaber.com/dunya-piyasalarinda-ure-fiyatlari-geriledi-turkiyede-gubre-fiyatlari-dusecek-mi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-08",
-      "summary": "Uluslararası gübre piyasasında üre fiyatları düşüşe geçti. Mısır’da granül ürenin ton fiyatı 460 dolara, Orta Doğu’da ise 380 dolara kadar geriledi. Türkiye açısından ithalat maliyetlerinde avantaj sağlayabilecek bu gelişmenin çiftçinin gübre alım fiyatlarına ne ölçüde yansıyacağı merak konusu oldu.",
-      "content": "Uluslararası gübre piyasasında üre fiyatları düşüşe geçti. Mısır’da granül ürenin ton fiyatı 460 dolara, Orta Doğu’da ise 380 dolara kadar geriledi. Türkiye açısından ithalat maliyetlerinde avantaj sağlayabilecek bu gelişmenin çiftçinin gübre alım fiyatlarına ne ölçüde yansıyacağı merak konusu oldu."
-    },
-    {
-      "title": "Sebze fidesi fiyatlarında rekabet ihlali! İşte ceza kesilen 16 firma ve üretici birliği",
-      "url": "https://www.tarimdanhaber.com/sebze-fidesi-fiyatlarinda-rekabet-ihlali-iste-ceza-kesilen-16-firma-ve-uretici-birligi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-08",
-      "summary": "Rekabet Kurumu, çiftçinin önemli üretim girdilerinden biri olan sebze fidesinde rekabet ihlali tespit etti. Fide fiyatları ve satış koşullarını birlikte belirlemeye yönelik anlaşma nedeniyle 16 işletme ile Fide Üreticileri Alt Birliğine toplam 81 milyon 395 bin lira ceza kesildi. İhlali kabul eden k",
-      "content": "Rekabet Kurumu, çiftçinin önemli üretim girdilerinden biri olan sebze fidesinde rekabet ihlali tespit etti. Fide fiyatları ve satış koşullarını birlikte belirlemeye yönelik anlaşma nedeniyle 16 işletme ile Fide Üreticileri Alt Birliğine toplam 81 milyon 395 bin lira ceza kesildi. İhlali kabul eden kuruluşların cezalarında yüzde 25 uzlaşma indirimi uygulandı."
-    },
-    {
-      "title": "Dünya tarımında güç dengeleri değişiyor! Çiftçi hem alırken hem satarken neden güç kaybediyor?",
-      "url": "https://www.tarimdanhaber.com/dunya-tariminda-guc-dengeleri-degisiyor-ciftci-hem-alirken-hem-satarken-neden-guc-kaybediyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-08",
-      "summary": "Birleşmiş Milletler Gıda ve Tarım Örgütünün (FAO) 2026 yılı Gıda ve Tarımın Durumu raporunu değerlendiren Tarımdan Haber yazarı Ergin Kahveci, küresel tarımsal gıda sistemlerinde yaşanan yapısal dönüşümü Türkiye açısından ele aldı.",
-      "content": "Birleşmiş Milletler Gıda ve Tarım Örgütünün (FAO) 2026 yılı Gıda ve Tarımın Durumu raporunu değerlendiren Tarımdan Haber yazarı Ergin Kahveci, küresel tarımsal gıda sistemlerinde yaşanan yapısal dönüşümü Türkiye açısından ele aldı."
     }
   ],
   "commoditiesByBorsa": {
@@ -254,24 +254,24 @@
     }
   ],
   "dieselByCity": {
-    "ANKARA": 86.8,
-    "ISTANBUL": 85.65,
-    "IZMIR": 87.1,
-    "KONYA": 88,
-    "ADANA": 87.7,
-    "BURSA": 86.7,
-    "ANTALYA": 88.2,
-    "SAMSUN": 87.4,
-    "TEKIRDAG": 86.6,
-    "CANAKKALE": 87.5
+    "ANKARA": 86.9,
+    "ISTANBUL": 85.8,
+    "IZMIR": 87.2,
+    "KONYA": 88.1,
+    "ADANA": 87.8,
+    "BURSA": 86.81,
+    "ANTALYA": 88.3,
+    "SAMSUN": 87.5,
+    "TEKIRDAG": 86.7,
+    "CANAKKALE": 87.6
   },
   "inputs": [
     {
       "key": "motorin",
       "name": "Motorin (mazot)",
       "unit": "₺/lt",
-      "price": 87.5,
-      "change": 0,
+      "price": 87.6,
+      "change": 0.11,
       "source": "CANAKKALE ort."
     },
     {
