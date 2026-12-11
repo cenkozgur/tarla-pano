@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-12-11T01:39:17.429Z",
+  "updatedAt": "2026-12-11T17:09:50.984Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.09,
-      "sell": 51.1,
-      "change": 0.09
+      "buy": 51.2,
+      "sell": 51.22,
+      "change": 0.21
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.57,
-      "sell": 55.58,
-      "change": -0.14
+      "buy": 55.28,
+      "sell": 55.29,
+      "change": 0.36
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6185.35,
-      "sell": 6186.32,
-      "change": -2.14
+      "buy": 6120.21,
+      "sell": 6121.26,
+      "change": 0.89
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 10086,
-      "sell": 10203,
-      "change": -2.64
+      "buy": 10006,
+      "sell": 10131,
+      "change": 0.96
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 41429,
-      "sell": 41727,
-      "change": -2.4
+      "buy": 41101,
+      "sell": 41484,
+      "change": 1.08
     }
   ],
   "news": [
+    {
+      "title": "TMO’nun 13 bin 400 ton buğdayı çalındı! Şevginler’in deposunda lisans askıdayken ELÜS işlemleri hangi sayımla açıldı?",
+      "url": "https://www.tarimdanhaber.com/tmonun-13-bin-400-ton-bugdayi-calindi-sevginlerin-deposunda-lisans-askidayken-elus-islemleri-hangi-sayimla-acildi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-11",
+      "summary": "Muş’un Bulanık ilçesinde Şevginler’in işlettiği özel lisanslı depodan TMO’ya ait 13 bin 400 ton buğday çalındı, yerine saman ve strafor dolduruldu. Ticaret Bakanlığı, Mart'ta askıya aldığı lisansı 14 gün sonra yeniden yürürlüğe koydu, Temmuz'da faaliyet iznini bir kez daha askıya aldı. Ağustos'ta is",
+      "content": "Muş’un Bulanık ilçesinde Şevginler’in işlettiği özel lisanslı depodan TMO’ya ait 13 bin 400 ton buğday çalındı, yerine saman ve strafor dolduruldu. Ticaret Bakanlığı, Mart'ta askıya aldığı lisansı 14 gün sonra yeniden yürürlüğe koydu, Temmuz'da faaliyet iznini bir kez daha askıya aldı. Ağustos'ta ise lisans askıda kalırken mevcut ürün senetlerinin borsada alım satımına yeniden izin verildi. Bu kararlar alınırken depoda kaç ton buğday vardı?"
+    },
     {
       "title": "Çorum’da tarlası olanlar dikkat! İki yerleşim yerinde zorunlu arazi toplulaştırması yapılacak",
       "url": "https://www.tarimdanhaber.com/corumda-tarlasi-olanlar-dikkat-iki-yerlesim-yerinde-zorunlu-arazi-toplulastirmasi-yapilacak",
@@ -93,14 +101,6 @@
       "date": "2026-12-10",
       "summary": "Et ve Süt Kurumu (ESK), 2027 yılı ithal besilik sığır satışları kapsamında 200 baş ve üzeri kapasiteye sahip işletmeler için iki yeni sözleşmeye davet listesi yayımladı. Besiciler 5-15 Ocak tarihleri arasında sözleşme imzalayacak, ödemelerini ise 28 Ocak'a kadar yapacak. Hayvan bedellerinde 2027 yıl",
       "content": "Et ve Süt Kurumu (ESK), 2027 yılı ithal besilik sığır satışları kapsamında 200 baş ve üzeri kapasiteye sahip işletmeler için iki yeni sözleşmeye davet listesi yayımladı. Besiciler 5-15 Ocak tarihleri arasında sözleşme imzalayacak, ödemelerini ise 28 Ocak'a kadar yapacak. Hayvan bedellerinde 2027 yılı Ocak ayı satış fiyatları esas alınacak."
-    },
-    {
-      "title": "Çin'e ihracatın kapısı açıldı, tavuk yetiştiricileri kümeslerin kapısını kapatma noktasında!",
-      "url": "https://www.tarimdanhaber.com/cine-ihracatin-kapisi-acildi-tavuk-yetistiricileri-kumeslerin-kapisini-kapatma-noktasinda",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-10",
-      "summary": "Tarım ve Orman Bakanlığı, Çin'in yaklaşık dört yıldır Türk kanatlı eti ve ürünlerine uyguladığı ithalat kısıtlamasını kaldırdığını müjdeledi. Ancak bu açıklamadan bir gün önce tavuk yetiştiricilerinin, ekonomik sorunlarına çözüm bulunmaması halinde 31 Aralık itibarıyla üretime devam edemeyecekleri y",
-      "content": "Tarım ve Orman Bakanlığı, Çin'in yaklaşık dört yıldır Türk kanatlı eti ve ürünlerine uyguladığı ithalat kısıtlamasını kaldırdığını müjdeledi. Ancak bu açıklamadan bir gün önce tavuk yetiştiricilerinin, ekonomik sorunlarına çözüm bulunmaması halinde 31 Aralık itibarıyla üretime devam edemeyecekleri yönündeki uyarısı gündeme gelmişti. Çin pazarının açılması, yetiştiricilerin yaşadığı hakediş sorununa çözüm olacak mı?"
     }
   ],
   "commoditiesByBorsa": {
@@ -254,8 +254,8 @@
     }
   ],
   "dieselByCity": {
-    "ANKARA": 86.93,
-    "ISTANBUL": 85.83,
+    "ANKARA": 86.8,
+    "ISTANBUL": 85.8,
     "IZMIR": 87.2,
     "KONYA": 88.1,
     "ADANA": 87.8,
@@ -271,7 +271,7 @@
       "name": "Motorin (mazot)",
       "unit": "₺/lt",
       "price": 87.25,
-      "change": -0.4,
+      "change": 0,
       "source": "CANAKKALE ort."
     },
     {
@@ -307,7 +307,6 @@
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
   "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
   "errors": [
-    "fx: fetch failed",
     "borsa 5ED10: fetch failed",
     "borsa 5KO10: fetch failed",
     "borsa 5ES10: fetch failed"
