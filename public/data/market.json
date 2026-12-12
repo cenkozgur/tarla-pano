@@ -1,43 +1,91 @@
 {
-  "updatedAt": "2026-12-11T17:09:50.984Z",
+  "updatedAt": "2026-12-12T08:46:16.934Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.2,
-      "sell": 51.22,
-      "change": 0.21
+      "buy": 51.19,
+      "sell": 51.21,
+      "change": 0.2
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.28,
-      "sell": 55.29,
-      "change": 0.36
+      "buy": 55.24,
+      "sell": 55.27,
+      "change": 0.3
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6120.21,
-      "sell": 6121.26,
-      "change": 0.89
+      "buy": 6123.95,
+      "sell": 6125,
+      "change": 0.95
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 10006,
-      "sell": 10131,
-      "change": 0.96
+      "buy": 10157,
+      "sell": 10290,
+      "change": 2.54
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 41101,
-      "sell": 41484,
-      "change": 1.08
+      "buy": 41720,
+      "sell": 42137,
+      "change": 2.67
     }
   ],
   "news": [
+    {
+      "title": "Su stresi nedir, nasıl hesaplanır? Türkiye su stresi yaşayan bir ülke mi?",
+      "url": "https://www.tarimdanhaber.com/su-stresi-nedir-nasil-hesaplanir-turkiye-su-stresi-yasayan-bir-ulke-mi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-12",
+      "summary": "Türkiye'nin su stresi oranı yüzde 24,2'den yüzde 36,6'ya yükselirken, çekilen toplam su içerisinde tarımın payı yüzde 85'e ulaştı. Peki su stresi nedir, nasıl hesaplanır? Su stresi ile kuraklık arasındaki fark nedir? Türkiye su kıtlığı tehlikesiyle karşı karşıya mı?",
+      "content": "Türkiye'nin su stresi oranı yüzde 24,2'den yüzde 36,6'ya yükselirken, çekilen toplam su içerisinde tarımın payı yüzde 85'e ulaştı. Peki su stresi nedir, nasıl hesaplanır? Su stresi ile kuraklık arasındaki fark nedir? Türkiye su kıtlığı tehlikesiyle karşı karşıya mı?"
+    },
+    {
+      "title": "Tarımdan Haber yazarı Hasan Yakup Cangüven, Ankara Kitap Fuarı'nda okurlarıyla buluşacak",
+      "url": "https://www.tarimdanhaber.com/tarimdan-haber-yazari-hasan-yakup-canguven-ankara-kitap-fuarinda-okurlariyla-bulusacak",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-12",
+      "summary": "Tarımdan Haber yazarı Hasan Yakup Cangüven, 2026 yılında yayımlanan “Kaşeli Jurnalciler” ve “Ve Şiirlerim” adlı eserlerini 24. Ankara Kitap Fuarı'nda okurları için imzalayacak.",
+      "content": "Tarımdan Haber yazarı Hasan Yakup Cangüven, 2026 yılında yayımlanan “Kaşeli Jurnalciler” ve “Ve Şiirlerim” adlı eserlerini 24. Ankara Kitap Fuarı'nda okurları için imzalayacak."
+    },
+    {
+      "title": "116 bin 100 TL çoban desteğinde SGK ayrıntısı! 210 günden fazla borcu olanlar dikkat",
+      "url": "https://www.tarimdanhaber.com/116-bin-100-tl-coban-desteginde-sgk-ayrintisi-210-gunden-fazla-borcu-olanlar-dikkat",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-12",
+      "summary": "2026 yılı çoban istihdam desteğinden yararlanmak isteyen küçükbaş hayvan yetiştiricileri için evrak teslim süreci devam ediyor. TÜRKYED Genel Başkanı Nihat Çelik, 116 bin 100 TL'lik destek için 5 Ocak 2027 tarihine dikkat çekerek hayvan sayısı, SGK primleri ve başvuru belgeleri konusunda önemli uyar",
+      "content": "2026 yılı çoban istihdam desteğinden yararlanmak isteyen küçükbaş hayvan yetiştiricileri için evrak teslim süreci devam ediyor. TÜRKYED Genel Başkanı Nihat Çelik, 116 bin 100 TL'lik destek için 5 Ocak 2027 tarihine dikkat çekerek hayvan sayısı, SGK primleri ve başvuru belgeleri konusunda önemli uyarılarda bulundu."
+    },
+    {
+      "title": "Tarımda toplam faktör verimliliği nedir, nasıl hesaplanır? Neden önemli?",
+      "url": "https://www.tarimdanhaber.com/tarimda-toplam-faktor-verimliligi-nedir-nasil-hesaplanir-neden-onemli",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-12",
+      "summary": "Bir çiftçinin aynı tarladan daha fazla ürün alması, verimliliğinin de arttığı anlamına geliyor mu? Tarımsal üretimde ülkelerin performansını ölçmek için kullanılan toplam faktör verimliliği (TFP), üretim artışının nasıl sağlandığını ortaya koyuyor. Peki toplam faktör verimliliği nedir, nasıl hesapla",
+      "content": "Bir çiftçinin aynı tarladan daha fazla ürün alması, verimliliğinin de arttığı anlamına geliyor mu? Tarımsal üretimde ülkelerin performansını ölçmek için kullanılan toplam faktör verimliliği (TFP), üretim artışının nasıl sağlandığını ortaya koyuyor. Peki toplam faktör verimliliği nedir, nasıl hesaplanır? Türkiye tarımsal verimlilikte ne durumda?"
+    },
+    {
+      "title": "Tarım ve Orman Bakanlığı taşra teşkilatına 128 personel alımı yapacak: İşte kadro dağılımı ve başvuru tarihleri",
+      "url": "https://www.tarimdanhaber.com/tarim-ve-orman-bakanligi-tasra-teskilatina-128-personel-alimi-yapacak-iste-kadro-dagilimi-ve-basvuru-tarihleri",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-11",
+      "summary": "Tarım ve Orman Bakanlığı Personel Genel Müdürlüğü, taşra teşkilatında görevlendirilmek üzere 657 sayılı Kanun'un 4/B maddesi kapsamında 128 sözleşmeli personel alımı yapacağını duyurdu. Başvurular 14-20 Aralık 2026 tarihleri arasında Kariyer Kapısı üzerinden alınacak.",
+      "content": "Tarım ve Orman Bakanlığı Personel Genel Müdürlüğü, taşra teşkilatında görevlendirilmek üzere 657 sayılı Kanun'un 4/B maddesi kapsamında 128 sözleşmeli personel alımı yapacağını duyurdu. Başvurular 14-20 Aralık 2026 tarihleri arasında Kariyer Kapısı üzerinden alınacak."
+    },
+    {
+      "title": "TMO'dan 13 bin 65 tonluk buğday açıklaması: Sorumluluk ve denetim Ticaret Bakanlığında",
+      "url": "https://www.tarimdanhaber.com/tmodan-13-bin-65-tonluk-bugday-aciklamasi-sorumluluk-ve-denetim-ticaret-bakanliginda",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-11",
+      "summary": "Toprak Mahsulleri Ofisi (TMO), Muş'un Bulanık ilçesindeki özel lisanslı depoda bulunan 40 bin tonluk ürünün tasfiyesi sonucunda 13 bin 65 ton ürünün eksik olduğunun kesinleştiğini açıkladı. Konu Ticaret Bakanlığı ve savcılığa taşındı.",
+      "content": "Toprak Mahsulleri Ofisi (TMO), Muş'un Bulanık ilçesindeki özel lisanslı depoda bulunan 40 bin tonluk ürünün tasfiyesi sonucunda 13 bin 65 ton ürünün eksik olduğunun kesinleştiğini açıkladı. Konu Ticaret Bakanlığı ve savcılığa taşındı."
+    },
     {
       "title": "TMO’nun 13 bin 400 ton buğdayı çalındı! Şevginler’in deposunda lisans askıdayken ELÜS işlemleri hangi sayımla açıldı?",
       "url": "https://www.tarimdanhaber.com/tmonun-13-bin-400-ton-bugdayi-calindi-sevginlerin-deposunda-lisans-askidayken-elus-islemleri-hangi-sayimla-acildi",
@@ -53,54 +101,6 @@
       "date": "2026-12-10",
       "summary": "Cumhurbaşkanı kararıyla Çorum’un Alaca ilçesine bağlı Denizhan Mahallesi ve Büyüksöğütözü köyünde zorunlu arazi toplulaştırması ve tarla içi geliştirme hizmetleri uygulanacak. Proje, DSİ 5. Bölge Müdürlüğü tarafından yürütülecek.",
       "content": "Cumhurbaşkanı kararıyla Çorum’un Alaca ilçesine bağlı Denizhan Mahallesi ve Büyüksöğütözü köyünde zorunlu arazi toplulaştırması ve tarla içi geliştirme hizmetleri uygulanacak. Proje, DSİ 5. Bölge Müdürlüğü tarafından yürütülecek."
-    },
-    {
-      "title": "Kavurmada indirim fiyattan mı yapıldı, etten mi? Et ve Süt Kurumu’nun indirimli kavurmasına tüketiciden tepki!",
-      "url": "https://www.tarimdanhaber.com/kavurmada-indirim-fiyattan-mi-yapildi-etten-mi-et-ve-sut-kurumunun-indirimli-kavurmasina-tuketiciden-tepki",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-10",
-      "summary": "Tarım Kredi Market'ten indirimli Et ve Süt Kurumu kavurması alan bir vatandaş, ürünün içeriğine tepki gösterdi. Kavurmanın yarısından fazlasının yağ olduğunu ileri süren vatandaş, Ticaret Bakanlığından ürünün incelenmesini istedi.",
-      "content": "Tarım Kredi Market'ten indirimli Et ve Süt Kurumu kavurması alan bir vatandaş, ürünün içeriğine tepki gösterdi. Kavurmanın yarısından fazlasının yağ olduğunu ileri süren vatandaş, Ticaret Bakanlığından ürünün incelenmesini istedi."
-    },
-    {
-      "title": "ESK'nın ithal besilik sığır satış ve karkas geri alım fiyatları belli oldu! Besici kaça alacak, kaça satacak?",
-      "url": "https://www.tarimdanhaber.com/esknin-ithal-besilik-sigir-satis-ve-karkas-geri-alim-fiyatlari-belli-oldu-besici-kaca-alacak-kaca-satacak",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-10",
-      "summary": "Et ve Süt Kurumu (ESK), Aralık 2026 dönemi ithal besilik sığır satış ve karkas geri alım fiyatlarını yayımladı. İthal besilik sığırların canlı kilogram satış fiyatı 340 TL ile 450 TL arasında değişirken, sözleşmeli besicilerden karkas geri alım fiyatı kilogram başına 605 TL olarak belirlendi. Fiyatl",
-      "content": "Et ve Süt Kurumu (ESK), Aralık 2026 dönemi ithal besilik sığır satış ve karkas geri alım fiyatlarını yayımladı. İthal besilik sığırların canlı kilogram satış fiyatı 340 TL ile 450 TL arasında değişirken, sözleşmeli besicilerden karkas geri alım fiyatı kilogram başına 605 TL olarak belirlendi. Fiyatlar 4 Ocak 2027'ye kadar geçerli olacak."
-    },
-    {
-      "title": "Lisanslı depoculuk desteği bekleyen çiftçiler dikkat! Askı listeleri yayımlandı",
-      "url": "https://www.tarimdanhaber.com/lisansli-depoculuk-destegi-bekleyen-ciftciler-dikkat-aski-listeleri-yayimlandi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-10",
-      "summary": "Kırklareli'nde 2026 yılı lisanslı depoculuk desteğine ilişkin icmal listeleri askıya çıkarıldı. Üreticilerin 13 Aralık'a kadar listeleri kontrol etmeleri, varsa itirazlarını 14-18 Aralık tarihleri arasında yapmaları gerekiyor.",
-      "content": "Kırklareli'nde 2026 yılı lisanslı depoculuk desteğine ilişkin icmal listeleri askıya çıkarıldı. Üreticilerin 13 Aralık'a kadar listeleri kontrol etmeleri, varsa itirazlarını 14-18 Aralık tarihleri arasında yapmaları gerekiyor."
-    },
-    {
-      "title": "Arılı kovan desteği bekleyen üreticiler dikkat! Askı süresi yarın sona eriyor",
-      "url": "https://www.tarimdanhaber.com/arili-kovan-destegi-bekleyen-ureticiler-dikkat-aski-suresi-yarin-sona-eriyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-10",
-      "summary": "Gümüşhane'de 2026 yılı arılı kovan desteklemesine ilişkin icmal listeleri askıya çıkarıldı. Arıcıların 11 Aralık'a kadar listeleri kontrol etmeleri, varsa itirazlarını 14-18 Aralık tarihleri arasında yapmaları gerekiyor.",
-      "content": "Gümüşhane'de 2026 yılı arılı kovan desteklemesine ilişkin icmal listeleri askıya çıkarıldı. Arıcıların 11 Aralık'a kadar listeleri kontrol etmeleri, varsa itirazlarını 14-18 Aralık tarihleri arasında yapmaları gerekiyor."
-    },
-    {
-      "title": "Yüzde 70 hibeli koyun kırkım makinesi başvuru sonuçları açıklandı! İşte hak kazanan üreticilerin listesi",
-      "url": "https://www.tarimdanhaber.com/yuzde-70-hibeli-koyun-kirkim-makinesi-basvuru-sonuclari-aciklandi-iste-hak-kazanan-ureticilerin-listesi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-10",
-      "summary": "Ordu İl Tarım ve Orman Müdürlüğü, yüzde 70 hibeli şaftlı koyun kırkım makinesi desteğine ilişkin başvuru sonuçlarını açıkladı. Destekten yararlanmaya hak kazanan 46 küçükbaş hayvan yetiştiricisinin 7 bin 200 TL katkı payını 14 Aralık'a kadar yatırması gerekiyor.",
-      "content": "Ordu İl Tarım ve Orman Müdürlüğü, yüzde 70 hibeli şaftlı koyun kırkım makinesi desteğine ilişkin başvuru sonuçlarını açıkladı. Destekten yararlanmaya hak kazanan 46 küçükbaş hayvan yetiştiricisinin 7 bin 200 TL katkı payını 14 Aralık'a kadar yatırması gerekiyor."
-    },
-    {
-      "title": "ESK ithal besilik sığırda iki yeni liste açıkladı! Besiciler için sözleşme ve ödeme takvimi belli oldu",
-      "url": "https://www.tarimdanhaber.com/esk-ithal-besilik-sigirda-iki-yeni-liste-acikladi-besiciler-icin-sozlesme-ve-odeme-takvimi-belli-oldu",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-10",
-      "summary": "Et ve Süt Kurumu (ESK), 2027 yılı ithal besilik sığır satışları kapsamında 200 baş ve üzeri kapasiteye sahip işletmeler için iki yeni sözleşmeye davet listesi yayımladı. Besiciler 5-15 Ocak tarihleri arasında sözleşme imzalayacak, ödemelerini ise 28 Ocak'a kadar yapacak. Hayvan bedellerinde 2027 yıl",
-      "content": "Et ve Süt Kurumu (ESK), 2027 yılı ithal besilik sığır satışları kapsamında 200 baş ve üzeri kapasiteye sahip işletmeler için iki yeni sözleşmeye davet listesi yayımladı. Besiciler 5-15 Ocak tarihleri arasında sözleşme imzalayacak, ödemelerini ise 28 Ocak'a kadar yapacak. Hayvan bedellerinde 2027 yılı Ocak ayı satış fiyatları esas alınacak."
     }
   ],
   "commoditiesByBorsa": {
