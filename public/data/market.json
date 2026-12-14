@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-13T13:54:34.170Z",
+  "updatedAt": "2026-12-14T04:52:59.324Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.19,
-      "sell": 51.21,
-      "change": 0.2
+      "buy": 51.22,
+      "sell": 51.24,
+      "change": 0.06
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.24,
-      "sell": 55.27,
-      "change": 0.3
+      "buy": 55.29,
+      "sell": 55.32,
+      "change": 0.09
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6123.95,
-      "sell": 6125,
-      "change": 0.95
+      "buy": 6099.37,
+      "sell": 6100.18,
+      "change": -0.41
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 10157,
-      "sell": 10290,
-      "change": 2.54
+      "buy": 9971,
+      "sell": 10084,
+      "change": 0.49
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 41720,
-      "sell": 42137,
-      "change": 2.67
+      "buy": 40959,
+      "sell": 41290,
+      "change": 0.6
     }
   ],
   "news": [
@@ -307,6 +307,7 @@
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
   "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
   "errors": [
+    "news: hiçbir haber kaynağı yanıt vermedi",
     "borsa 5ED10: fetch failed",
     "borsa 5KO10: fetch failed",
     "borsa 5ES10: fetch failed"
