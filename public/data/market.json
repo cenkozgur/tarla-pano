@@ -1,43 +1,59 @@
 {
-  "updatedAt": "2026-12-14T22:05:29.643Z",
+  "updatedAt": "2026-12-15T16:01:21.072Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.22,
-      "sell": 51.24,
-      "change": 0.06
+      "buy": 512475,
+      "sell": 512604,
+      "change": 5
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.29,
-      "sell": 55.32,
-      "change": 0.09
+      "buy": 551355,
+      "sell": 551439,
+      "change": 1
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6099.37,
-      "sell": 6100.18,
-      "change": -0.41
+      "buy": 60934,
+      "sell": 609442,
+      "change": 103
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9971,
-      "sell": 10084,
-      "change": 0.49
+      "buy": 9918,
+      "sell": 10055,
+      "change": 88
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40959,
-      "sell": 41290,
-      "change": 0.6
+      "buy": 40867,
+      "sell": 41166,
+      "change": 87
     }
   ],
   "news": [
+    {
+      "title": "Türkşeker’i eleştiren kooperatif başkanlarına Şeker-İş’ten ilginç çıkış! Dün sesi az çıkanlar bugün bağırıyor!",
+      "url": "https://www.tarimdanhaber.com/turksekeri-elestiren-kooperatif-baskanlarina-seker-isten-ilginc-cikis-dun-sesi-az-cikanlar-bugun-bagiriyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-15",
+      "summary": "Şeker fabrikalarının maliyetinin altında şeker satmak zorunda kaldığı, kooperatif başkanlarının kepenk indirme uyarısında bulunduğu bir dönemde Şeker-İş Genel Başkanı İsa Gök’ün açıklamaları dikkat çekti. Türkşeker Genel Müdürü Muhiddin Şahin’e yönelik eleştirilerin ardından, kooperatif başkanlarını",
+      "content": "Şeker fabrikalarının maliyetinin altında şeker satmak zorunda kaldığı, kooperatif başkanlarının kepenk indirme uyarısında bulunduğu bir dönemde Şeker-İş Genel Başkanı İsa Gök’ün açıklamaları dikkat çekti. Türkşeker Genel Müdürü Muhiddin Şahin’e yönelik eleştirilerin ardından, kooperatif başkanlarının salondan ayrıldığı sempozyumun sonunda kürsüye çıkan Gök, dün kazanırken sesi az çıkanların bugün bağırmaya başlamasını samimiyetsizlik olarak değerlendirdi."
+    },
+    {
+      "title": "İthal besilik hayvan tesliminde sorun yaşayan üreticiler için komisyon kuruluyor!",
+      "url": "https://www.tarimdanhaber.com/ithal-besilik-hayvan-tesliminde-sorun-yasayan-ureticiler-icin-komisyon-kuruluyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-14",
+      "summary": "Türkiye Kırmızı Et Üreticileri Merkez Birliği, ithal besilik sığır tesliminde sorun yaşayan besicilerin mağduriyetlerinin giderilmesi amacıyla Et ve Süt Kurumu yetkililerinin de katılımıyla komisyon kurulacağını açıkladı. Üreticilerin işletmelerinde yerinde inceleme yapılacağı ve limandaki hayvan yü",
+      "content": "Türkiye Kırmızı Et Üreticileri Merkez Birliği, ithal besilik sığır tesliminde sorun yaşayan besicilerin mağduriyetlerinin giderilmesi amacıyla Et ve Süt Kurumu yetkililerinin de katılımıyla komisyon kurulacağını açıkladı. Üreticilerin işletmelerinde yerinde inceleme yapılacağı ve limandaki hayvan yüklemelerine de Birlik yetkililerinin nezaret edeceği belirtildi."
+    },
     {
       "title": "Soğuksu’da anne boz ayı ve kardeşi öldürüldü! Talimatı kim verdi? İşte o resmi yazışmalar!",
       "url": "https://www.tarimdanhaber.com/soguksuda-anne-boz-ayi-ve-kardesi-olduruldu-talimati-kim-verdi-iste-o-resmi-yazismalar",
@@ -85,22 +101,6 @@
       "date": "2026-12-13",
       "summary": "TMO'ya ait 13 bin 100 ton buğdayın kaybolduğu Muş'taki lisanslı depoyla ilgili Ticaret Bakanlığından açıklama gelirken, Tarımdan Haber yeni bir belgeye ulaştı. Şevginler'in Van'ın Tuşba ilçesindeki 26 bin 600 ton kapasiteli deposunun da faaliyet izin belgesinin 9 Kasım'dan itibaren askıya alındığı o",
       "content": "TMO'ya ait 13 bin 100 ton buğdayın kaybolduğu Muş'taki lisanslı depoyla ilgili Ticaret Bakanlığından açıklama gelirken, Tarımdan Haber yeni bir belgeye ulaştı. Şevginler'in Van'ın Tuşba ilçesindeki 26 bin 600 ton kapasiteli deposunun da faaliyet izin belgesinin 9 Kasım'dan itibaren askıya alındığı ortaya çıktı. İki depoyla ilgili işlemlerde aynı tarihin öne çıkması ise dikkat çekti."
-    },
-    {
-      "title": "Tarımdan Haber yazdı, Ticaret Bakanlığı sessizliğini bozdu! Buğdayın eksildiği Temmuz'da tespit edilmiş",
-      "url": "https://www.tarimdanhaber.com/tarimdan-haber-yazdi-ticaret-bakanligi-sessizligini-bozdu-bugdayin-eksildigi-temmuzda-tespit-edilmis",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-13",
-      "summary": "TMO’nun Muş’taki lisanslı depoda binlerce ton buğdayının kaybolmasıyla ilgili Tarımdan Haber’in gündeme getirdiği soruların ardından Ticaret Bakanlığı sessizliğini bozdu. Bakanlığın açıklamasıyla Temmuz ayında 5 bin 200 ton buğdayın eksik olduğunun tespit edildiği, depo boşaltıldığında ise açığın 13",
-      "content": "TMO’nun Muş’taki lisanslı depoda binlerce ton buğdayının kaybolmasıyla ilgili Tarımdan Haber’in gündeme getirdiği soruların ardından Ticaret Bakanlığı sessizliğini bozdu. Bakanlığın açıklamasıyla Temmuz ayında 5 bin 200 ton buğdayın eksik olduğunun tespit edildiği, depo boşaltıldığında ise açığın 13 bin 100 ton olduğunun ortaya çıktığı öğrenildi. Bakanlık, ürünün altına strafor köpükle düzenek kurulduğunu da doğruladı."
-    },
-    {
-      "title": "Suudi Arabistan çölde süt üretiminin formülünü buldu! Yemi Amerika’da üretiyor, sütü çölde",
-      "url": "https://www.tarimdanhaber.com/suudi-arabistan-colde-sut-uretiminin-formulunu-buldu-yemi-amerikada-uretiyor-sutu-colde",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-13",
-      "summary": "Tarım ekonomisi ve tarımsal verimlilik üzerine yaptığı analizlerle dikkat çeken Tarımdan Haber yazarı Ergin Kahveci, Suudi Arabistan’ın çöl koşullarında kurduğu dev süt üretim modelini gündeme taşıdı. Yeraltı su kaynaklarını korumak için ABD ve Arjantin’de yem üreten Almarai, 8 çiftliğinde yılda 1,5",
-      "content": "Tarım ekonomisi ve tarımsal verimlilik üzerine yaptığı analizlerle dikkat çeken Tarımdan Haber yazarı Ergin Kahveci, Suudi Arabistan’ın çöl koşullarında kurduğu dev süt üretim modelini gündeme taşıdı. Yeraltı su kaynaklarını korumak için ABD ve Arjantin’de yem üreten Almarai, 8 çiftliğinde yılda 1,5 milyar litre süt üretiyor. Suudi Arabistan’ın süt ürünlerinde kendine yeterlilik oranı ise yüzde 131’e ulaştı."
     }
   ],
   "commoditiesByBorsa": {
@@ -307,7 +307,6 @@
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
   "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
   "errors": [
-    "fx: fetch failed",
     "borsa 5ED10: fetch failed",
     "borsa 5KO10: fetch failed",
     "borsa 5ES10: fetch failed"
