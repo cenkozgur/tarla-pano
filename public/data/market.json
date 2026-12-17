@@ -1,43 +1,59 @@
 {
-  "updatedAt": "2026-12-17T06:25:05.354Z",
+  "updatedAt": "2026-12-17T13:39:11.271Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.28,
-      "sell": 51.33,
-      "change": 0.06
+      "buy": 513009,
+      "sell": 513136,
+      "change": 6
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 54.82,
-      "sell": 54.87,
-      "change": 0.18
+      "buy": 550719,
+      "sell": 550857,
+      "change": 61
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6041.8,
-      "sell": 6042.84,
-      "change": 0.19
+      "buy": 60773,
+      "sell": 607834,
+      "change": 78
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9875,
-      "sell": 10025,
-      "change": 0.16
+      "buy": 9926,
+      "sell": 10042,
+      "change": 33
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40687,
-      "sell": 41046,
-      "change": 0.17
+      "buy": 40825,
+      "sell": 41084,
+      "change": 26
     }
   ],
   "news": [
+    {
+      "title": "Mahkeme kararıyla yayından kaldırılmıştır",
+      "url": "https://www.tarimdanhaber.com/mahkeme-karariyla-yayindan-kaldirilmistir",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-17",
+      "summary": "Ulaşmak istediğiniz haber, Ankara 1. Sulh Ceza Hâkimliğinin 16 Aralık 2026 tarihli ve 2026/19398 D.İş sayılı kararı doğrultusunda yayından kaldırılmıştır.\n\nKamuoyunun bilgisine sunarız.\n\nTarımdan Haber ana sayfasına dönmek için tıklayınız.",
+      "content": "Ulaşmak istediğiniz haber, Ankara 1. Sulh Ceza Hâkimliğinin 16 Aralık 2026 tarihli ve 2026/19398 D.İş sayılı kararı doğrultusunda yayından kaldırılmıştır.\n\nKamuoyunun bilgisine sunarız.\n\nTarımdan Haber ana sayfasına dönmek için tıklayınız."
+    },
+    {
+      "title": "Erişim engelinin haberine de erişim engeli! Tarımdan Haber’e bir karar daha",
+      "url": "https://www.tarimdanhaber.com/erisim-engelinin-haberine-de-erisim-engeli-tarimdan-habere-bir-karar-daha",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-17",
+      "summary": "Tarımdan Haber’in 65 binin üzerinde takipçisi bulunan X hesabının ardından Tarım ve Orman Bakan Yardımcısı Ebubekir Gizligider ile ilgili iki haberine erişim engeli kararı verilmişti. Şimdi de söz konusu erişim engeli kararlarını kamuoyuna duyuran haber hakkında erişim engeli kararı verildi.",
+      "content": "Tarımdan Haber’in 65 binin üzerinde takipçisi bulunan X hesabının ardından Tarım ve Orman Bakan Yardımcısı Ebubekir Gizligider ile ilgili iki haberine erişim engeli kararı verilmişti. Şimdi de söz konusu erişim engeli kararlarını kamuoyuna duyuran haber hakkında erişim engeli kararı verildi."
+    },
     {
       "title": "Bakan Yumaklı’ya Çumra hatırlatması! TMO kapıda beklerken de 300 tır buğdayı çalınmıştı!",
       "url": "https://www.tarimdanhaber.com/bakan-yumakliya-cumra-hatirlatmasi-tmo-kapida-beklerken-de-300-tir-bugdayi-calinmisti",
@@ -85,22 +101,6 @@
       "date": "2026-12-14",
       "summary": "TMO'ya ait 13 bin 100 ton buğdayın eksik çıktığı Muş'taki lisanslı depoyla ilgili Tarımdan Haber'in yayımladığı özel habere Van Ticaret Borsasından düzeltme ve cevap yazısı geldi. Borsa, hizmet binasının haber görselinden kaldırılmasını isterken, açıklamasında “özel bir şirket” olarak ifade ettiği l",
       "content": "TMO'ya ait 13 bin 100 ton buğdayın eksik çıktığı Muş'taki lisanslı depoyla ilgili Tarımdan Haber'in yayımladığı özel habere Van Ticaret Borsasından düzeltme ve cevap yazısı geldi. Borsa, hizmet binasının haber görselinden kaldırılmasını isterken, açıklamasında “özel bir şirket” olarak ifade ettiği lisanslı depo işletmesinin yönetim kurulu başkanının aynı zamanda kendi Meclis Başkanı olduğuna değinmedi."
-    },
-    {
-      "title": "Türkiye'nin görünmeyen ihracatı! Tarım ürünleriyle yılda 20 milyar metreküp su ihraç ediyoruz",
-      "url": "https://www.tarimdanhaber.com/turkiyenin-gorunmeyen-ihracati-tarim-urunleriyle-yilda-20-milyar-metrekup-su-ihrac-ediyoruz",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-14",
-      "summary": "Türkiye'nin tarım ürünleri ihracatıyla birlikte ne kadar su ihraç ettiğini biliyor musunuz? 2026 yılında yayımlanan bilimsel bir araştırmaya göre Türkiye, incelenen 29 tarımsal ve hayvansal ürün üzerinden yılda ortalama 20 milyar metreküp sanal su ihraç ediyor. Peki, sanal su nedir, nasıl hesaplanır",
-      "content": "Türkiye'nin tarım ürünleri ihracatıyla birlikte ne kadar su ihraç ettiğini biliyor musunuz? 2026 yılında yayımlanan bilimsel bir araştırmaya göre Türkiye, incelenen 29 tarımsal ve hayvansal ürün üzerinden yılda ortalama 20 milyar metreküp sanal su ihraç ediyor. Peki, sanal su nedir, nasıl hesaplanır? Türkiye en fazla hangi ürünlerle su ihraç ediyor? Sanal su ticareti tarımsal üretimin geleceğini nasıl etkiliyor?"
-    },
-    {
-      "title": "ESK'dan gelir garantili ithal hayvan aldılar! Bir aydır ahırlarındaki zarara çözüm arıyorlar",
-      "url": "https://www.tarimdanhaber.com/eskdan-gelir-garantili-ithal-hayvan-aldilar-bir-aydir-ahirlarindaki-zarara-cozum-ariyorlar",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-13",
-      "summary": "Mersin Taşucu Limanı'nda başlayan ve TBMM gündemine taşınan ithal hayvan krizinde aradan bir ay geçmesine rağmen üreticilerin mağduriyeti devam ediyor. Hayvan ölümleri, sakatlıklar, veteriner ve ilaç masraflarıyla karşı karşıya kalan Malatyalı 45 besici, uğradıkları maddi zararların nasıl karşılanac",
-      "content": "Mersin Taşucu Limanı'nda başlayan ve TBMM gündemine taşınan ithal hayvan krizinde aradan bir ay geçmesine rağmen üreticilerin mağduriyeti devam ediyor. Hayvan ölümleri, sakatlıklar, veteriner ve ilaç masraflarıyla karşı karşıya kalan Malatyalı 45 besici, uğradıkları maddi zararların nasıl karşılanacağının açıklanmasını istiyor. Üreticiler, Malatya Kırmızı Et Üreticileri Birliği Başkanı Mehmet Taneli'ye de sitem etti."
     }
   ],
   "commoditiesByBorsa": {
@@ -129,10 +129,10 @@
           "key": "aycicegi",
           "name": "Ayçiçeği (yağlık)",
           "unit": "₺/kg",
-          "price": 32.01,
-          "change": 0,
+          "price": 33.44,
+          "change": 4.47,
           "source": "Edirne TB",
-          "date": "2026-12-16"
+          "date": "2026-12-17"
         },
         {
           "key": "kanola",
@@ -239,10 +239,10 @@
       "key": "aycicegi",
       "name": "Ayçiçeği (yağlık)",
       "unit": "₺/kg",
-      "price": 32.01,
-      "change": 0,
+      "price": 33.44,
+      "change": 4.47,
       "source": "Edirne TB",
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     {
       "key": "kanola",
@@ -307,6 +307,15 @@
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
   "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
   "errors": [
-    "fx: fetch failed"
+    "mazot ANKARA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot ISTANBUL: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot IZMIR: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot KONYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot ADANA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot BURSA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot ANTALYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot SAMSUN: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot TEKIRDAG: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot CANAKKALE: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   ]
 }
