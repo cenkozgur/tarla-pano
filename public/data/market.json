@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-17T18:40:02.961Z",
+  "updatedAt": "2026-12-17T22:30:54.356Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51299,
-      "sell": 513049,
-      "change": 5
+      "buy": 51.39,
+      "sell": 51.44,
+      "change": 0.22
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 550954,
-      "sell": 551149,
-      "change": 66
+      "buy": 55.15,
+      "sell": 55.25,
+      "change": 0.05
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 611287,
-      "sell": 611381,
-      "change": 137
+      "buy": 6104.9,
+      "sell": 6105.85,
+      "change": -0.09
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9991,
-      "sell": 10119,
-      "change": 11
+      "buy": 9967,
+      "sell": 10099,
+      "change": -0.07
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 41089,
-      "sell": 41397,
-      "change": 102
+      "buy": 40990,
+      "sell": 41317,
+      "change": -0.07
     }
   ],
   "news": [
@@ -130,7 +130,7 @@
           "name": "Ayçiçeği (yağlık)",
           "unit": "₺/kg",
           "price": 33.44,
-          "change": 4.47,
+          "change": 0,
           "source": "Edirne TB",
           "date": "2026-12-17"
         },
@@ -240,7 +240,7 @@
       "name": "Ayçiçeği (yağlık)",
       "unit": "₺/kg",
       "price": 33.44,
-      "change": 4.47,
+      "change": 0,
       "source": "Edirne TB",
       "date": "2026-12-17"
     },
@@ -305,20 +305,5 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
-  "errors": [
-    "borsa 5ED10: fetch failed",
-    "borsa 5KO10: fetch failed",
-    "borsa 5ES10: fetch failed",
-    "mazot ANKARA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ISTANBUL: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot IZMIR: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot KONYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ADANA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot BURSA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ANTALYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot SAMSUN: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot TEKIRDAG: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot CANAKKALE: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  ]
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
 }
