@@ -1,43 +1,59 @@
 {
-  "updatedAt": "2026-12-17T13:39:11.271Z",
+  "updatedAt": "2026-12-17T18:40:02.961Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 513009,
-      "sell": 513136,
-      "change": 6
+      "buy": 51299,
+      "sell": 513049,
+      "change": 5
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 550719,
-      "sell": 550857,
-      "change": 61
+      "buy": 550954,
+      "sell": 551149,
+      "change": 66
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 60773,
-      "sell": 607834,
-      "change": 78
+      "buy": 611287,
+      "sell": 611381,
+      "change": 137
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9926,
-      "sell": 10042,
-      "change": 33
+      "buy": 9991,
+      "sell": 10119,
+      "change": 11
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40825,
-      "sell": 41084,
-      "change": 26
+      "buy": 41089,
+      "sell": 41397,
+      "change": 102
     }
   ],
   "news": [
+    {
+      "title": "Avrupa’da da çiftçinin hesabı şaştı! Süt yüzde 14 düştü, gübre yüzde 12 arttı",
+      "url": "https://www.tarimdanhaber.com/avrupada-da-ciftcinin-hesabi-sasti-sut-yuzde-14-dustu-gubre-yuzde-12-artti",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-17",
+      "summary": "Avrupa Birliği’nde 2026 yılında tarım ürünlerinin üretici fiyatları ortalama yüzde 3 gerilerken tarımsal girdi fiyatları yüzde 5 arttı. Süt fiyatları yüzde 14, zeytinyağı fiyatları yüzde 8 düşerken enerji fiyatları yüzde 17, gübre fiyatları ise yüzde 12 yükseldi.",
+      "content": "Avrupa Birliği’nde 2026 yılında tarım ürünlerinin üretici fiyatları ortalama yüzde 3 gerilerken tarımsal girdi fiyatları yüzde 5 arttı. Süt fiyatları yüzde 14, zeytinyağı fiyatları yüzde 8 düşerken enerji fiyatları yüzde 17, gübre fiyatları ise yüzde 12 yükseldi."
+    },
+    {
+      "title": "Tarım Bakanlığı için sürpriz isim! Fehmi Çalmuk’tan Kasım Gülpınar kulisi",
+      "url": "https://www.tarimdanhaber.com/tarim-bakanligi-icin-surpriz-isim-fehmi-calmuktan-kasim-gulpinar-kulisi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-17",
+      "summary": "Tarım ve Orman Bakanlığı için Ankara kulislerinde sürpriz bir isim gündeme geldi. Gazeteci Fehmi Çalmuk, Cumhurbaşkanı Erdoğan ile görüşen Şanlıurfa Büyükşehir Belediye Başkanı Mehmet Kasım Gülpınar’ın AK Parti’ye geçmesi halinde Tarım ve Orman Bakanı olabileceğini öne sürdü.",
+      "content": "Tarım ve Orman Bakanlığı için Ankara kulislerinde sürpriz bir isim gündeme geldi. Gazeteci Fehmi Çalmuk, Cumhurbaşkanı Erdoğan ile görüşen Şanlıurfa Büyükşehir Belediye Başkanı Mehmet Kasım Gülpınar’ın AK Parti’ye geçmesi halinde Tarım ve Orman Bakanı olabileceğini öne sürdü."
+    },
     {
       "title": "Mahkeme kararıyla yayından kaldırılmıştır",
       "url": "https://www.tarimdanhaber.com/mahkeme-karariyla-yayindan-kaldirilmistir",
@@ -85,22 +101,6 @@
       "date": "2026-12-14",
       "summary": "Soğuksu Milli Parkı’nda iki boz ayının öldürülmesinin ardından Milli Park Müdürü görevden alındı ancak karar sürecine ilişkin sessizlik sürüyor. Tarımdan Haber’in ulaştığı resmi yazışmalar, insan ölümü ve yaralanması olmadığı bildirilmesine rağmen avlattırma konusunun Genel Müdürlükçe incelendiğini ",
       "content": "Soğuksu Milli Parkı’nda iki boz ayının öldürülmesinin ardından Milli Park Müdürü görevden alındı ancak karar sürecine ilişkin sessizlik sürüyor. Tarımdan Haber’in ulaştığı resmi yazışmalar, insan ölümü ve yaralanması olmadığı bildirilmesine rağmen avlattırma konusunun Genel Müdürlükçe incelendiğini ve sahadan çıkarma talimatının Genel Müdür Yardımcısı Veteriner Hekim Paşa Enver Baysa tarafından imzalandığını ortaya koyuyor. Peki soruşturma talimatı verenlere de uzanacak mı?"
-    },
-    {
-      "title": "Şeker-İş’in sempozyumunda Türkşeker Genel Müdürüne tepki! Böyle giderse kepenk indireceğiz!",
-      "url": "https://www.tarimdanhaber.com/seker-isin-sempozyumunda-turkseker-genel-mudurune-tepki-boyle-giderse-kepenk-indirecegiz",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-14",
-      "summary": "Şeker sektöründe üç yıldır çözülemeyen stok krizi, Şeker-İş Sendikasının düzenlediği sempozyuma damga vurdu. Türkşeker’in 48 liralık şekeri 39,60 liradan iki ay vadeli satışa açmasına tepki gösteren PANKOBİRLİK Başkanı Erkoyuncu, “Böyle giderse gelecek yıl biz kepenk indireceğiz” derken, Kayseri Şek",
-      "content": "Şeker sektöründe üç yıldır çözülemeyen stok krizi, Şeker-İş Sendikasının düzenlediği sempozyuma damga vurdu. Türkşeker’in 48 liralık şekeri 39,60 liradan iki ay vadeli satışa açmasına tepki gösteren PANKOBİRLİK Başkanı Erkoyuncu, “Böyle giderse gelecek yıl biz kepenk indireceğiz” derken, Kayseri Şeker Yönetim Kurulu Başkanı Hüseyin Akay, “Şeker sektörü SOS veriyor” uyarısında bulundu."
-    },
-    {
-      "title": "Van Ticaret Borsasından dikkat çeken açıklama! Üç paragrafta Meclis Başkanının adı bile geçmedi!",
-      "url": "https://www.tarimdanhaber.com/van-ticaret-borsasindan-dikkat-ceken-aciklama-uc-paragrafta-meclis-baskaninin-adi-bile-gecmedi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-14",
-      "summary": "TMO'ya ait 13 bin 100 ton buğdayın eksik çıktığı Muş'taki lisanslı depoyla ilgili Tarımdan Haber'in yayımladığı özel habere Van Ticaret Borsasından düzeltme ve cevap yazısı geldi. Borsa, hizmet binasının haber görselinden kaldırılmasını isterken, açıklamasında “özel bir şirket” olarak ifade ettiği l",
-      "content": "TMO'ya ait 13 bin 100 ton buğdayın eksik çıktığı Muş'taki lisanslı depoyla ilgili Tarımdan Haber'in yayımladığı özel habere Van Ticaret Borsasından düzeltme ve cevap yazısı geldi. Borsa, hizmet binasının haber görselinden kaldırılmasını isterken, açıklamasında “özel bir şirket” olarak ifade ettiği lisanslı depo işletmesinin yönetim kurulu başkanının aynı zamanda kendi Meclis Başkanı olduğuna değinmedi."
     }
   ],
   "commoditiesByBorsa": {
@@ -307,6 +307,9 @@
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
   "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
   "errors": [
+    "borsa 5ED10: fetch failed",
+    "borsa 5KO10: fetch failed",
+    "borsa 5ES10: fetch failed",
     "mazot ANKARA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
     "mazot ISTANBUL: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
     "mazot IZMIR: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
