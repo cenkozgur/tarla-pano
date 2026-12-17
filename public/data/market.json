@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-16T18:23:40.513Z",
+  "updatedAt": "2026-12-17T00:30:47.794Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.27,
-      "sell": 51.28,
-      "change": 0.05
+      "buy": 51.28,
+      "sell": 51.33,
+      "change": 0.06
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 54.72,
-      "sell": 54.74,
-      "change": -0.89
+      "buy": 54.82,
+      "sell": 54.87,
+      "change": 0.18
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5965.21,
-      "sell": 5966.15,
-      "change": -2.23
+      "buy": 6041.8,
+      "sell": 6042.84,
+      "change": 0.19
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9751,
-      "sell": 9901,
-      "change": -1.66
+      "buy": 9875,
+      "sell": 10025,
+      "change": 0.16
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40179,
-      "sell": 40535,
-      "change": -1.66
+      "buy": 40687,
+      "sell": 41046,
+      "change": 0.17
     }
   ],
   "news": [
@@ -130,7 +130,7 @@
           "name": "Ayçiçeği (yağlık)",
           "unit": "₺/kg",
           "price": 32.01,
-          "change": -0.68,
+          "change": 0,
           "source": "Edirne TB",
           "date": "2026-12-16"
         },
@@ -240,7 +240,7 @@
       "name": "Ayçiçeği (yağlık)",
       "unit": "₺/kg",
       "price": 32.01,
-      "change": -0.68,
+      "change": 0,
       "source": "Edirne TB",
       "date": "2026-12-16"
     },
