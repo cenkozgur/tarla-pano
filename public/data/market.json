@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-12-17T22:30:54.356Z",
+  "updatedAt": "2026-12-18T01:39:36.670Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.39,
-      "sell": 51.44,
+      "buy": 51.4,
+      "sell": 51.43,
       "change": 0.22
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.15,
-      "sell": 55.25,
-      "change": 0.05
+      "buy": 55.25,
+      "sell": 55.26,
+      "change": 0.15
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6104.9,
-      "sell": 6105.85,
-      "change": -0.09
+      "buy": 6123.01,
+      "sell": 6124.02,
+      "change": 0.2
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9967,
-      "sell": 10099,
-      "change": -0.07
+      "buy": 9995,
+      "sell": 10128,
+      "change": 0.22
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40990,
-      "sell": 41317,
-      "change": -0.07
+      "buy": 41107,
+      "sell": 41433,
+      "change": 0.21
     }
   ],
   "news": [
+    {
+      "title": "Tarım Bakanlığında 7 yıllık hukuk mücadelesi, birkaç günlük başkanlık!",
+      "url": "https://www.tarimdanhaber.com/tarim-bakanliginda-7-yillik-hukuk-mucadelesi-birkac-gunluk-baskanlik",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-17",
+      "summary": "Tarım ve Orman Bakanlığı Eğitim ve Yayın Dairesi Başkanı İsa Sertkaya’nın Cumhurbaşkanı kararıyla görevden alınmasının perde arkasından 7 yıllık bir hukuk mücadelesi çıktı. 2019 yılında görevden alınan Sertkaya’nın Danıştay kararıyla görevine döndüğü, ancak birkaç gün sonra yeniden görevden alındığı",
+      "content": "Tarım ve Orman Bakanlığı Eğitim ve Yayın Dairesi Başkanı İsa Sertkaya’nın Cumhurbaşkanı kararıyla görevden alınmasının perde arkasından 7 yıllık bir hukuk mücadelesi çıktı. 2019 yılında görevden alınan Sertkaya’nın Danıştay kararıyla görevine döndüğü, ancak birkaç gün sonra yeniden görevden alındığı öğrenildi."
+    },
     {
       "title": "Avrupa’da da çiftçinin hesabı şaştı! Süt yüzde 14 düştü, gübre yüzde 12 arttı",
       "url": "https://www.tarimdanhaber.com/avrupada-da-ciftcinin-hesabi-sasti-sut-yuzde-14-dustu-gubre-yuzde-12-artti",
@@ -93,14 +101,6 @@
       "date": "2026-12-14",
       "summary": "Türkiye Kırmızı Et Üreticileri Merkez Birliği, ithal besilik sığır tesliminde sorun yaşayan besicilerin mağduriyetlerinin giderilmesi amacıyla Et ve Süt Kurumu yetkililerinin de katılımıyla komisyon kurulacağını açıkladı. Üreticilerin işletmelerinde yerinde inceleme yapılacağı ve limandaki hayvan yü",
       "content": "Türkiye Kırmızı Et Üreticileri Merkez Birliği, ithal besilik sığır tesliminde sorun yaşayan besicilerin mağduriyetlerinin giderilmesi amacıyla Et ve Süt Kurumu yetkililerinin de katılımıyla komisyon kurulacağını açıkladı. Üreticilerin işletmelerinde yerinde inceleme yapılacağı ve limandaki hayvan yüklemelerine de Birlik yetkililerinin nezaret edeceği belirtildi."
-    },
-    {
-      "title": "Soğuksu’da anne boz ayı ve kardeşi öldürüldü! Talimatı kim verdi? İşte o resmi yazışmalar!",
-      "url": "https://www.tarimdanhaber.com/soguksuda-anne-boz-ayi-ve-kardesi-olduruldu-talimati-kim-verdi-iste-o-resmi-yazismalar",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-14",
-      "summary": "Soğuksu Milli Parkı’nda iki boz ayının öldürülmesinin ardından Milli Park Müdürü görevden alındı ancak karar sürecine ilişkin sessizlik sürüyor. Tarımdan Haber’in ulaştığı resmi yazışmalar, insan ölümü ve yaralanması olmadığı bildirilmesine rağmen avlattırma konusunun Genel Müdürlükçe incelendiğini ",
-      "content": "Soğuksu Milli Parkı’nda iki boz ayının öldürülmesinin ardından Milli Park Müdürü görevden alındı ancak karar sürecine ilişkin sessizlik sürüyor. Tarımdan Haber’in ulaştığı resmi yazışmalar, insan ölümü ve yaralanması olmadığı bildirilmesine rağmen avlattırma konusunun Genel Müdürlükçe incelendiğini ve sahadan çıkarma talimatının Genel Müdür Yardımcısı Veteriner Hekim Paşa Enver Baysa tarafından imzalandığını ortaya koyuyor. Peki soruşturma talimatı verenlere de uzanacak mı?"
     }
   ],
   "commoditiesByBorsa": {
