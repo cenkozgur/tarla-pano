@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-12-18T13:54:59.511Z",
+  "updatedAt": "2026-12-18T18:41:35.458Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.42,
+      "buy": 51.41,
       "sell": 51.42,
-      "change": 0.23
+      "change": 0.22
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.01,
-      "sell": 55.02,
-      "change": -0.29
+      "buy": 54.99,
+      "sell": 55.01,
+      "change": -0.32
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6019.86,
-      "sell": 6020.92,
-      "change": -1.48
+      "buy": 6047.38,
+      "sell": 6048.3,
+      "change": -1.04
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9866,
-      "sell": 9973,
-      "change": -1.32
+      "buy": 9917,
+      "sell": 10033,
+      "change": -0.72
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40527,
-      "sell": 40802,
-      "change": -1.32
+      "buy": 40734,
+      "sell": 41047,
+      "change": -0.72
     }
   ],
   "news": [
+    {
+      "title": "Tarım Bakanlığında 7 ilin müdürü değişti! Kimler merkeze çekildi, kimler nereden geldi?",
+      "url": "https://www.tarimdanhaber.com/tarim-bakanliginda-7-ilin-muduru-degisti-kimler-merkeze-cekildi-kimler-nereden-geldi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-18",
+      "summary": "Tarım ve Orman Bakanlığında 7 ilin tarım müdürü değişti. Üç il müdürünün görev yeri değiştirilirken iki il müdürü merkeze çekildi. Üç il müdür yardımcısına il müdürlüğü görevi verilirken, Hayvancılık Genel Müdürlüğü İdari İşler ve Koordinasyon Daire Başkanı Fatih Ersoy da Bursa İl Tarım ve Orman Müd",
+      "content": "Tarım ve Orman Bakanlığında 7 ilin tarım müdürü değişti. Üç il müdürünün görev yeri değiştirilirken iki il müdürü merkeze çekildi. Üç il müdür yardımcısına il müdürlüğü görevi verilirken, Hayvancılık Genel Müdürlüğü İdari İşler ve Koordinasyon Daire Başkanı Fatih Ersoy da Bursa İl Tarım ve Orman Müdürlüğüne görevlendirildi."
+    },
     {
       "title": "Tarım Bakanlığında 7 yıllık hukuk mücadelesi, birkaç günlük başkanlık!",
       "url": "https://www.tarimdanhaber.com/tarim-bakanliginda-7-yillik-hukuk-mucadelesi-birkac-gunluk-baskanlik",
@@ -93,14 +101,6 @@
       "date": "2026-12-15",
       "summary": "Şeker fabrikalarının maliyetinin altında şeker satmak zorunda kaldığı, kooperatif başkanlarının kepenk indirme uyarısında bulunduğu bir dönemde Şeker-İş Genel Başkanı İsa Gök’ün açıklamaları dikkat çekti. Türkşeker Genel Müdürü Muhiddin Şahin’e yönelik eleştirilerin ardından, kooperatif başkanlarını",
       "content": "Şeker fabrikalarının maliyetinin altında şeker satmak zorunda kaldığı, kooperatif başkanlarının kepenk indirme uyarısında bulunduğu bir dönemde Şeker-İş Genel Başkanı İsa Gök’ün açıklamaları dikkat çekti. Türkşeker Genel Müdürü Muhiddin Şahin’e yönelik eleştirilerin ardından, kooperatif başkanlarının salondan ayrıldığı sempozyumun sonunda kürsüye çıkan Gök, dün kazanırken sesi az çıkanların bugün bağırmaya başlamasını samimiyetsizlik olarak değerlendirdi."
-    },
-    {
-      "title": "İthal besilik hayvan tesliminde sorun yaşayan üreticiler için komisyon kuruluyor!",
-      "url": "https://www.tarimdanhaber.com/ithal-besilik-hayvan-tesliminde-sorun-yasayan-ureticiler-icin-komisyon-kuruluyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-14",
-      "summary": "Türkiye Kırmızı Et Üreticileri Merkez Birliği, ithal besilik sığır tesliminde sorun yaşayan besicilerin mağduriyetlerinin giderilmesi amacıyla Et ve Süt Kurumu yetkililerinin de katılımıyla komisyon kurulacağını açıkladı. Üreticilerin işletmelerinde yerinde inceleme yapılacağı ve limandaki hayvan yü",
-      "content": "Türkiye Kırmızı Et Üreticileri Merkez Birliği, ithal besilik sığır tesliminde sorun yaşayan besicilerin mağduriyetlerinin giderilmesi amacıyla Et ve Süt Kurumu yetkililerinin de katılımıyla komisyon kurulacağını açıkladı. Üreticilerin işletmelerinde yerinde inceleme yapılacağı ve limandaki hayvan yüklemelerine de Birlik yetkililerinin nezaret edeceği belirtildi."
     }
   ],
   "commoditiesByBorsa": {
@@ -130,7 +130,7 @@
           "name": "Ayçiçeği (yağlık)",
           "unit": "₺/kg",
           "price": 32.22,
-          "change": -3.65,
+          "change": 0,
           "source": "Edirne TB",
           "date": "2026-12-18"
         },
@@ -240,7 +240,7 @@
       "name": "Ayçiçeği (yağlık)",
       "unit": "₺/kg",
       "price": 32.22,
-      "change": -3.65,
+      "change": 0,
       "source": "Edirne TB",
       "date": "2026-12-18"
     },
