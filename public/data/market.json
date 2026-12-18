@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-18T18:41:35.458Z",
+  "updatedAt": "2026-12-18T22:27:35.803Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
       "buy": 51.41,
       "sell": 51.42,
-      "change": 0.22
+      "change": 0.23
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 54.99,
-      "sell": 55.01,
-      "change": -0.32
+      "buy": 54.87,
+      "sell": 54.89,
+      "change": -0.53
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6047.38,
-      "sell": 6048.3,
-      "change": -1.04
+      "buy": 6028.66,
+      "sell": 6029.72,
+      "change": -1.34
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9917,
-      "sell": 10033,
-      "change": -0.72
+      "buy": 9885,
+      "sell": 10004,
+      "change": -1.01
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40734,
-      "sell": 41047,
-      "change": -0.72
+      "buy": 40602,
+      "sell": 40927,
+      "change": -1.01
     }
   ],
   "news": [
@@ -254,24 +254,24 @@
     }
   ],
   "dieselByCity": {
-    "ANKARA": 86.8,
-    "ISTANBUL": 85.8,
-    "IZMIR": 87.2,
-    "KONYA": 88.1,
-    "ADANA": 87.8,
-    "BURSA": 86.81,
-    "ANTALYA": 88.3,
-    "SAMSUN": 87.5,
-    "TEKIRDAG": 86.7,
-    "CANAKKALE": 87.25
+    "ANKARA": 87.1,
+    "ISTANBUL": 85.9,
+    "IZMIR": 87.3,
+    "KONYA": 88.2,
+    "ADANA": 87.9,
+    "BURSA": 87.01,
+    "ANTALYA": 88.4,
+    "SAMSUN": 87.7,
+    "TEKIRDAG": 86.8,
+    "CANAKKALE": 87.7
   },
   "inputs": [
     {
       "key": "motorin",
       "name": "Motorin (mazot)",
       "unit": "₺/lt",
-      "price": 87.25,
-      "change": 0,
+      "price": 87.7,
+      "change": 0.52,
       "source": "CANAKKALE ort."
     },
     {
