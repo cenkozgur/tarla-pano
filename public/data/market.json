@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:59:28.669Z",
+  "updatedAt": "2026-12-19T17:29:00.699Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Türkiye’nin tarım merkezleri neden yoksullukta ilk sıralarda?",
+      "url": "https://www.tarimdanhaber.com/turkiyenin-tarim-merkezleri-neden-yoksullukta-ilk-siralarda",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-19",
+      "summary": "Türkiye’nin önemli tarım merkezlerinin yer aldığı bölgeler, yoksulluk sıralamasında da ilk sıralarda bulunuyor. Ancak tarımsal üretimin güçlü olduğu bazı bölgelerde tam tersi bir tablo ortaya çıkıyor. Peki, tarımsal üretim neden her bölgede aynı refahı sağlamıyor?",
+      "content": "Türkiye’nin önemli tarım merkezlerinin yer aldığı bölgeler, yoksulluk sıralamasında da ilk sıralarda bulunuyor. Ancak tarımsal üretimin güçlü olduğu bazı bölgelerde tam tersi bir tablo ortaya çıkıyor. Peki, tarımsal üretim neden her bölgede aynı refahı sağlamıyor?"
+    },
     {
       "title": "Bakan Yumaklı bu kez 'mudi' demedi! Buğdayın nasıl çalındığını açıklamadan son noktayı koydu!",
       "url": "https://www.tarimdanhaber.com/bakan-yumakli-bu-kez-mudi-demedi-bugdayin-nasil-calindigini-aciklamadan-son-noktayi-koydu",
@@ -93,14 +101,6 @@
       "date": "2026-12-17",
       "summary": "Tarımdan Haber’in 65 binin üzerinde takipçisi bulunan X hesabının ardından Tarım ve Orman Bakan Yardımcısı Ebubekir Gizligider ile ilgili iki haberine erişim engeli kararı verilmişti. Şimdi de söz konusu erişim engeli kararlarını kamuoyuna duyuran haber hakkında erişim engeli kararı verildi.",
       "content": "Tarımdan Haber’in 65 binin üzerinde takipçisi bulunan X hesabının ardından Tarım ve Orman Bakan Yardımcısı Ebubekir Gizligider ile ilgili iki haberine erişim engeli kararı verilmişti. Şimdi de söz konusu erişim engeli kararlarını kamuoyuna duyuran haber hakkında erişim engeli kararı verildi."
-    },
-    {
-      "title": "Bakan Yumaklı’ya Çumra hatırlatması! TMO kapıda beklerken de 300 tır buğdayı çalınmıştı!",
-      "url": "https://www.tarimdanhaber.com/bakan-yumakliya-cumra-hatirlatmasi-tmo-kapida-beklerken-de-300-tir-bugdayi-calinmisti",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-16",
-      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın, Muş’taki lisanslı depoda TMO’ya ait 13 bin tonun üzerinde buğdayın kaybolmasıyla ilgili yaptığı banka benzetmesi, 2023 yılında Konya’nın Çumra ilçesinde yaşanan buğday hırsızlığını yeniden gündeme getirdi. TMO’nun üçüncü şahıstan kiraladığı ve 7 gün 24 saat",
-      "content": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın, Muş’taki lisanslı depoda TMO’ya ait 13 bin tonun üzerinde buğdayın kaybolmasıyla ilgili yaptığı banka benzetmesi, 2023 yılında Konya’nın Çumra ilçesinde yaşanan buğday hırsızlığını yeniden gündeme getirdi. TMO’nun üçüncü şahıstan kiraladığı ve 7 gün 24 saat özel güvenlik görevlendirdiği depodan 300 tır dolusu buğday çalınmıştı."
     }
   ],
   "commoditiesByBorsa": {
