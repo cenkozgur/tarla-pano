@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:50:36.008Z",
+  "updatedAt": "2026-12-19T12:59:28.669Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Bakan Yumaklı bu kez 'mudi' demedi! Buğdayın nasıl çalındığını açıklamadan son noktayı koydu!",
+      "url": "https://www.tarimdanhaber.com/bakan-yumakli-bu-kez-mudi-demedi-bugdayin-nasil-calindigini-aciklamadan-son-noktayi-koydu",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-19",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın Muş ve Van’daki lisanslı depolarda yaşanan buğday hırsızlığına ilişkin yeni açıklamasında, daha önce tepkilere neden olan “mudi” gerekçesine ve banka benzetmesine yer vermemesi dikkat çekti. Bakanlık, lisanslı depo tartışmalarına son noktanın konulduğunu duy",
+      "content": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın Muş ve Van’daki lisanslı depolarda yaşanan buğday hırsızlığına ilişkin yeni açıklamasında, daha önce tepkilere neden olan “mudi” gerekçesine ve banka benzetmesine yer vermemesi dikkat çekti. Bakanlık, lisanslı depo tartışmalarına son noktanın konulduğunu duyurdu ancak kamuoyunun günlerdir cevabını beklediği asıl soru yine yanıtsız kaldı: Düzenli olarak denetlenen depolardan binlerce ton buğday nasıl çalındı?"
+    },
     {
       "title": "Tarım Bakanlığında 7 ilin müdürü değişti! Kimler merkeze çekildi, kimler nereden geldi?",
       "url": "https://www.tarimdanhaber.com/tarim-bakanliginda-7-ilin-muduru-degisti-kimler-merkeze-cekildi-kimler-nereden-geldi",
@@ -93,14 +101,6 @@
       "date": "2026-12-16",
       "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın, Muş’taki lisanslı depoda TMO’ya ait 13 bin tonun üzerinde buğdayın kaybolmasıyla ilgili yaptığı banka benzetmesi, 2023 yılında Konya’nın Çumra ilçesinde yaşanan buğday hırsızlığını yeniden gündeme getirdi. TMO’nun üçüncü şahıstan kiraladığı ve 7 gün 24 saat",
       "content": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın, Muş’taki lisanslı depoda TMO’ya ait 13 bin tonun üzerinde buğdayın kaybolmasıyla ilgili yaptığı banka benzetmesi, 2023 yılında Konya’nın Çumra ilçesinde yaşanan buğday hırsızlığını yeniden gündeme getirdi. TMO’nun üçüncü şahıstan kiraladığı ve 7 gün 24 saat özel güvenlik görevlendirdiği depodan 300 tır dolusu buğday çalınmıştı."
-    },
-    {
-      "title": "Türkşeker’i eleştiren kooperatif başkanlarına Şeker-İş’ten ilginç çıkış! Dün sesi az çıkanlar bugün bağırıyor!",
-      "url": "https://www.tarimdanhaber.com/turksekeri-elestiren-kooperatif-baskanlarina-seker-isten-ilginc-cikis-dun-sesi-az-cikanlar-bugun-bagiriyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-15",
-      "summary": "Şeker fabrikalarının maliyetinin altında şeker satmak zorunda kaldığı, kooperatif başkanlarının kepenk indirme uyarısında bulunduğu bir dönemde Şeker-İş Genel Başkanı İsa Gök’ün açıklamaları dikkat çekti. Türkşeker Genel Müdürü Muhiddin Şahin’e yönelik eleştirilerin ardından, kooperatif başkanlarını",
-      "content": "Şeker fabrikalarının maliyetinin altında şeker satmak zorunda kaldığı, kooperatif başkanlarının kepenk indirme uyarısında bulunduğu bir dönemde Şeker-İş Genel Başkanı İsa Gök’ün açıklamaları dikkat çekti. Türkşeker Genel Müdürü Muhiddin Şahin’e yönelik eleştirilerin ardından, kooperatif başkanlarının salondan ayrıldığı sempozyumun sonunda kürsüye çıkan Gök, dün kazanırken sesi az çıkanların bugün bağırmaya başlamasını samimiyetsizlik olarak değerlendirdi."
     }
   ],
   "commoditiesByBorsa": {
@@ -305,8 +305,5 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
-  "errors": [
-    "news: hiçbir haber kaynağı yanıt vermedi"
-  ]
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
 }
