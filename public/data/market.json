@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:31:10.345Z",
+  "updatedAt": "2026-12-19T06:50:36.008Z",
   "fx": [
     {
       "code": "USD",
@@ -305,5 +305,8 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
+  "errors": [
+    "news: hiçbir haber kaynağı yanıt vermedi"
+  ]
 }
