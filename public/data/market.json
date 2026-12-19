@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:27:35.803Z",
+  "updatedAt": "2026-12-19T01:31:10.345Z",
   "fx": [
     {
       "code": "USD",
@@ -271,7 +271,7 @@
       "name": "Motorin (mazot)",
       "unit": "₺/lt",
       "price": 87.7,
-      "change": 0.52,
+      "change": 0,
       "source": "CANAKKALE ort."
     },
     {
