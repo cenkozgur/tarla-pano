@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:45:18.231Z",
+  "updatedAt": "2026-12-20T13:48:28.976Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Besiciler dikkat! Karkas desteği başvuruları başlıyor: Hayvan başına 3 bin 250 TL’ye kadar destek",
+      "url": "https://www.tarimdanhaber.com/besiciler-dikkat-karkas-destegi-basvurulari-basliyor-hayvan-basina-3-bin-250-tlye-kadar-destek",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-20",
+      "summary": "2026 yılında besilik erkek sığırlarını kestiren yetiştiriciler için karkas desteği başvuru takvimi açıklandı. Başvurular 4 Ocak 2027’de başlayacak, 19 Şubat 2027’de sona erecek. Hayvan başına 500 TL temel destek ödenirken, ilave desteklerle birlikte bu rakam 3 bin 250 TL’ye kadar çıkabilecek.",
+      "content": "2026 yılında besilik erkek sığırlarını kestiren yetiştiriciler için karkas desteği başvuru takvimi açıklandı. Başvurular 4 Ocak 2027’de başlayacak, 19 Şubat 2027’de sona erecek. Hayvan başına 500 TL temel destek ödenirken, ilave desteklerle birlikte bu rakam 3 bin 250 TL’ye kadar çıkabilecek."
+    },
     {
       "title": "3 bin 750 tır kaçak pancarı görmeyen Türkşeker, kayıt dışılıkla mücadele için 2027’yi bekliyor!",
       "url": "https://www.tarimdanhaber.com/3-bin-750-tir-kacak-pancari-gormeyen-turkseker-kayit-disilikla-mucadele-icin-2027yi-bekliyor",
@@ -93,14 +101,6 @@
       "date": "2026-12-17",
       "summary": "Tarım ve Orman Bakanlığı için Ankara kulislerinde sürpriz bir isim gündeme geldi. Gazeteci Fehmi Çalmuk, Cumhurbaşkanı Erdoğan ile görüşen Şanlıurfa Büyükşehir Belediye Başkanı Mehmet Kasım Gülpınar’ın AK Parti’ye geçmesi halinde Tarım ve Orman Bakanı olabileceğini öne sürdü.",
       "content": "Tarım ve Orman Bakanlığı için Ankara kulislerinde sürpriz bir isim gündeme geldi. Gazeteci Fehmi Çalmuk, Cumhurbaşkanı Erdoğan ile görüşen Şanlıurfa Büyükşehir Belediye Başkanı Mehmet Kasım Gülpınar’ın AK Parti’ye geçmesi halinde Tarım ve Orman Bakanı olabileceğini öne sürdü."
-    },
-    {
-      "title": "Mahkeme kararıyla yayından kaldırılmıştır",
-      "url": "https://www.tarimdanhaber.com/mahkeme-karariyla-yayindan-kaldirilmistir",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-17",
-      "summary": "Ulaşmak istediğiniz haber, Ankara 1. Sulh Ceza Hâkimliğinin 16 Aralık 2026 tarihli ve 2026/19398 D.İş sayılı kararı doğrultusunda yayından kaldırılmıştır.\n\nKamuoyunun bilgisine sunarız.\n\nTarımdan Haber ana sayfasına dönmek için tıklayınız.",
-      "content": "Ulaşmak istediğiniz haber, Ankara 1. Sulh Ceza Hâkimliğinin 16 Aralık 2026 tarihli ve 2026/19398 D.İş sayılı kararı doğrultusunda yayından kaldırılmıştır.\n\nKamuoyunun bilgisine sunarız.\n\nTarımdan Haber ana sayfasına dönmek için tıklayınız."
     }
   ],
   "commoditiesByBorsa": {
