@@ -1,43 +1,59 @@
 {
-  "updatedAt": "2026-12-20T17:57:40.893Z",
+  "updatedAt": "2026-12-20T21:16:12.330Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.41,
-      "sell": 51.42,
-      "change": 0.23
+      "buy": 514111,
+      "sell": 514241,
+      "change": 23
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 54.87,
-      "sell": 54.89,
-      "change": -0.53
+      "buy": 547159,
+      "sell": 549575,
+      "change": -7
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6028.66,
-      "sell": 6029.72,
-      "change": -1.34
+      "buy": 603808,
+      "sell": 603903,
+      "change": 15
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9885,
-      "sell": 10004,
-      "change": -1.01
+      "buy": 9899,
+      "sell": 10000,
+      "change": -105
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40602,
-      "sell": 40927,
-      "change": -1.01
+      "buy": 40662,
+      "sell": 40887,
+      "change": -111
     }
   ],
   "news": [
+    {
+      "title": "Saadet Partisi’nden TMO’daki buğday hırsızlığına karşı ‘buğday nöbeti’!",
+      "url": "https://www.tarimdanhaber.com/saadet-partisinden-tmodaki-bugday-hirsizligina-karsi-bugday-nobeti",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-20",
+      "summary": "Muş’un Bulanık ilçesindeki lisanslı depoda TMO’ya ait buğdayın çalınmasına Saadet Partisi’nden nöbetli tepki geldi. Saadet Partisi Genel Başkanı Mahmut Arıkan’ın çağrısıyla harekete geçen gençlik kolları üyeleri, Antalya’nın Korkuteli ilçesinde daha önce TMO deposu olarak kullanılan alanda sabaha ka",
+      "content": "Muş’un Bulanık ilçesindeki lisanslı depoda TMO’ya ait buğdayın çalınmasına Saadet Partisi’nden nöbetli tepki geldi. Saadet Partisi Genel Başkanı Mahmut Arıkan’ın çağrısıyla harekete geçen gençlik kolları üyeleri, Antalya’nın Korkuteli ilçesinde daha önce TMO deposu olarak kullanılan alanda sabaha kadar sürecek buğday nöbeti başlattı."
+    },
+    {
+      "title": "Tarım Bakanlığı kaçak pancar için kanunu değiştirdi! Sosyal medya kaçak pancar nakliye ilanlarından geçilmiyor!",
+      "url": "https://www.tarimdanhaber.com/tarim-bakanligi-kacak-pancar-icin-kanunu-degistirdi-sosyal-medya-kacak-pancar-nakliye-ilanlarindan-gecilmiyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-20",
+      "summary": "Tarım ve Orman Bakanlığı, kaçak pancar temininin önüne geçmek için Şeker Kanunu’nu değiştirdi. Ancak gelinen noktada sosyal medya sayfaları kaçak pancar nakliye ilanlarından geçilmiyor. Türkşeker’in ekim sahası olan Karapınar’dan Çorum’a pancar taşımak için sınırsız araç aranırken, çiftçinin pancarı",
+      "content": "Tarım ve Orman Bakanlığı, kaçak pancar temininin önüne geçmek için Şeker Kanunu’nu değiştirdi. Ancak gelinen noktada sosyal medya sayfaları kaçak pancar nakliye ilanlarından geçilmiyor. Türkşeker’in ekim sahası olan Karapınar’dan Çorum’a pancar taşımak için sınırsız araç aranırken, çiftçinin pancarını ton başına 1.200 liradan satması yaşanan çarpıklığın ekonomik boyutunu da ortaya koyuyor."
+    },
     {
       "title": "Besiciler dikkat! Karkas desteği başvuruları başlıyor: Hayvan başına 3 bin 250 TL’ye kadar destek",
       "url": "https://www.tarimdanhaber.com/besiciler-dikkat-karkas-destegi-basvurulari-basliyor-hayvan-basina-3-bin-250-tlye-kadar-destek",
@@ -85,22 +101,6 @@
       "date": "2026-12-17",
       "summary": "Tarım ve Orman Bakanlığı Eğitim ve Yayın Dairesi Başkanı İsa Sertkaya’nın Cumhurbaşkanı kararıyla görevden alınmasının perde arkasından 7 yıllık bir hukuk mücadelesi çıktı. 2019 yılında görevden alınan Sertkaya’nın Danıştay kararıyla görevine döndüğü, ancak birkaç gün sonra yeniden görevden alındığı",
       "content": "Tarım ve Orman Bakanlığı Eğitim ve Yayın Dairesi Başkanı İsa Sertkaya’nın Cumhurbaşkanı kararıyla görevden alınmasının perde arkasından 7 yıllık bir hukuk mücadelesi çıktı. 2019 yılında görevden alınan Sertkaya’nın Danıştay kararıyla görevine döndüğü, ancak birkaç gün sonra yeniden görevden alındığı öğrenildi."
-    },
-    {
-      "title": "Avrupa’da da çiftçinin hesabı şaştı! Süt yüzde 14 düştü, gübre yüzde 12 arttı",
-      "url": "https://www.tarimdanhaber.com/avrupada-da-ciftcinin-hesabi-sasti-sut-yuzde-14-dustu-gubre-yuzde-12-artti",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-17",
-      "summary": "Avrupa Birliği’nde 2026 yılında tarım ürünlerinin üretici fiyatları ortalama yüzde 3 gerilerken tarımsal girdi fiyatları yüzde 5 arttı. Süt fiyatları yüzde 14, zeytinyağı fiyatları yüzde 8 düşerken enerji fiyatları yüzde 17, gübre fiyatları ise yüzde 12 yükseldi.",
-      "content": "Avrupa Birliği’nde 2026 yılında tarım ürünlerinin üretici fiyatları ortalama yüzde 3 gerilerken tarımsal girdi fiyatları yüzde 5 arttı. Süt fiyatları yüzde 14, zeytinyağı fiyatları yüzde 8 düşerken enerji fiyatları yüzde 17, gübre fiyatları ise yüzde 12 yükseldi."
-    },
-    {
-      "title": "Tarım Bakanlığı için sürpriz isim! Fehmi Çalmuk’tan Kasım Gülpınar kulisi",
-      "url": "https://www.tarimdanhaber.com/tarim-bakanligi-icin-surpriz-isim-fehmi-calmuktan-kasim-gulpinar-kulisi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-17",
-      "summary": "Tarım ve Orman Bakanlığı için Ankara kulislerinde sürpriz bir isim gündeme geldi. Gazeteci Fehmi Çalmuk, Cumhurbaşkanı Erdoğan ile görüşen Şanlıurfa Büyükşehir Belediye Başkanı Mehmet Kasım Gülpınar’ın AK Parti’ye geçmesi halinde Tarım ve Orman Bakanı olabileceğini öne sürdü.",
-      "content": "Tarım ve Orman Bakanlığı için Ankara kulislerinde sürpriz bir isim gündeme geldi. Gazeteci Fehmi Çalmuk, Cumhurbaşkanı Erdoğan ile görüşen Şanlıurfa Büyükşehir Belediye Başkanı Mehmet Kasım Gülpınar’ın AK Parti’ye geçmesi halinde Tarım ve Orman Bakanı olabileceğini öne sürdü."
     }
   ],
   "commoditiesByBorsa": {
