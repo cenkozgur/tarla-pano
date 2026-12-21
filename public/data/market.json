@@ -1,43 +1,83 @@
 {
-  "updatedAt": "2026-12-21T06:04:22.012Z",
+  "updatedAt": "2026-12-21T14:54:57.725Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 514304,
-      "sell": 514537,
-      "change": 5
+      "buy": 51.44,
+      "sell": 51.45,
+      "change": 0.05
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 549841,
-      "sell": 55019,
-      "change": 23
+      "buy": 55.14,
+      "sell": 55.16,
+      "change": 0.5
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 604742,
-      "sell": 604843,
-      "change": 31
+      "buy": 6007.73,
+      "sell": 6008.74,
+      "change": -0.35
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9883,
-      "sell": 10010,
-      "change": -95
+      "buy": 9849,
+      "sell": 9953,
+      "change": -1.51
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40596,
-      "sell": 40928,
-      "change": -101
+      "buy": 40457,
+      "sell": 40695,
+      "change": -1.57
     }
   ],
   "news": [
+    {
+      "title": "Genç çiftçi adaylarını sanal kumara mı kaybediyoruz? Nihat Çelik’ten kritik uyarı",
+      "url": "https://www.tarimdanhaber.com/genc-ciftci-adaylarini-sanal-kumara-mi-kaybediyoruz-nihat-celikten-kritik-uyari",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-21",
+      "summary": "Yasa dışı bahis ve sanal kumarın gençler üzerindeki etkisine dikkat çeken TÜRKYED Genel Başkanı Nihat Çelik, yaşanan sorunun tarım ve hayvancılığın geleceğini de tehdit ettiğini belirtti. Gençlerin kumar bataklığından kurtarılarak tarımsal üretime kazandırılması için yol haritası hazırlanmasını iste",
+      "content": "Yasa dışı bahis ve sanal kumarın gençler üzerindeki etkisine dikkat çeken TÜRKYED Genel Başkanı Nihat Çelik, yaşanan sorunun tarım ve hayvancılığın geleceğini de tehdit ettiğini belirtti. Gençlerin kumar bataklığından kurtarılarak tarımsal üretime kazandırılması için yol haritası hazırlanmasını isteyen Çelik, operasyonlarda el konulan ve hukuken iadesi mümkün olan paraların mağdurlara ulaştırılması çağrısında da bulundu."
+    },
+    {
+      "title": "Çiftçinin borcu ertelensin ama iki yıl sonra kim ödeyecek? Ergin Kahveci’den ‘eşik fiyat’ çıkışı",
+      "url": "https://www.tarimdanhaber.com/ciftcinin-borcu-ertelensin-ama-iki-yil-sonra-kim-odeyecek-ergin-kahveciden-esik-fiyat-cikisi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-21",
+      "summary": "Çiftçinin bankalara olan borcu 1,6 trilyon liraya dayanırken, tarımsal kredi borçlarının ertelenmesi yönündeki taleplere tarım politikaları uzmanı Ergin Kahveci’den farklı bir değerlendirme geldi. Borç ertelemenin çiftçinin temel sorununu çözmeyeceğini savunan Kahveci, asıl meselenin ürün fiyatları ",
+      "content": "Çiftçinin bankalara olan borcu 1,6 trilyon liraya dayanırken, tarımsal kredi borçlarının ertelenmesi yönündeki taleplere tarım politikaları uzmanı Ergin Kahveci’den farklı bir değerlendirme geldi. Borç ertelemenin çiftçinin temel sorununu çözmeyeceğini savunan Kahveci, asıl meselenin ürün fiyatları olduğunu belirterek ABD’nin eşik fiyat uygulamasına dikkat çekti."
+    },
+    {
+      "title": "Polatlı’da Aralık bitiyor, çiftçi hala buğday ekemedi! Önce hasat gecikti, şimdi tarlaya girilemiyor",
+      "url": "https://www.tarimdanhaber.com/polatlida-aralik-bitiyor-ciftci-hala-bugday-ekemedi-once-hasat-gecikti-simdi-tarlaya-girilemiyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-21",
+      "summary": "Türkiye’nin önemli hububat üretim merkezlerinden Polatlı’da soğan ve şeker pancarı hasadının gecikmesi, buğday ekimini de olumsuz etkiledi. Hasadın ardından gelen yağışlarla tarlaların çamura dönmesi nedeniyle bazı üreticiler, Aralık ayının son günlerine yaklaşılmasına rağmen buğday ekimini gerçekle",
+      "content": "Türkiye’nin önemli hububat üretim merkezlerinden Polatlı’da soğan ve şeker pancarı hasadının gecikmesi, buğday ekimini de olumsuz etkiledi. Hasadın ardından gelen yağışlarla tarlaların çamura dönmesi nedeniyle bazı üreticiler, Aralık ayının son günlerine yaklaşılmasına rağmen buğday ekimini gerçekleştiremedi. Çiftçi şimdi havaların daha da soğumasıyla tarlaların bahara kadar boş kalmasından endişe ediyor."
+    },
+    {
+      "title": "Çiftçinin 1,6 trilyon lira borcu var! 31 Aralık’ta kredi kapısı da mı kapanacak?",
+      "url": "https://www.tarimdanhaber.com/ciftcinin-16-trilyon-lira-borcu-var-31-aralikta-kredi-kapisi-da-mi-kapanacak",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-21",
+      "summary": "Tarımda girdi maliyetleri bir yılda yüzde 50’nin üzerinde artarken, çiftçinin bankalara olan borç yükü 1,6 trilyon liraya dayandı. TZOB Başkanı Şemsi Bayraktar, Ziraat Bankası ve Tarım Kredi borçlarının faizsiz 1 yıl ertelenmesini ve 31 Aralık 2026’da süresi dolacak olan \"vergi ve SGK borcu yoktur\" ",
+      "content": "Tarımda girdi maliyetleri bir yılda yüzde 50’nin üzerinde artarken, çiftçinin bankalara olan borç yükü 1,6 trilyon liraya dayandı. TZOB Başkanı Şemsi Bayraktar, Ziraat Bankası ve Tarım Kredi borçlarının faizsiz 1 yıl ertelenmesini ve 31 Aralık 2026’da süresi dolacak olan \"vergi ve SGK borcu yoktur\" esnekliğinin 2027’de kalıcı hale getirilmesini istedi."
+    },
+    {
+      "title": "Düzeltme: Karapınar’dan Çorum’a pancar nakliyesi için 75 bin tonluk sözleşme yapılmış",
+      "url": "https://www.tarimdanhaber.com/duzeltme-karapinardan-coruma-pancar-nakliyesi-icin-75-bin-tonluk-sozlesme-yapilmis",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-21",
+      "summary": "Tarımdan Haber olarak 20 Aralık’ta yayımladığımız Karapınar’dan Çorum’a pancar nakliyesine ilişkin haberimizi, edindiğimiz yeni bilgiler doğrultusunda düzeltiyoruz.",
+      "content": "Tarımdan Haber olarak 20 Aralık’ta yayımladığımız Karapınar’dan Çorum’a pancar nakliyesine ilişkin haberimizi, edindiğimiz yeni bilgiler doğrultusunda düzeltiyoruz."
+    },
     {
       "title": "Saadet Partisi’nden TMO’daki buğday hırsızlığına karşı ‘buğday nöbeti’!",
       "url": "https://www.tarimdanhaber.com/saadet-partisinden-tmodaki-bugday-hirsizligina-karsi-bugday-nobeti",
@@ -61,46 +101,6 @@
       "date": "2026-12-20",
       "summary": "2026 yılında besilik erkek sığırlarını kestiren yetiştiriciler için karkas desteği başvuru takvimi açıklandı. Başvurular 4 Ocak 2027’de başlayacak, 19 Şubat 2027’de sona erecek. Hayvan başına 500 TL temel destek ödenirken, ilave desteklerle birlikte bu rakam 3 bin 250 TL’ye kadar çıkabilecek.",
       "content": "2026 yılında besilik erkek sığırlarını kestiren yetiştiriciler için karkas desteği başvuru takvimi açıklandı. Başvurular 4 Ocak 2027’de başlayacak, 19 Şubat 2027’de sona erecek. Hayvan başına 500 TL temel destek ödenirken, ilave desteklerle birlikte bu rakam 3 bin 250 TL’ye kadar çıkabilecek."
-    },
-    {
-      "title": "3 bin 750 tır kaçak pancarı görmeyen Türkşeker, kayıt dışılıkla mücadele için 2027’yi bekliyor!",
-      "url": "https://www.tarimdanhaber.com/3-bin-750-tir-kacak-pancari-gormeyen-turkseker-kayit-disilikla-mucadele-icin-2027yi-bekliyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-19",
-      "summary": "Geçtiğimiz yıl Türkşeker’in kendi ekim sahasında 3 bin 750 tır yüküne karşılık gelen kaçak pancar sevkiyatı belgeleriyle gündeme getirilmiş, 2026 yılında ise yeni cezai hükümlerin yürürlük tarihi 2027’ye bırakılmıştı. Türkşeker Genel Müdürü Muhiddin Şahin’in Şeker-İş sempozyumunda 2027’den itibaren ",
-      "content": "Geçtiğimiz yıl Türkşeker’in kendi ekim sahasında 3 bin 750 tır yüküne karşılık gelen kaçak pancar sevkiyatı belgeleriyle gündeme getirilmiş, 2026 yılında ise yeni cezai hükümlerin yürürlük tarihi 2027’ye bırakılmıştı. Türkşeker Genel Müdürü Muhiddin Şahin’in Şeker-İş sempozyumunda 2027’den itibaren ciddi yaptırımlar uygulanacağını söylemesi, kurumun kayıt dışılıkla mücadele konusundaki samimiyetini yeniden tartışmaya açtı."
-    },
-    {
-      "title": "Türkiye’nin tarım merkezleri neden yoksullukta ilk sıralarda?",
-      "url": "https://www.tarimdanhaber.com/turkiyenin-tarim-merkezleri-neden-yoksullukta-ilk-siralarda",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-19",
-      "summary": "Türkiye’nin önemli tarım merkezlerinin yer aldığı bölgeler, yoksulluk sıralamasında da ilk sıralarda bulunuyor. Ancak tarımsal üretimin güçlü olduğu bazı bölgelerde tam tersi bir tablo ortaya çıkıyor. Peki, tarımsal üretim neden her bölgede aynı refahı sağlamıyor?",
-      "content": "Türkiye’nin önemli tarım merkezlerinin yer aldığı bölgeler, yoksulluk sıralamasında da ilk sıralarda bulunuyor. Ancak tarımsal üretimin güçlü olduğu bazı bölgelerde tam tersi bir tablo ortaya çıkıyor. Peki, tarımsal üretim neden her bölgede aynı refahı sağlamıyor?"
-    },
-    {
-      "title": "Bakan Yumaklı bu kez 'mudi' demedi! Buğdayın nasıl çalındığını açıklamadan son noktayı koydu!",
-      "url": "https://www.tarimdanhaber.com/bakan-yumakli-bu-kez-mudi-demedi-bugdayin-nasil-calindigini-aciklamadan-son-noktayi-koydu",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-19",
-      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın Muş ve Van’daki lisanslı depolarda yaşanan buğday hırsızlığına ilişkin yeni açıklamasında, daha önce tepkilere neden olan “mudi” gerekçesine ve banka benzetmesine yer vermemesi dikkat çekti. Bakanlık, lisanslı depo tartışmalarına son noktanın konulduğunu duy",
-      "content": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın Muş ve Van’daki lisanslı depolarda yaşanan buğday hırsızlığına ilişkin yeni açıklamasında, daha önce tepkilere neden olan “mudi” gerekçesine ve banka benzetmesine yer vermemesi dikkat çekti. Bakanlık, lisanslı depo tartışmalarına son noktanın konulduğunu duyurdu ancak kamuoyunun günlerdir cevabını beklediği asıl soru yine yanıtsız kaldı: Düzenli olarak denetlenen depolardan binlerce ton buğday nasıl çalındı?"
-    },
-    {
-      "title": "Tarım Bakanlığında 7 ilin müdürü değişti! Kimler merkeze çekildi, kimler nereden geldi?",
-      "url": "https://www.tarimdanhaber.com/tarim-bakanliginda-7-ilin-muduru-degisti-kimler-merkeze-cekildi-kimler-nereden-geldi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-18",
-      "summary": "Tarım ve Orman Bakanlığında 7 ilin tarım müdürü değişti. Üç il müdürünün görev yeri değiştirilirken iki il müdürü merkeze çekildi. Üç il müdür yardımcısına il müdürlüğü görevi verilirken, Hayvancılık Genel Müdürlüğü İdari İşler ve Koordinasyon Daire Başkanı Fatih Ersoy da Bursa İl Tarım ve Orman Müd",
-      "content": "Tarım ve Orman Bakanlığında 7 ilin tarım müdürü değişti. Üç il müdürünün görev yeri değiştirilirken iki il müdürü merkeze çekildi. Üç il müdür yardımcısına il müdürlüğü görevi verilirken, Hayvancılık Genel Müdürlüğü İdari İşler ve Koordinasyon Daire Başkanı Fatih Ersoy da Bursa İl Tarım ve Orman Müdürlüğüne görevlendirildi."
-    },
-    {
-      "title": "Tarım Bakanlığında 7 yıllık hukuk mücadelesi, birkaç günlük başkanlık!",
-      "url": "https://www.tarimdanhaber.com/tarim-bakanliginda-7-yillik-hukuk-mucadelesi-birkac-gunluk-baskanlik",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-17",
-      "summary": "Tarım ve Orman Bakanlığı Eğitim ve Yayın Dairesi Başkanı İsa Sertkaya’nın Cumhurbaşkanı kararıyla görevden alınmasının perde arkasından 7 yıllık bir hukuk mücadelesi çıktı. 2019 yılında görevden alınan Sertkaya’nın Danıştay kararıyla görevine döndüğü, ancak birkaç gün sonra yeniden görevden alındığı",
-      "content": "Tarım ve Orman Bakanlığı Eğitim ve Yayın Dairesi Başkanı İsa Sertkaya’nın Cumhurbaşkanı kararıyla görevden alınmasının perde arkasından 7 yıllık bir hukuk mücadelesi çıktı. 2019 yılında görevden alınan Sertkaya’nın Danıştay kararıyla görevine döndüğü, ancak birkaç gün sonra yeniden görevden alındığı öğrenildi."
     }
   ],
   "commoditiesByBorsa": {
@@ -129,10 +129,10 @@
           "key": "aycicegi",
           "name": "Ayçiçeği (yağlık)",
           "unit": "₺/kg",
-          "price": 32.22,
-          "change": 0,
+          "price": 32.98,
+          "change": 2.36,
           "source": "Edirne TB",
-          "date": "2026-12-18"
+          "date": "2026-12-21"
         },
         {
           "key": "kanola",
@@ -239,10 +239,10 @@
       "key": "aycicegi",
       "name": "Ayçiçeği (yağlık)",
       "unit": "₺/kg",
-      "price": 32.22,
-      "change": 0,
+      "price": 32.98,
+      "change": 2.36,
       "source": "Edirne TB",
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     {
       "key": "kanola",
