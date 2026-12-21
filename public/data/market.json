@@ -1,43 +1,75 @@
 {
-  "updatedAt": "2026-12-21T14:54:57.725Z",
+  "updatedAt": "2026-12-21T22:25:53.235Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.44,
-      "sell": 51.45,
+      "buy": 51.43,
+      "sell": 51.5,
       "change": 0.05
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.14,
+      "buy": 55.06,
       "sell": 55.16,
-      "change": 0.5
+      "change": 0.08
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6007.73,
-      "sell": 6008.74,
-      "change": -0.35
+      "buy": 5985.52,
+      "sell": 5986.38,
+      "change": 0.04
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9849,
-      "sell": 9953,
-      "change": -1.51
+      "buy": 9811,
+      "sell": 9924,
+      "change": 0.07
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40457,
-      "sell": 40695,
-      "change": -1.57
+      "buy": 40300,
+      "sell": 40577,
+      "change": 0.07
     }
   ],
   "news": [
+    {
+      "title": "Kırmızı biber sektöründe hammadde sıkıntısı! Sanayici üretimin durmasından endişeli",
+      "url": "https://www.tarimdanhaber.com/kirmizi-biber-sektorunde-hammadde-sikintisi-sanayici-uretimin-durmasindan-endiseli",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-21",
+      "summary": "Kırmızı biber sektöründe olumsuz hava koşulları nedeniyle yaşanan kurutma sorunu, hammadde arzını ve fiyatları olumsuz etkiledi. Geçen yıl 100 TL’ye alınan pul biberin aynı miktarının bu yıl 250 TL’yi aştığını belirten sektör temsilcileri, hammadde tedarikinde yaşanan sıkıntının sanayi tesislerinde ",
+      "content": "Kırmızı biber sektöründe olumsuz hava koşulları nedeniyle yaşanan kurutma sorunu, hammadde arzını ve fiyatları olumsuz etkiledi. Geçen yıl 100 TL’ye alınan pul biberin aynı miktarının bu yıl 250 TL’yi aştığını belirten sektör temsilcileri, hammadde tedarikinde yaşanan sıkıntının sanayi tesislerinde üretimin devamlılığını tehdit ettiğine dikkat çekiyor."
+    },
+    {
+      "title": "AK Parti’nin eski kadın kolları başkanı Tarım ve Orman Bakanlığına müşavir oldu!",
+      "url": "https://www.tarimdanhaber.com/ak-partinin-eski-kadin-kollari-baskani-tarim-ve-orman-bakanligina-musavir-oldu",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-21",
+      "summary": "AK Parti Rize eski İl Kadın Kolları Başkanı Sema Yağcıtekin, Tarım ve Orman Bakanlığında Bakan Müşaviri olarak göreve başladı. Ekim ayında Rize Belediye Meclisindeki görevlerinden ailevi nedenlerle istifa ederek Ankara’ya yerleşen Yağcıtekin’in mesleğinin serbest muhasebeci mali müşavir olduğu öğren",
+      "content": "AK Parti Rize eski İl Kadın Kolları Başkanı Sema Yağcıtekin, Tarım ve Orman Bakanlığında Bakan Müşaviri olarak göreve başladı. Ekim ayında Rize Belediye Meclisindeki görevlerinden ailevi nedenlerle istifa ederek Ankara’ya yerleşen Yağcıtekin’in mesleğinin serbest muhasebeci mali müşavir olduğu öğrenildi."
+    },
+    {
+      "title": "Ulusal Süt Konseyi neden süt maliyetlerini açıklamıyor? Aralık ayı bitiyor, Ekim ve Kasım maliyetleri ortada yok!",
+      "url": "https://www.tarimdanhaber.com/ulusal-sut-konseyi-neden-sut-maliyetlerini-aciklamiyor-aralik-ayi-bitiyor-ekim-ve-kasim-maliyetleri-ortada-yok",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-21",
+      "summary": "Çiğ süt tavsiye fiyatını en son 1 Mayıs’ta güncelleyen Ulusal Süt Konseyi, her ay düzenli olarak yayımladığı çiğ süt üretim maliyetlerini de son iki aydır açıklamadı. Eylül ayında bir litre çiğ sütün üretim maliyetini 23,18 TL olarak açıklayan Konseyin, Aralık ayının sonuna gelinmesine rağmen Ekim v",
+      "content": "Çiğ süt tavsiye fiyatını en son 1 Mayıs’ta güncelleyen Ulusal Süt Konseyi, her ay düzenli olarak yayımladığı çiğ süt üretim maliyetlerini de son iki aydır açıklamadı. Eylül ayında bir litre çiğ sütün üretim maliyetini 23,18 TL olarak açıklayan Konseyin, Aralık ayının sonuna gelinmesine rağmen Ekim ve Kasım ayı maliyetlerini yayımlamaması dikkat çekti."
+    },
+    {
+      "title": "Hububatta fiyat dengesi değişiyor! Arpa ile mısır arasındaki fiyat makası yüzde 82 açıldı",
+      "url": "https://www.tarimdanhaber.com/hububatta-fiyat-dengesi-degisiyor-arpa-ile-misir-arasindaki-fiyat-makasi-yuzde-82-acildi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-21",
+      "summary": "Ticaret borsalarında arpanın tonu önceki haftanın son işlem gününe göre 491 TL yükselirken mısırın tonu 638 TL düştü. İki ürün arasındaki fiyat farkı yüzde 82 artarak 2 bin 505 TL’ye çıktı. Arpanın ticaret borsalarında değer kazanırken TÜRİB’de değer kaybetmesi ise hububat piyasasında dikkat çekici ",
+      "content": "Ticaret borsalarında arpanın tonu önceki haftanın son işlem gününe göre 491 TL yükselirken mısırın tonu 638 TL düştü. İki ürün arasındaki fiyat farkı yüzde 82 artarak 2 bin 505 TL’ye çıktı. Arpanın ticaret borsalarında değer kazanırken TÜRİB’de değer kaybetmesi ise hububat piyasasında dikkat çekici bir ekonomik tablo ortaya çıkardı. İşte 21 Aralık 2026 itibarıyla günlük, haftalık ve aylık hububat fiyatları."
+    },
     {
       "title": "Genç çiftçi adaylarını sanal kumara mı kaybediyoruz? Nihat Çelik’ten kritik uyarı",
       "url": "https://www.tarimdanhaber.com/genc-ciftci-adaylarini-sanal-kumara-mi-kaybediyoruz-nihat-celikten-kritik-uyari",
@@ -69,38 +101,6 @@
       "date": "2026-12-21",
       "summary": "Tarımda girdi maliyetleri bir yılda yüzde 50’nin üzerinde artarken, çiftçinin bankalara olan borç yükü 1,6 trilyon liraya dayandı. TZOB Başkanı Şemsi Bayraktar, Ziraat Bankası ve Tarım Kredi borçlarının faizsiz 1 yıl ertelenmesini ve 31 Aralık 2026’da süresi dolacak olan \"vergi ve SGK borcu yoktur\" ",
       "content": "Tarımda girdi maliyetleri bir yılda yüzde 50’nin üzerinde artarken, çiftçinin bankalara olan borç yükü 1,6 trilyon liraya dayandı. TZOB Başkanı Şemsi Bayraktar, Ziraat Bankası ve Tarım Kredi borçlarının faizsiz 1 yıl ertelenmesini ve 31 Aralık 2026’da süresi dolacak olan \"vergi ve SGK borcu yoktur\" esnekliğinin 2027’de kalıcı hale getirilmesini istedi."
-    },
-    {
-      "title": "Düzeltme: Karapınar’dan Çorum’a pancar nakliyesi için 75 bin tonluk sözleşme yapılmış",
-      "url": "https://www.tarimdanhaber.com/duzeltme-karapinardan-coruma-pancar-nakliyesi-icin-75-bin-tonluk-sozlesme-yapilmis",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-21",
-      "summary": "Tarımdan Haber olarak 20 Aralık’ta yayımladığımız Karapınar’dan Çorum’a pancar nakliyesine ilişkin haberimizi, edindiğimiz yeni bilgiler doğrultusunda düzeltiyoruz.",
-      "content": "Tarımdan Haber olarak 20 Aralık’ta yayımladığımız Karapınar’dan Çorum’a pancar nakliyesine ilişkin haberimizi, edindiğimiz yeni bilgiler doğrultusunda düzeltiyoruz."
-    },
-    {
-      "title": "Saadet Partisi’nden TMO’daki buğday hırsızlığına karşı ‘buğday nöbeti’!",
-      "url": "https://www.tarimdanhaber.com/saadet-partisinden-tmodaki-bugday-hirsizligina-karsi-bugday-nobeti",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-20",
-      "summary": "Muş’un Bulanık ilçesindeki lisanslı depoda TMO’ya ait buğdayın çalınmasına Saadet Partisi’nden nöbetli tepki geldi. Saadet Partisi Genel Başkanı Mahmut Arıkan’ın çağrısıyla harekete geçen gençlik kolları üyeleri, Antalya’nın Korkuteli ilçesinde daha önce TMO deposu olarak kullanılan alanda sabaha ka",
-      "content": "Muş’un Bulanık ilçesindeki lisanslı depoda TMO’ya ait buğdayın çalınmasına Saadet Partisi’nden nöbetli tepki geldi. Saadet Partisi Genel Başkanı Mahmut Arıkan’ın çağrısıyla harekete geçen gençlik kolları üyeleri, Antalya’nın Korkuteli ilçesinde daha önce TMO deposu olarak kullanılan alanda sabaha kadar sürecek buğday nöbeti başlattı."
-    },
-    {
-      "title": "Tarım Bakanlığı kaçak pancar için kanunu değiştirdi! Sosyal medya kaçak pancar nakliye ilanlarından geçilmiyor!",
-      "url": "https://www.tarimdanhaber.com/tarim-bakanligi-kacak-pancar-icin-kanunu-degistirdi-sosyal-medya-kacak-pancar-nakliye-ilanlarindan-gecilmiyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-20",
-      "summary": "Tarım ve Orman Bakanlığı, kaçak pancar temininin önüne geçmek için Şeker Kanunu’nu değiştirdi. Ancak gelinen noktada sosyal medya sayfaları kaçak pancar nakliye ilanlarından geçilmiyor. Türkşeker’in ekim sahası olan Karapınar’dan Çorum’a pancar taşımak için sınırsız araç aranırken, çiftçinin pancarı",
-      "content": "Tarım ve Orman Bakanlığı, kaçak pancar temininin önüne geçmek için Şeker Kanunu’nu değiştirdi. Ancak gelinen noktada sosyal medya sayfaları kaçak pancar nakliye ilanlarından geçilmiyor. Türkşeker’in ekim sahası olan Karapınar’dan Çorum’a pancar taşımak için sınırsız araç aranırken, çiftçinin pancarını ton başına 1.200 liradan satması yaşanan çarpıklığın ekonomik boyutunu da ortaya koyuyor."
-    },
-    {
-      "title": "Besiciler dikkat! Karkas desteği başvuruları başlıyor: Hayvan başına 3 bin 250 TL’ye kadar destek",
-      "url": "https://www.tarimdanhaber.com/besiciler-dikkat-karkas-destegi-basvurulari-basliyor-hayvan-basina-3-bin-250-tlye-kadar-destek",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-20",
-      "summary": "2026 yılında besilik erkek sığırlarını kestiren yetiştiriciler için karkas desteği başvuru takvimi açıklandı. Başvurular 4 Ocak 2027’de başlayacak, 19 Şubat 2027’de sona erecek. Hayvan başına 500 TL temel destek ödenirken, ilave desteklerle birlikte bu rakam 3 bin 250 TL’ye kadar çıkabilecek.",
-      "content": "2026 yılında besilik erkek sığırlarını kestiren yetiştiriciler için karkas desteği başvuru takvimi açıklandı. Başvurular 4 Ocak 2027’de başlayacak, 19 Şubat 2027’de sona erecek. Hayvan başına 500 TL temel destek ödenirken, ilave desteklerle birlikte bu rakam 3 bin 250 TL’ye kadar çıkabilecek."
     }
   ],
   "commoditiesByBorsa": {
@@ -130,7 +130,7 @@
           "name": "Ayçiçeği (yağlık)",
           "unit": "₺/kg",
           "price": 32.98,
-          "change": 2.36,
+          "change": 0,
           "source": "Edirne TB",
           "date": "2026-12-21"
         },
@@ -240,7 +240,7 @@
       "name": "Ayçiçeği (yağlık)",
       "unit": "₺/kg",
       "price": 32.98,
-      "change": 2.36,
+      "change": 0,
       "source": "Edirne TB",
       "date": "2026-12-21"
     },
@@ -254,24 +254,24 @@
     }
   ],
   "dieselByCity": {
-    "ANKARA": 87.1,
-    "ISTANBUL": 85.9,
-    "IZMIR": 87.3,
-    "KONYA": 88.2,
-    "ADANA": 87.9,
-    "BURSA": 87.01,
-    "ANTALYA": 88.4,
-    "SAMSUN": 87.7,
-    "TEKIRDAG": 86.8,
-    "CANAKKALE": 87.7
+    "ANKARA": 90.3,
+    "ISTANBUL": 89.1,
+    "IZMIR": 90.5,
+    "KONYA": 91.4,
+    "ADANA": 91.1,
+    "BURSA": 90.21,
+    "ANTALYA": 91.6,
+    "SAMSUN": 90.9,
+    "TEKIRDAG": 90,
+    "CANAKKALE": 90.9
   },
   "inputs": [
     {
       "key": "motorin",
       "name": "Motorin (mazot)",
       "unit": "₺/lt",
-      "price": 87.7,
-      "change": 0,
+      "price": 90.9,
+      "change": 3.65,
       "source": "CANAKKALE ort."
     },
     {
