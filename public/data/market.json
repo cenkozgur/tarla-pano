@@ -1,43 +1,83 @@
 {
-  "updatedAt": "2026-12-22T03:27:15.966Z",
+  "updatedAt": "2026-12-22T10:39:12.861Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.43,
-      "sell": 51.5,
-      "change": 0.05
+      "buy": 514616,
+      "sell": 514733,
+      "change": 5
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.06,
-      "sell": 55.16,
-      "change": 0.08
+      "buy": 551227,
+      "sell": 551328,
+      "change": 11
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5985.52,
-      "sell": 5986.38,
-      "change": 0.04
+      "buy": 593918,
+      "sell": 594019,
+      "change": -73
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9811,
-      "sell": 9924,
-      "change": 0.07
+      "buy": 9769,
+      "sell": 9855,
+      "change": -63
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40300,
-      "sell": 40577,
-      "change": 0.07
+      "buy": 40079,
+      "sell": 40292,
+      "change": -63
     }
   ],
   "news": [
+    {
+      "title": "50 kg yem kaç TL oldu? Aralık 2026 güncel süt, besi ve kuzu yemi fiyatları",
+      "url": "https://www.tarimdanhaber.com/50-kg-yem-kac-tl-oldu-aralik-2026-guncel-sut-besi-ve-kuzu-yemi-fiyatlari",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "TÜİK verilerine göre hayvan yemi fiyatları ekim ayında yüzde 5,51, yıllık bazda ise yüzde 34,15 arttı. Aralık ayında yem bayilerinin fiyat listelerinde süt yemi 1.000-1.350 TL, besi yemi 950-1.225 TL arasında değişirken, internet pazaryerlerinde 50 kilogramlık bazı yemlerin fiyatı 2 bin TL'yi aştı.",
+      "content": "TÜİK verilerine göre hayvan yemi fiyatları ekim ayında yüzde 5,51, yıllık bazda ise yüzde 34,15 arttı. Aralık ayında yem bayilerinin fiyat listelerinde süt yemi 1.000-1.350 TL, besi yemi 950-1.225 TL arasında değişirken, internet pazaryerlerinde 50 kilogramlık bazı yemlerin fiyatı 2 bin TL'yi aştı."
+    },
+    {
+      "title": "Çiftçinin üç temel girdisinde alarm! Enerjide yüzde 60, gübrede yüzde 36, yemde yüzde 34 artış",
+      "url": "https://www.tarimdanhaber.com/ciftcinin-uc-temel-girdisinde-alarm-enerjide-yuzde-60-gubrede-yuzde-36-yemde-yuzde-34-artis",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "TÜİK, ekim ayına ilişkin tarımsal girdi fiyat endeksini açıkladı. Tarımsal girdi fiyatları yıllık yüzde 34,43, aylık yüzde 3,64 arttı. Enerji fiyatlarındaki yıllık artış yüzde 60,58’e ulaşırken, ekim ayında en fazla zamlanan girdi yüzde 5,51 ile hayvan yemi oldu.",
+      "content": "TÜİK, ekim ayına ilişkin tarımsal girdi fiyat endeksini açıkladı. Tarımsal girdi fiyatları yıllık yüzde 34,43, aylık yüzde 3,64 arttı. Enerji fiyatlarındaki yıllık artış yüzde 60,58’e ulaşırken, ekim ayında en fazla zamlanan girdi yüzde 5,51 ile hayvan yemi oldu."
+    },
+    {
+      "title": "Kooperatiflere 1,2 milyon dolarlık makine hibesinde son 24 saat! Başvurular yarın bitiyor",
+      "url": "https://www.tarimdanhaber.com/kooperatiflere-12-milyon-dolarlik-makine-hibesinde-son-24-saat-basvurular-yarin-bitiyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "Tarım ve Orman Bakanlığı tarafından yürütülen TARDİP projesi kapsamında, deprem bölgesindeki 11 ilde tarımsal örgütlere yönelik ortak makine-ekipman hibe başvurularında sona gelindi. Traktörden mibzere kadar birçok ekipmanı kapsayan destek programı için başvurular yarın (23 Aralık Çarşamba) saat 17.",
+      "content": "Tarım ve Orman Bakanlığı tarafından yürütülen TARDİP projesi kapsamında, deprem bölgesindeki 11 ilde tarımsal örgütlere yönelik ortak makine-ekipman hibe başvurularında sona gelindi. Traktörden mibzere kadar birçok ekipmanı kapsayan destek programı için başvurular yarın (23 Aralık Çarşamba) saat 17.00’de kapanıyor."
+    },
+    {
+      "title": "ABD de bizim düştüğümüz hataya düşmesin! Tarım bürokratlarına ilginç çağrı",
+      "url": "https://www.tarimdanhaber.com/abd-de-bizim-dustugumuz-hataya-dusmesin-tarim-burokratlarina-ilginc-cagri",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "ABD’de besiye alınan sığır sayısının son 30 yılın en düşük seviyesine gerilemesi üzerine Tarımdan Haber yazarı Ergin Kahveci, Türk tarım bürokratlarına ironik bir çağrıda bulundu. Türkiye’nin yıllardır kurtulamadığı ithalat bağımlılığı konusunda ABD’li bürokratların uyarılmasını isteyen Kahveci, ABD",
+      "content": "ABD’de besiye alınan sığır sayısının son 30 yılın en düşük seviyesine gerilemesi üzerine Tarımdan Haber yazarı Ergin Kahveci, Türk tarım bürokratlarına ironik bir çağrıda bulundu. Türkiye’nin yıllardır kurtulamadığı ithalat bağımlılığı konusunda ABD’li bürokratların uyarılmasını isteyen Kahveci, ABD’nin de ithalata yüklenmesinin Türkiye’ye pahalıya mal olacağına dikkat çekti."
+    },
+    {
+      "title": "Çay atığından mangal kömürü, gübre ve kedi kumu üretiyorlar! Rize’den Türkiye’ye örnek proje",
+      "url": "https://www.tarimdanhaber.com/cay-atigindan-mangal-komuru-gubre-ve-kedi-kumu-uretiyorlar-rizeden-turkiyeye-ornek-proje",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "Rize Belediyesi, çay fabrikalarında işleme sürecinde ortaya çıkan atıkları ekonomik değere dönüştürüyor. Çaydalı Projesi kapsamında çay liflerinden mangal kömürü, organik gübre, kedi kumu ve enerji elde ediliyor. Türkiye ikinciliğiyle ödüllendirilen proje, tarımsal atıkların ekonomiye kazandırılması",
+      "content": "Rize Belediyesi, çay fabrikalarında işleme sürecinde ortaya çıkan atıkları ekonomik değere dönüştürüyor. Çaydalı Projesi kapsamında çay liflerinden mangal kömürü, organik gübre, kedi kumu ve enerji elde ediliyor. Türkiye ikinciliğiyle ödüllendirilen proje, tarımsal atıkların ekonomiye kazandırılması açısından örnek teşkil ediyor."
+    },
     {
       "title": "3,5 milyon TL bağladı, dört ay çobanlık yaptı! 200 baş hayvandan 300 bin TL zarar etti",
       "url": "https://www.tarimdanhaber.com/35-milyon-tl-bagladi-dort-ay-cobanlik-yapti-200-bas-hayvandan-300-bin-tl-zarar-etti",
@@ -61,46 +101,6 @@
       "date": "2026-12-21",
       "summary": "Kırmızı biber sektöründe olumsuz hava koşulları nedeniyle yaşanan kurutma sorunu, hammadde arzının azalmasına ve fiyatların yükselmesine neden oldu. Geçen yıl çiftçiden 100 TL’ye alınan işlenmemiş kırmızı biberin aynı miktarının bu yıl 250 TL’yi aştığını belirten sektör temsilcileri, hammadde tedari",
       "content": "Kırmızı biber sektöründe olumsuz hava koşulları nedeniyle yaşanan kurutma sorunu, hammadde arzının azalmasına ve fiyatların yükselmesine neden oldu. Geçen yıl çiftçiden 100 TL’ye alınan işlenmemiş kırmızı biberin aynı miktarının bu yıl 250 TL’yi aştığını belirten sektör temsilcileri, hammadde tedarikinde yaşanan sıkıntının sanayi tesislerinde üretimin devamlılığını tehdit ettiğine dikkat çekiyor."
-    },
-    {
-      "title": "AK Parti’nin eski kadın kolları başkanı Tarım ve Orman Bakanlığına müşavir oldu!",
-      "url": "https://www.tarimdanhaber.com/ak-partinin-eski-kadin-kollari-baskani-tarim-ve-orman-bakanligina-musavir-oldu",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-21",
-      "summary": "AK Parti Rize eski İl Kadın Kolları Başkanı Sema Yağcıtekin, Tarım ve Orman Bakanlığında Bakan Müşaviri olarak göreve başladı. Ekim ayında Rize Belediye Meclisindeki görevlerinden ailevi nedenlerle istifa ederek Ankara’ya yerleşen Yağcıtekin’in mesleğinin serbest muhasebeci mali müşavir olduğu öğren",
-      "content": "AK Parti Rize eski İl Kadın Kolları Başkanı Sema Yağcıtekin, Tarım ve Orman Bakanlığında Bakan Müşaviri olarak göreve başladı. Ekim ayında Rize Belediye Meclisindeki görevlerinden ailevi nedenlerle istifa ederek Ankara’ya yerleşen Yağcıtekin’in mesleğinin serbest muhasebeci mali müşavir olduğu öğrenildi."
-    },
-    {
-      "title": "Ulusal Süt Konseyi neden süt maliyetlerini açıklamıyor? Aralık ayı bitiyor, Ekim ve Kasım maliyetleri ortada yok!",
-      "url": "https://www.tarimdanhaber.com/ulusal-sut-konseyi-neden-sut-maliyetlerini-aciklamiyor-aralik-ayi-bitiyor-ekim-ve-kasim-maliyetleri-ortada-yok",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-21",
-      "summary": "Çiğ süt tavsiye fiyatını en son 1 Mayıs’ta güncelleyen Ulusal Süt Konseyi, her ay düzenli olarak yayımladığı çiğ süt üretim maliyetlerini de son iki aydır açıklamadı. Eylül ayında bir litre çiğ sütün üretim maliyetini 23,18 TL olarak açıklayan Konseyin, Aralık ayının sonuna gelinmesine rağmen Ekim v",
-      "content": "Çiğ süt tavsiye fiyatını en son 1 Mayıs’ta güncelleyen Ulusal Süt Konseyi, her ay düzenli olarak yayımladığı çiğ süt üretim maliyetlerini de son iki aydır açıklamadı. Eylül ayında bir litre çiğ sütün üretim maliyetini 23,18 TL olarak açıklayan Konseyin, Aralık ayının sonuna gelinmesine rağmen Ekim ve Kasım ayı maliyetlerini yayımlamaması dikkat çekti."
-    },
-    {
-      "title": "Hububatta fiyat dengesi değişiyor! Arpa ile mısır arasındaki fiyat makası yüzde 82 açıldı",
-      "url": "https://www.tarimdanhaber.com/hububatta-fiyat-dengesi-degisiyor-arpa-ile-misir-arasindaki-fiyat-makasi-yuzde-82-acildi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-21",
-      "summary": "Ticaret borsalarında arpanın tonu önceki haftanın son işlem gününe göre 491 TL yükselirken mısırın tonu 638 TL düştü. İki ürün arasındaki fiyat farkı yüzde 82 artarak 2 bin 505 TL’ye çıktı. Arpanın ticaret borsalarında değer kazanırken TÜRİB’de değer kaybetmesi ise hububat piyasasında dikkat çekici ",
-      "content": "Ticaret borsalarında arpanın tonu önceki haftanın son işlem gününe göre 491 TL yükselirken mısırın tonu 638 TL düştü. İki ürün arasındaki fiyat farkı yüzde 82 artarak 2 bin 505 TL’ye çıktı. Arpanın ticaret borsalarında değer kazanırken TÜRİB’de değer kaybetmesi ise hububat piyasasında dikkat çekici bir ekonomik tablo ortaya çıkardı. İşte 21 Aralık 2026 itibarıyla günlük, haftalık ve aylık hububat fiyatları."
-    },
-    {
-      "title": "Genç çiftçi adaylarını sanal kumara mı kaybediyoruz? Nihat Çelik’ten kritik uyarı",
-      "url": "https://www.tarimdanhaber.com/genc-ciftci-adaylarini-sanal-kumara-mi-kaybediyoruz-nihat-celikten-kritik-uyari",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-21",
-      "summary": "Yasa dışı bahis ve sanal kumarın gençler üzerindeki etkisine dikkat çeken TÜRKYED Genel Başkanı Nihat Çelik, yaşanan sorunun tarım ve hayvancılığın geleceğini de tehdit ettiğini belirtti. Gençlerin kumar bataklığından kurtarılarak tarımsal üretime kazandırılması için yol haritası hazırlanmasını iste",
-      "content": "Yasa dışı bahis ve sanal kumarın gençler üzerindeki etkisine dikkat çeken TÜRKYED Genel Başkanı Nihat Çelik, yaşanan sorunun tarım ve hayvancılığın geleceğini de tehdit ettiğini belirtti. Gençlerin kumar bataklığından kurtarılarak tarımsal üretime kazandırılması için yol haritası hazırlanmasını isteyen Çelik, operasyonlarda el konulan ve hukuken iadesi mümkün olan paraların mağdurlara ulaştırılması çağrısında da bulundu."
-    },
-    {
-      "title": "Çiftçinin borcu ertelensin ama iki yıl sonra kim ödeyecek? Ergin Kahveci’den ‘eşik fiyat’ çıkışı",
-      "url": "https://www.tarimdanhaber.com/ciftcinin-borcu-ertelensin-ama-iki-yil-sonra-kim-odeyecek-ergin-kahveciden-esik-fiyat-cikisi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-21",
-      "summary": "Çiftçinin bankalara olan borcu 1,6 trilyon liraya dayanırken, tarımsal kredi borçlarının ertelenmesi yönündeki taleplere tarım politikaları uzmanı Ergin Kahveci’den farklı bir değerlendirme geldi. Borç ertelemenin çiftçinin temel sorununu çözmeyeceğini savunan Kahveci, asıl meselenin ürün fiyatları ",
-      "content": "Çiftçinin bankalara olan borcu 1,6 trilyon liraya dayanırken, tarımsal kredi borçlarının ertelenmesi yönündeki taleplere tarım politikaları uzmanı Ergin Kahveci’den farklı bir değerlendirme geldi. Borç ertelemenin çiftçinin temel sorununu çözmeyeceğini savunan Kahveci, asıl meselenin ürün fiyatları olduğunu belirterek ABD’nin eşik fiyat uygulamasına dikkat çekti."
     }
   ],
   "commoditiesByBorsa": {
@@ -305,8 +305,5 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
-  "errors": [
-    "fx: fetch failed"
-  ]
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
 }
