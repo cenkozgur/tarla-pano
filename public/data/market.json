@@ -1,43 +1,75 @@
 {
-  "updatedAt": "2026-12-22T10:39:12.861Z",
+  "updatedAt": "2026-12-22T17:42:34.241Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 514616,
-      "sell": 514733,
-      "change": 5
+      "buy": 51.46,
+      "sell": 51.47,
+      "change": 0.05
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 551227,
-      "sell": 551328,
-      "change": 11
+      "buy": 55.09,
+      "sell": 55.1,
+      "change": 0.05
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 593918,
-      "sell": 594019,
-      "change": -73
+      "buy": 5935.22,
+      "sell": 5936.15,
+      "change": -0.8
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9769,
-      "sell": 9855,
-      "change": -63
+      "buy": 9763,
+      "sell": 9875,
+      "change": -0.42
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40079,
-      "sell": 40292,
-      "change": -63
+      "buy": 40055,
+      "sell": 40375,
+      "change": -0.42
     }
   ],
   "news": [
+    {
+      "title": "Hayvancılıkta atık desteği için ilk ödeme takvimi belli oldu! Yetiştiriciler 23 Aralık'a dikkat",
+      "url": "https://www.tarimdanhaber.com/hayvancilikta-atik-destegi-icin-ilk-odeme-takvimi-belli-oldu-yetistiriciler-23-aralika-dikkat",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "Tarım ve Orman Bakanlığının 2026 yılı atık desteğine ilişkin birinci ödeme takvimi belli oldu. Destekleme icmalleri 23 Aralık'ta askıya çıkarılacak, 24 Aralık'ta kesinleşecek. İl müdürlükleri kesinleşen icmalleri 25-28 Aralık tarihleri arasında Genel Müdürlüğe gönderecek.",
+      "content": "Tarım ve Orman Bakanlığının 2026 yılı atık desteğine ilişkin birinci ödeme takvimi belli oldu. Destekleme icmalleri 23 Aralık'ta askıya çıkarılacak, 24 Aralık'ta kesinleşecek. İl müdürlükleri kesinleşen icmalleri 25-28 Aralık tarihleri arasında Genel Müdürlüğe gönderecek."
+    },
+    {
+      "title": "Fransız çiftçisi daha ucuza buğday satıp kazanırken Türk çiftçisi neden kazanamıyor?",
+      "url": "https://www.tarimdanhaber.com/fransiz-ciftcisi-daha-ucuza-bugday-satip-kazanirken-turk-ciftcisi-neden-kazanamiyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "TÜİK'in tarımsal girdi fiyatlarını açıklamasının ardından Tarımdan Haber yazarı Ergin Kahveci, maliyet artışlarının neden yalnızca çiftçinin sorunu olarak görüldüğünü sorguladı. AB'de tarımsal üretim değerinin yaklaşık yüzde 55'inin girdilere harcandığına dikkat çeken Kahveci, Türkiye'nin tarımsal ü",
+      "content": "TÜİK'in tarımsal girdi fiyatlarını açıklamasının ardından Tarımdan Haber yazarı Ergin Kahveci, maliyet artışlarının neden yalnızca çiftçinin sorunu olarak görüldüğünü sorguladı. AB'de tarımsal üretim değerinin yaklaşık yüzde 55'inin girdilere harcandığına dikkat çeken Kahveci, Türkiye'nin tarımsal üretim değerinin ne kadarının girdilere gittiğini sordu."
+    },
+    {
+      "title": "Süt Üreticileri Merkez Birliğinden sanayiciye sert çıkış: Oyununuzu biliyoruz!",
+      "url": "https://www.tarimdanhaber.com/sut-ureticileri-merkez-birliginden-sanayiciye-sert-cikis-oyununuzu-biliyoruz",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "Türkiye Süt Üreticileri Merkez Birliği Başkanı Tevfik Keskin, süt sanayicisinin “Ülkede süt yok” söylemiyle piyasayı yönlendirdiğini ileri sürdü. Yeni yılla birlikte mevsimsel süt üretiminin artacağını belirten Keskin, bugün süt yokluğunun konuşulduğu piyasada yarın süt fazlalığının gündeme getirile",
+      "content": "Türkiye Süt Üreticileri Merkez Birliği Başkanı Tevfik Keskin, süt sanayicisinin “Ülkede süt yok” söylemiyle piyasayı yönlendirdiğini ileri sürdü. Yeni yılla birlikte mevsimsel süt üretiminin artacağını belirten Keskin, bugün süt yokluğunun konuşulduğu piyasada yarın süt fazlalığının gündeme getirilebileceği ve üretici fiyatlarının baskılanabileceği uyarısında bulundu."
+    },
+    {
+      "title": "TÜİK gübrede yıllık artışı açıkladı! 50 kiloluk gübre kaç TL oldu?",
+      "url": "https://www.tarimdanhaber.com/tuik-gubrede-yillik-artisi-acikladi-50-kiloluk-gubre-kac-tl-oldu",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "TÜİK'in açıkladığı son verilere göre gübre ve toprak geliştiricilerin fiyatı aylık yüzde 4,11, yıllık yüzde 36,94 arttı. Aralık ayında internet satışlarında 50 kilogramlık üre gübresinin fiyatı 2.868 TL ile 4.499 TL arasında değişirken, DAP gübresinde fiyat 4.444 TL'ye kadar çıkıyor.",
+      "content": "TÜİK'in açıkladığı son verilere göre gübre ve toprak geliştiricilerin fiyatı aylık yüzde 4,11, yıllık yüzde 36,94 arttı. Aralık ayında internet satışlarında 50 kilogramlık üre gübresinin fiyatı 2.868 TL ile 4.499 TL arasında değişirken, DAP gübresinde fiyat 4.444 TL'ye kadar çıkıyor."
+    },
     {
       "title": "50 kg yem kaç TL oldu? Aralık 2026 güncel süt, besi ve kuzu yemi fiyatları",
       "url": "https://www.tarimdanhaber.com/50-kg-yem-kac-tl-oldu-aralik-2026-guncel-sut-besi-ve-kuzu-yemi-fiyatlari",
@@ -69,38 +101,6 @@
       "date": "2026-12-22",
       "summary": "ABD’de besiye alınan sığır sayısının son 30 yılın en düşük seviyesine gerilemesi üzerine Tarımdan Haber yazarı Ergin Kahveci, Türk tarım bürokratlarına ironik bir çağrıda bulundu. Türkiye’nin yıllardır kurtulamadığı ithalat bağımlılığı konusunda ABD’li bürokratların uyarılmasını isteyen Kahveci, ABD",
       "content": "ABD’de besiye alınan sığır sayısının son 30 yılın en düşük seviyesine gerilemesi üzerine Tarımdan Haber yazarı Ergin Kahveci, Türk tarım bürokratlarına ironik bir çağrıda bulundu. Türkiye’nin yıllardır kurtulamadığı ithalat bağımlılığı konusunda ABD’li bürokratların uyarılmasını isteyen Kahveci, ABD’nin de ithalata yüklenmesinin Türkiye’ye pahalıya mal olacağına dikkat çekti."
-    },
-    {
-      "title": "Çay atığından mangal kömürü, gübre ve kedi kumu üretiyorlar! Rize’den Türkiye’ye örnek proje",
-      "url": "https://www.tarimdanhaber.com/cay-atigindan-mangal-komuru-gubre-ve-kedi-kumu-uretiyorlar-rizeden-turkiyeye-ornek-proje",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "Rize Belediyesi, çay fabrikalarında işleme sürecinde ortaya çıkan atıkları ekonomik değere dönüştürüyor. Çaydalı Projesi kapsamında çay liflerinden mangal kömürü, organik gübre, kedi kumu ve enerji elde ediliyor. Türkiye ikinciliğiyle ödüllendirilen proje, tarımsal atıkların ekonomiye kazandırılması",
-      "content": "Rize Belediyesi, çay fabrikalarında işleme sürecinde ortaya çıkan atıkları ekonomik değere dönüştürüyor. Çaydalı Projesi kapsamında çay liflerinden mangal kömürü, organik gübre, kedi kumu ve enerji elde ediliyor. Türkiye ikinciliğiyle ödüllendirilen proje, tarımsal atıkların ekonomiye kazandırılması açısından örnek teşkil ediyor."
-    },
-    {
-      "title": "3,5 milyon TL bağladı, dört ay çobanlık yaptı! 200 baş hayvandan 300 bin TL zarar etti",
-      "url": "https://www.tarimdanhaber.com/35-milyon-tl-bagladi-dort-ay-cobanlik-yapti-200-bas-hayvandan-300-bin-tl-zarar-etti",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-21",
-      "summary": "Elazığ’da küçükbaş besiciliği yapan Sadullah Saydam, 200 baş hayvan için 3,5 milyon TL harcadığını, dört aylık besi döneminin sonunda ise 300 bin TL zarar ettiğini belirtti. Besicinin ortaya koyduğu maliyet tablosu, küçükbaş hayvancılığın sürdürülebilirliğini yeniden gündeme getirdi.",
-      "content": "Elazığ’da küçükbaş besiciliği yapan Sadullah Saydam, 200 baş hayvan için 3,5 milyon TL harcadığını, dört aylık besi döneminin sonunda ise 300 bin TL zarar ettiğini belirtti. Besicinin ortaya koyduğu maliyet tablosu, küçükbaş hayvancılığın sürdürülebilirliğini yeniden gündeme getirdi."
-    },
-    {
-      "title": "Türk tarımında önce çatı yapıldı, sonra temel atıldı! Bir asırlık hukuk açmazı",
-      "url": "https://www.tarimdanhaber.com/turk-tariminda-once-cati-yapildi-sonra-temel-atildi-bir-asirlik-hukuk-acmazi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-21",
-      "summary": "Türk tarımının sorunlarını hukuki boyutuyla ele alan Avukat Erhan Karapınar, Cumhuriyet’in ilk yıllarından bu yana çok sayıda tarım kanunu çıkarılmasına rağmen bütüncül bir hukuk sistemi kurulamadığına dikkat çekti. Karapınar, üretimden pazarlamaya kadar yaşanan sorunların birbirinden bağımsız olmad",
-      "content": "Türk tarımının sorunlarını hukuki boyutuyla ele alan Avukat Erhan Karapınar, Cumhuriyet’in ilk yıllarından bu yana çok sayıda tarım kanunu çıkarılmasına rağmen bütüncül bir hukuk sistemi kurulamadığına dikkat çekti. Karapınar, üretimden pazarlamaya kadar yaşanan sorunların birbirinden bağımsız olmadığını belirterek mevcut mevzuat yapısını tersinden yapılan bir bina inşaatına benzetti."
-    },
-    {
-      "title": "Kırmızı biber sektöründe hammadde sıkıntısı! Sanayici üretimin durmasından endişeli",
-      "url": "https://www.tarimdanhaber.com/kirmizi-biber-sektorunde-hammadde-sikintisi-sanayici-uretimin-durmasindan-endiseli",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-21",
-      "summary": "Kırmızı biber sektöründe olumsuz hava koşulları nedeniyle yaşanan kurutma sorunu, hammadde arzının azalmasına ve fiyatların yükselmesine neden oldu. Geçen yıl çiftçiden 100 TL’ye alınan işlenmemiş kırmızı biberin aynı miktarının bu yıl 250 TL’yi aştığını belirten sektör temsilcileri, hammadde tedari",
-      "content": "Kırmızı biber sektöründe olumsuz hava koşulları nedeniyle yaşanan kurutma sorunu, hammadde arzının azalmasına ve fiyatların yükselmesine neden oldu. Geçen yıl çiftçiden 100 TL’ye alınan işlenmemiş kırmızı biberin aynı miktarının bu yıl 250 TL’yi aştığını belirten sektör temsilcileri, hammadde tedarikinde yaşanan sıkıntının sanayi tesislerinde üretimin devamlılığını tehdit ettiğine dikkat çekiyor."
     }
   ],
   "commoditiesByBorsa": {
@@ -305,5 +305,17 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
+  "errors": [
+    "mazot ANKARA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot ISTANBUL: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot IZMIR: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot KONYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot ADANA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot BURSA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot ANTALYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot SAMSUN: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot TEKIRDAG: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot CANAKKALE: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  ]
 }
