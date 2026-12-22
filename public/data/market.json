@@ -1,43 +1,59 @@
 {
-  "updatedAt": "2026-12-22T17:42:34.241Z",
+  "updatedAt": "2026-12-22T22:28:54.582Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.46,
-      "sell": 51.47,
+      "buy": 51.47,
+      "sell": 51.51,
       "change": 0.05
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.09,
-      "sell": 55.1,
-      "change": 0.05
+      "buy": 55.19,
+      "sell": 55.28,
+      "change": 0.2
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5935.22,
-      "sell": 5936.15,
-      "change": -0.8
+      "buy": 5958.07,
+      "sell": 5958.91,
+      "change": 0.04
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9763,
-      "sell": 9875,
-      "change": -0.42
+      "buy": 9800,
+      "sell": 9913,
+      "change": 0.04
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40055,
-      "sell": 40375,
-      "change": -0.42
+      "buy": 40207,
+      "sell": 40531,
+      "change": 0.04
     }
   ],
   "news": [
+    {
+      "title": "Dünyada 1 milyar ton gıda atığa dönüşüyor! Türkiye'nin tablosu düşündürücü",
+      "url": "https://www.tarimdanhaber.com/dunyada-1-milyar-ton-gida-atiga-donusuyor-turkiyenin-tablosu-dusundurucu",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "Dünya Bankasının yayımladığı atık yönetimi raporuna göre, küresel belediye katı atıklarının yüzde 38,3'ünü gıda atıkları oluşturuyor. Verileri değerlendiren tarım politikaları uzmanı Ergin Kahveci, gıda atıklarının yalnızca çevre sorunu olarak görülmemesi gerektiğine dikkat çekti. Türkiye'de atıklar",
+      "content": "Dünya Bankasının yayımladığı atık yönetimi raporuna göre, küresel belediye katı atıklarının yüzde 38,3'ünü gıda atıkları oluşturuyor. Verileri değerlendiren tarım politikaları uzmanı Ergin Kahveci, gıda atıklarının yalnızca çevre sorunu olarak görülmemesi gerektiğine dikkat çekti. Türkiye'de atıkların yüzde 81,15'inin depolamaya yönlendirilmesi, ekonomik değere dönüştürülemeyen kaynakları yeniden gündeme taşıdı."
+    },
+    {
+      "title": "Çiğ süt piyasasında yeni dönem! Üretici daha yüksek fiyat isterse sanayici sözleşmeyi feshedebilecek",
+      "url": "https://www.tarimdanhaber.com/cig-sut-piyasasinda-yeni-donem-uretici-daha-yuksek-fiyat-isterse-sanayici-sozlesmeyi-feshedebilecek",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "Tarım ve Orman Bakanlığı, çiğ süt üretim sözleşmelerini güncelledi. USK fiyatının altında süt alımına izin vermeyen, ayni avansı yasaklayan ve süt parasının zamanında ödenmemesi halinde üreticiye başka alıcıya satış hakkı tanıyan sözleşmelerde dikkat çeken bir hüküm de yer aldı. Üreticinin geçerli s",
+      "content": "Tarım ve Orman Bakanlığı, çiğ süt üretim sözleşmelerini güncelledi. USK fiyatının altında süt alımına izin vermeyen, ayni avansı yasaklayan ve süt parasının zamanında ödenmemesi halinde üreticiye başka alıcıya satış hakkı tanıyan sözleşmelerde dikkat çeken bir hüküm de yer aldı. Üreticinin geçerli sözleşme fiyatının üzerinde bir fiyat talep etmesi halinde sanayici, sözleşmeyi tek taraflı olarak feshedebilecek."
+    },
     {
       "title": "Hayvancılıkta atık desteği için ilk ödeme takvimi belli oldu! Yetiştiriciler 23 Aralık'a dikkat",
       "url": "https://www.tarimdanhaber.com/hayvancilikta-atik-destegi-icin-ilk-odeme-takvimi-belli-oldu-yetistiriciler-23-aralika-dikkat",
@@ -85,22 +101,6 @@
       "date": "2026-12-22",
       "summary": "TÜİK, ekim ayına ilişkin tarımsal girdi fiyat endeksini açıkladı. Tarımsal girdi fiyatları yıllık yüzde 34,43, aylık yüzde 3,64 arttı. Enerji fiyatlarındaki yıllık artış yüzde 60,58’e ulaşırken, ekim ayında en fazla zamlanan girdi yüzde 5,51 ile hayvan yemi oldu.",
       "content": "TÜİK, ekim ayına ilişkin tarımsal girdi fiyat endeksini açıkladı. Tarımsal girdi fiyatları yıllık yüzde 34,43, aylık yüzde 3,64 arttı. Enerji fiyatlarındaki yıllık artış yüzde 60,58’e ulaşırken, ekim ayında en fazla zamlanan girdi yüzde 5,51 ile hayvan yemi oldu."
-    },
-    {
-      "title": "Kooperatiflere 1,2 milyon dolarlık makine hibesinde son 24 saat! Başvurular yarın bitiyor",
-      "url": "https://www.tarimdanhaber.com/kooperatiflere-12-milyon-dolarlik-makine-hibesinde-son-24-saat-basvurular-yarin-bitiyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "Tarım ve Orman Bakanlığı tarafından yürütülen TARDİP projesi kapsamında, deprem bölgesindeki 11 ilde tarımsal örgütlere yönelik ortak makine-ekipman hibe başvurularında sona gelindi. Traktörden mibzere kadar birçok ekipmanı kapsayan destek programı için başvurular yarın (23 Aralık Çarşamba) saat 17.",
-      "content": "Tarım ve Orman Bakanlığı tarafından yürütülen TARDİP projesi kapsamında, deprem bölgesindeki 11 ilde tarımsal örgütlere yönelik ortak makine-ekipman hibe başvurularında sona gelindi. Traktörden mibzere kadar birçok ekipmanı kapsayan destek programı için başvurular yarın (23 Aralık Çarşamba) saat 17.00’de kapanıyor."
-    },
-    {
-      "title": "ABD de bizim düştüğümüz hataya düşmesin! Tarım bürokratlarına ilginç çağrı",
-      "url": "https://www.tarimdanhaber.com/abd-de-bizim-dustugumuz-hataya-dusmesin-tarim-burokratlarina-ilginc-cagri",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "ABD’de besiye alınan sığır sayısının son 30 yılın en düşük seviyesine gerilemesi üzerine Tarımdan Haber yazarı Ergin Kahveci, Türk tarım bürokratlarına ironik bir çağrıda bulundu. Türkiye’nin yıllardır kurtulamadığı ithalat bağımlılığı konusunda ABD’li bürokratların uyarılmasını isteyen Kahveci, ABD",
-      "content": "ABD’de besiye alınan sığır sayısının son 30 yılın en düşük seviyesine gerilemesi üzerine Tarımdan Haber yazarı Ergin Kahveci, Türk tarım bürokratlarına ironik bir çağrıda bulundu. Türkiye’nin yıllardır kurtulamadığı ithalat bağımlılığı konusunda ABD’li bürokratların uyarılmasını isteyen Kahveci, ABD’nin de ithalata yüklenmesinin Türkiye’ye pahalıya mal olacağına dikkat çekti."
     }
   ],
   "commoditiesByBorsa": {
@@ -305,17 +305,5 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
-  "errors": [
-    "mazot ANKARA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ISTANBUL: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot IZMIR: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot KONYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ADANA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot BURSA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ANTALYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot SAMSUN: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot TEKIRDAG: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot CANAKKALE: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  ]
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
 }
