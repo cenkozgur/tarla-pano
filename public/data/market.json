@@ -1,43 +1,83 @@
 {
-  "updatedAt": "2026-12-23T09:09:31.423Z",
+  "updatedAt": "2026-12-23T16:38:54.129Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.49,
-      "sell": 51.5,
-      "change": 0.06
+      "buy": 51.48,
+      "sell": 51.49,
+      "change": 0.04
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.22,
-      "sell": 55.23,
-      "change": 0.18
+      "buy": 55.1,
+      "sell": 55.13,
+      "change": -0.01
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5972.35,
-      "sell": 5973.4,
-      "change": 0.28
+      "buy": 5940.33,
+      "sell": 5941.13,
+      "change": -0.26
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9824,
-      "sell": 9915,
-      "change": 0.06
+      "buy": 9802,
+      "sell": 9908,
+      "change": -0.01
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40304,
-      "sell": 40537,
-      "change": 0.06
+      "buy": 40212,
+      "sell": 40509,
+      "change": -0.01
     }
   ],
   "news": [
+    {
+      "title": "Çiftçiye yeni sezon öncesi sevindiren haber! Barajlardaki su hacmi 34,51 milyar metreküpe ulaştı",
+      "url": "https://www.tarimdanhaber.com/ciftciye-yeni-sezon-oncesi-sevindiren-haber-barajlardaki-su-hacmi-3451-milyar-metrekupe-ulasti",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-23",
+      "summary": "Tarım ve Orman Bakanlığı, son dönemde etkili olan yağışların su kaynaklarına yansımasını analiz etti. Bakanlık verilerine göre ülke genelindeki barajlarda toplam aktif su hacmi 34,51 milyar metreküpe yükselirken, bu tablo yeni tarımsal sulama ve üretim sezonu öncesinde üreticiye umut verdi.",
+      "content": "Tarım ve Orman Bakanlığı, son dönemde etkili olan yağışların su kaynaklarına yansımasını analiz etti. Bakanlık verilerine göre ülke genelindeki barajlarda toplam aktif su hacmi 34,51 milyar metreküpe yükselirken, bu tablo yeni tarımsal sulama ve üretim sezonu öncesinde üreticiye umut verdi."
+    },
+    {
+      "title": "Canlısı yetmedi, sıra bağırsağına geldi! Brezilya’dan hayvancılıkta yeni ithalat kapısı",
+      "url": "https://www.tarimdanhaber.com/canlisi-yetmedi-sira-bagirsagina-geldi-brezilyadan-hayvancilikta-yeni-ithalat-kapisi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-23",
+      "summary": "Türkiye’nin canlı hayvan ithalatında en önemli tedarikçilerinden biri haline gelen Brezilya, şimdi de Türkiye’ye işlenmiş sığır bağırsağı ihraç etmeye hazırlanıyor. Brezilya hükümeti, sucuk ve sosis gibi et ürünlerinin üretiminde kullanılan doğal bağırsak kılıflarının Türkiye’ye ihracatı için yürütü",
+      "content": "Türkiye’nin canlı hayvan ithalatında en önemli tedarikçilerinden biri haline gelen Brezilya, şimdi de Türkiye’ye işlenmiş sığır bağırsağı ihraç etmeye hazırlanıyor. Brezilya hükümeti, sucuk ve sosis gibi et ürünlerinin üretiminde kullanılan doğal bağırsak kılıflarının Türkiye’ye ihracatı için yürütülen sağlık müzakerelerinin tamamlandığını duyurdu. Brezilya’nın Türkiye’ye yönelik hayvansal ürün ihracatını canlı hayvandan kesim sonrası elde edilen yan ürünlere kadar genişletmesi dikkat çekiyor."
+    },
+    {
+      "title": "TMO Genel Müdürünün yapmadığı savunmayı sendika başkanı yaptı! Bir gram buğday çalınmamış...",
+      "url": "https://www.tarimdanhaber.com/tmo-genel-mudurunun-yapmadigi-savunmayi-sendika-baskani-yapti-bir-gram-bugday-calinmamis",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-23",
+      "summary": "Muş’un Bulanık ilçesindeki özel lisanslı depoda TMO’ya ait 13 bin 400 ton buğdayın eksik çıkmasıyla ilgili Türk Tarım Orman-Sen Genel Başkanı Ahmet Demirci’den dikkat çeken bir açıklama geldi. TMO’nun suç duyurusunda bulunduğu olayla ilgili kurum yönetimini de savunan Demirci, “TMO’nun bir gram buğd",
+      "content": "Muş’un Bulanık ilçesindeki özel lisanslı depoda TMO’ya ait 13 bin 400 ton buğdayın eksik çıkmasıyla ilgili Türk Tarım Orman-Sen Genel Başkanı Ahmet Demirci’den dikkat çeken bir açıklama geldi. TMO’nun suç duyurusunda bulunduğu olayla ilgili kurum yönetimini de savunan Demirci, “TMO’nun bir gram buğdayı çalınmamıştır” dedi. Kaybolan buğdayın bedelinin tazmin fonundan karşılanacağını belirten Demirci, kamuoyundaki tartışmalardan ise sosyal medyayı sorumlu tuttu."
+    },
+    {
+      "title": "Çiftçi ürününü satamadı, tohum sanayicisi alacağını tahsil edemedi! Ziraat Bankasına kredi vadesi başvurusu",
+      "url": "https://www.tarimdanhaber.com/ciftci-urununu-satamadi-tohum-sanayicisi-alacagini-tahsil-edemedi-ziraat-bankasina-kredi-vadesi-basvurusu",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-23",
+      "summary": "Sonbahar döneminde yaşanan aşırı yağışlar nedeniyle birçok bölgede tarım ürünlerinin hasat edilemeyerek tarlada kalması, tohumculuk sektörünü de finansman sıkıntısıyla karşı karşıya bıraktı. Tohum Sanayicileri ve Üreticileri Alt Birliği (TSÜAB), Ziraat Bankası Genel Müdürlüğüne resmi yazı göndererek",
+      "content": "Sonbahar döneminde yaşanan aşırı yağışlar nedeniyle birçok bölgede tarım ürünlerinin hasat edilemeyerek tarlada kalması, tohumculuk sektörünü de finansman sıkıntısıyla karşı karşıya bıraktı. Tohum Sanayicileri ve Üreticileri Alt Birliği (TSÜAB), Ziraat Bankası Genel Müdürlüğüne resmi yazı göndererek 6 aylık kredi vadelerinin 12 aya çıkarılmasını talep etti. Birlik, yaşanan sıkıntının gelecek yılın sertifikalı tohumluk üretimini ve gıda arz güvenliğini olumsuz etkileyebileceği uyarısında bulundu."
+    },
+    {
+      "title": "Hayvancılıkta 2 milyar TL’lik hibenin listesi açıklandı! Hangi il kaç proje ile destek alacak?",
+      "url": "https://www.tarimdanhaber.com/hayvancilikta-2-milyar-tllik-hibenin-listesi-aciklandi-hangi-il-kac-proje-ile-destek-alacak",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-23",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın duyurduğu 2 milyar TL’lik IPARD hibe desteğinin sektörel ve il bazında dağılımı belli oldu. TKDK tarafından yayımlanan listeye göre desteklenecek 157 projenin 125’i kırmızı et, 22’si süt, 8’i kanatlı eti ve 2’si yumurta üretimine yönelik. Kahramanmaraş 16 pr",
+      "content": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın duyurduğu 2 milyar TL’lik IPARD hibe desteğinin sektörel ve il bazında dağılımı belli oldu. TKDK tarafından yayımlanan listeye göre desteklenecek 157 projenin 125’i kırmızı et, 22’si süt, 8’i kanatlı eti ve 2’si yumurta üretimine yönelik. Kahramanmaraş 16 projeyle ilk sırada yer alırken, Konya’nın listede sadece bir projeyle yer alması dikkat çekti."
+    },
     {
       "title": "Meyveli içecekte yüzde 4 meyve yeterli olacak! Bakanlıktan yeni düzenleme",
       "url": "https://www.tarimdanhaber.com/meyveli-icecekte-yuzde-4-meyve-yeterli-olacak-bakanliktan-yeni-duzenleme",
@@ -61,46 +101,6 @@
       "date": "2026-12-22",
       "summary": "Dünya Bankasının yayımladığı atık yönetimi raporuna göre, küresel belediye katı atıklarının yüzde 38,3'ünü gıda atıkları oluşturuyor. Verileri değerlendiren tarım politikaları uzmanı Ergin Kahveci, gıda atıklarının yalnızca çevre sorunu olarak görülmemesi gerektiğine dikkat çekti. Türkiye'de atıklar",
       "content": "Dünya Bankasının yayımladığı atık yönetimi raporuna göre, küresel belediye katı atıklarının yüzde 38,3'ünü gıda atıkları oluşturuyor. Verileri değerlendiren tarım politikaları uzmanı Ergin Kahveci, gıda atıklarının yalnızca çevre sorunu olarak görülmemesi gerektiğine dikkat çekti. Türkiye'de atıkların yüzde 81,15'inin depolamaya yönlendirilmesi, ekonomik değere dönüştürülemeyen kaynakları yeniden gündeme taşıdı."
-    },
-    {
-      "title": "Çiğ süt piyasasında yeni dönem! Üretici daha yüksek fiyat isterse sanayici sözleşmeyi feshedebilecek",
-      "url": "https://www.tarimdanhaber.com/cig-sut-piyasasinda-yeni-donem-uretici-daha-yuksek-fiyat-isterse-sanayici-sozlesmeyi-feshedebilecek",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "Tarım ve Orman Bakanlığı, çiğ süt üretim sözleşmelerini güncelledi. USK fiyatının altında süt alımına izin vermeyen, ayni avansı yasaklayan ve süt parasının zamanında ödenmemesi halinde üreticiye başka alıcıya satış hakkı tanıyan sözleşmelerde dikkat çeken bir hüküm de yer aldı. Üreticinin geçerli s",
-      "content": "Tarım ve Orman Bakanlığı, çiğ süt üretim sözleşmelerini güncelledi. USK fiyatının altında süt alımına izin vermeyen, ayni avansı yasaklayan ve süt parasının zamanında ödenmemesi halinde üreticiye başka alıcıya satış hakkı tanıyan sözleşmelerde dikkat çeken bir hüküm de yer aldı. Üreticinin geçerli sözleşme fiyatının üzerinde bir fiyat talep etmesi halinde sanayici, sözleşmeyi tek taraflı olarak feshedebilecek."
-    },
-    {
-      "title": "Hayvancılıkta atık desteği için ilk ödeme takvimi belli oldu! Yetiştiriciler 23 Aralık'a dikkat",
-      "url": "https://www.tarimdanhaber.com/hayvancilikta-atik-destegi-icin-ilk-odeme-takvimi-belli-oldu-yetistiriciler-23-aralika-dikkat",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "Tarım ve Orman Bakanlığının 2026 yılı atık desteğine ilişkin birinci ödeme takvimi belli oldu. Destekleme icmalleri 23 Aralık'ta askıya çıkarılacak, 24 Aralık'ta kesinleşecek. İl müdürlükleri kesinleşen icmalleri 25-28 Aralık tarihleri arasında Genel Müdürlüğe gönderecek.",
-      "content": "Tarım ve Orman Bakanlığının 2026 yılı atık desteğine ilişkin birinci ödeme takvimi belli oldu. Destekleme icmalleri 23 Aralık'ta askıya çıkarılacak, 24 Aralık'ta kesinleşecek. İl müdürlükleri kesinleşen icmalleri 25-28 Aralık tarihleri arasında Genel Müdürlüğe gönderecek."
-    },
-    {
-      "title": "Fransız çiftçisi daha ucuza buğday satıp kazanırken Türk çiftçisi neden kazanamıyor?",
-      "url": "https://www.tarimdanhaber.com/fransiz-ciftcisi-daha-ucuza-bugday-satip-kazanirken-turk-ciftcisi-neden-kazanamiyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "TÜİK'in tarımsal girdi fiyatlarını açıklamasının ardından Tarımdan Haber yazarı Ergin Kahveci, maliyet artışlarının neden yalnızca çiftçinin sorunu olarak görüldüğünü sorguladı. AB'de tarımsal üretim değerinin yaklaşık yüzde 55'inin girdilere harcandığına dikkat çeken Kahveci, Türkiye'nin tarımsal ü",
-      "content": "TÜİK'in tarımsal girdi fiyatlarını açıklamasının ardından Tarımdan Haber yazarı Ergin Kahveci, maliyet artışlarının neden yalnızca çiftçinin sorunu olarak görüldüğünü sorguladı. AB'de tarımsal üretim değerinin yaklaşık yüzde 55'inin girdilere harcandığına dikkat çeken Kahveci, Türkiye'nin tarımsal üretim değerinin ne kadarının girdilere gittiğini sordu."
-    },
-    {
-      "title": "Süt Üreticileri Merkez Birliğinden sanayiciye sert çıkış: Oyununuzu biliyoruz!",
-      "url": "https://www.tarimdanhaber.com/sut-ureticileri-merkez-birliginden-sanayiciye-sert-cikis-oyununuzu-biliyoruz",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "Türkiye Süt Üreticileri Merkez Birliği Başkanı Tevfik Keskin, süt sanayicisinin “Ülkede süt yok” söylemiyle piyasayı yönlendirdiğini ileri sürdü. Yeni yılla birlikte mevsimsel süt üretiminin artacağını belirten Keskin, bugün süt yokluğunun konuşulduğu piyasada yarın süt fazlalığının gündeme getirile",
-      "content": "Türkiye Süt Üreticileri Merkez Birliği Başkanı Tevfik Keskin, süt sanayicisinin “Ülkede süt yok” söylemiyle piyasayı yönlendirdiğini ileri sürdü. Yeni yılla birlikte mevsimsel süt üretiminin artacağını belirten Keskin, bugün süt yokluğunun konuşulduğu piyasada yarın süt fazlalığının gündeme getirilebileceği ve üretici fiyatlarının baskılanabileceği uyarısında bulundu."
-    },
-    {
-      "title": "TÜİK gübrede yıllık artışı açıkladı! 50 kiloluk gübre kaç TL oldu?",
-      "url": "https://www.tarimdanhaber.com/tuik-gubrede-yillik-artisi-acikladi-50-kiloluk-gubre-kac-tl-oldu",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "TÜİK'in açıkladığı son verilere göre gübre ve toprak geliştiricilerin fiyatı aylık yüzde 4,11, yıllık yüzde 36,94 arttı. Aralık ayında internet satışlarında 50 kilogramlık üre gübresinin fiyatı 2.868 TL ile 4.499 TL arasında değişirken, DAP gübresinde fiyat 4.444 TL'ye kadar çıkıyor.",
-      "content": "TÜİK'in açıkladığı son verilere göre gübre ve toprak geliştiricilerin fiyatı aylık yüzde 4,11, yıllık yüzde 36,94 arttı. Aralık ayında internet satışlarında 50 kilogramlık üre gübresinin fiyatı 2.868 TL ile 4.499 TL arasında değişirken, DAP gübresinde fiyat 4.444 TL'ye kadar çıkıyor."
     }
   ],
   "commoditiesByBorsa": {
@@ -305,5 +305,8 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
+  "errors": [
+    "borsa 5KO10: fetch failed"
+  ]
 }
