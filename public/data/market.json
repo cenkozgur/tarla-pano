@@ -1,43 +1,59 @@
 {
-  "updatedAt": "2026-12-22T22:28:54.582Z",
+  "updatedAt": "2026-12-23T02:45:48.522Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.47,
-      "sell": 51.51,
-      "change": 0.05
+      "buy": 51.48,
+      "sell": 51.49,
+      "change": 0.04
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.19,
-      "sell": 55.28,
-      "change": 0.2
+      "buy": 55.22,
+      "sell": 55.23,
+      "change": 0.19
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5958.07,
-      "sell": 5958.91,
-      "change": 0.04
+      "buy": 5976.88,
+      "sell": 5977.87,
+      "change": 0.35
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9800,
-      "sell": 9913,
-      "change": 0.04
+      "buy": 9831,
+      "sell": 9944,
+      "change": 0.35
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40207,
-      "sell": 40531,
-      "change": 0.04
+      "buy": 40335,
+      "sell": 40657,
+      "change": 0.36
     }
   ],
   "news": [
+    {
+      "title": "Meyveli içecekte yüzde 4 meyve yeterli olacak! Bakanlıktan yeni düzenleme",
+      "url": "https://www.tarimdanhaber.com/meyveli-icecekte-yuzde-4-meyve-yeterli-olacak-bakanliktan-yeni-duzenleme",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "Tarım ve Orman Bakanlığı, Türk Gıda Kodeksi Alkolsüz İçecekler Tebliği’nde kapsamlı değişiklik öngören taslağı bugün kamuoyu görüşüne açtı. Yeni düzenlemeyle meyveli ve sebzeli içeceklerde gerçek meyve-sebze oranı zorunlu hale getirilirken, kafein miktarlarının etikette açıkça yazılması şart koşuluy",
+      "content": "Tarım ve Orman Bakanlığı, Türk Gıda Kodeksi Alkolsüz İçecekler Tebliği’nde kapsamlı değişiklik öngören taslağı bugün kamuoyu görüşüne açtı. Yeni düzenlemeyle meyveli ve sebzeli içeceklerde gerçek meyve-sebze oranı zorunlu hale getirilirken, kafein miktarlarının etikette açıkça yazılması şart koşuluyor. Ayrıca \"Dibek\" ibaresi yalnızca taş veya ahşap havanda dövülen kahveler için kullanılabilecek."
+    },
+    {
+      "title": "Hayvancılıkta yerli çip dönemi başladı! ASELSAN'ın geliştirdiği sistem sahaya indi",
+      "url": "https://www.tarimdanhaber.com/hayvancilikta-yerli-cip-donemi-basladi-aselsanin-gelistirdigi-sistem-sahaya-indi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-22",
+      "summary": "Türkiye hayvancılığında plastik küpelerin yerini alan yerli mikroçipli takip sisteminde ilk saha adımı atıldı. Tarım ve Orman Bakanlığı ile ASELSAN tarafından geliştirilen Güvenli Elektronik Küpe ve İzleme Sistemi (GEKİS), Kayseri’de bir damızlık süt sığırı işletmesinde uygulamaya alındı.",
+      "content": "Türkiye hayvancılığında plastik küpelerin yerini alan yerli mikroçipli takip sisteminde ilk saha adımı atıldı. Tarım ve Orman Bakanlığı ile ASELSAN tarafından geliştirilen Güvenli Elektronik Küpe ve İzleme Sistemi (GEKİS), Kayseri’de bir damızlık süt sığırı işletmesinde uygulamaya alındı."
+    },
     {
       "title": "Dünyada 1 milyar ton gıda atığa dönüşüyor! Türkiye'nin tablosu düşündürücü",
       "url": "https://www.tarimdanhaber.com/dunyada-1-milyar-ton-gida-atiga-donusuyor-turkiyenin-tablosu-dusundurucu",
@@ -85,22 +101,6 @@
       "date": "2026-12-22",
       "summary": "TÜİK'in açıkladığı son verilere göre gübre ve toprak geliştiricilerin fiyatı aylık yüzde 4,11, yıllık yüzde 36,94 arttı. Aralık ayında internet satışlarında 50 kilogramlık üre gübresinin fiyatı 2.868 TL ile 4.499 TL arasında değişirken, DAP gübresinde fiyat 4.444 TL'ye kadar çıkıyor.",
       "content": "TÜİK'in açıkladığı son verilere göre gübre ve toprak geliştiricilerin fiyatı aylık yüzde 4,11, yıllık yüzde 36,94 arttı. Aralık ayında internet satışlarında 50 kilogramlık üre gübresinin fiyatı 2.868 TL ile 4.499 TL arasında değişirken, DAP gübresinde fiyat 4.444 TL'ye kadar çıkıyor."
-    },
-    {
-      "title": "50 kg yem kaç TL oldu? Aralık 2026 güncel süt, besi ve kuzu yemi fiyatları",
-      "url": "https://www.tarimdanhaber.com/50-kg-yem-kac-tl-oldu-aralik-2026-guncel-sut-besi-ve-kuzu-yemi-fiyatlari",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "TÜİK verilerine göre hayvan yemi fiyatları ekim ayında yüzde 5,51, yıllık bazda ise yüzde 34,15 arttı. Aralık ayında yem bayilerinin fiyat listelerinde süt yemi 1.000-1.350 TL, besi yemi 950-1.225 TL arasında değişirken, internet pazaryerlerinde 50 kilogramlık bazı yemlerin fiyatı 2 bin TL'yi aştı.",
-      "content": "TÜİK verilerine göre hayvan yemi fiyatları ekim ayında yüzde 5,51, yıllık bazda ise yüzde 34,15 arttı. Aralık ayında yem bayilerinin fiyat listelerinde süt yemi 1.000-1.350 TL, besi yemi 950-1.225 TL arasında değişirken, internet pazaryerlerinde 50 kilogramlık bazı yemlerin fiyatı 2 bin TL'yi aştı."
-    },
-    {
-      "title": "Çiftçinin üç temel girdisinde alarm! Enerjide yüzde 60, gübrede yüzde 36, yemde yüzde 34 artış",
-      "url": "https://www.tarimdanhaber.com/ciftcinin-uc-temel-girdisinde-alarm-enerjide-yuzde-60-gubrede-yuzde-36-yemde-yuzde-34-artis",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "TÜİK, ekim ayına ilişkin tarımsal girdi fiyat endeksini açıkladı. Tarımsal girdi fiyatları yıllık yüzde 34,43, aylık yüzde 3,64 arttı. Enerji fiyatlarındaki yıllık artış yüzde 60,58’e ulaşırken, ekim ayında en fazla zamlanan girdi yüzde 5,51 ile hayvan yemi oldu.",
-      "content": "TÜİK, ekim ayına ilişkin tarımsal girdi fiyat endeksini açıkladı. Tarımsal girdi fiyatları yıllık yüzde 34,43, aylık yüzde 3,64 arttı. Enerji fiyatlarındaki yıllık artış yüzde 60,58’e ulaşırken, ekim ayında en fazla zamlanan girdi yüzde 5,51 ile hayvan yemi oldu."
     }
   ],
   "commoditiesByBorsa": {
