@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-12-23T16:38:54.129Z",
+  "updatedAt": "2026-12-23T21:36:34.154Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
       "buy": 51.48,
       "sell": 51.49,
-      "change": 0.04
+      "change": 0
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.1,
-      "sell": 55.13,
-      "change": -0.01
+      "buy": 55.09,
+      "sell": 55.16,
+      "change": 0
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5940.33,
-      "sell": 5941.13,
-      "change": -0.26
+      "buy": 5996.46,
+      "sell": 5997.44,
+      "change": 0.08
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9802,
-      "sell": 9908,
-      "change": -0.01
+      "buy": 9893,
+      "sell": 10001,
+      "change": 0.07
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40212,
-      "sell": 40509,
-      "change": -0.01
+      "buy": 40587,
+      "sell": 40890,
+      "change": 0.07
     }
   ],
   "news": [
+    {
+      "title": "TMO’nun çalınan buğdayında 3 aylık sır! Temmuz’da tespit edildi, 1 Ekim’de savcılığa başvuruldu",
+      "url": "https://www.tarimdanhaber.com/tmonun-calinan-bugdayinda-3-aylik-sir-temmuzda-tespit-edildi-1-ekimde-savciliga-basvuruldu",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-23",
+      "summary": "Muş’un Bulanık ilçesindeki lisanslı depoda TMO’ya ait 13 bin 400 ton buğdayın kaybolmasıyla ilgili CHP Niğde Milletvekili Ömer Fethi Gürer dikkat çeken bilgiler paylaştı. Ticaret Bakanlığının buğday kaybını Temmuz ayında tespit ettiğini ancak savcılığa 1 Ekim’de başvurulduğunu belirten Gürer, buğday",
+      "content": "Muş’un Bulanık ilçesindeki lisanslı depoda TMO’ya ait 13 bin 400 ton buğdayın kaybolmasıyla ilgili CHP Niğde Milletvekili Ömer Fethi Gürer dikkat çeken bilgiler paylaştı. Ticaret Bakanlığının buğday kaybını Temmuz ayında tespit ettiğini ancak savcılığa 1 Ekim’de başvurulduğunu belirten Gürer, buğdayların yerine konulması için mi üç ay beklendiğini sordu."
+    },
     {
       "title": "Çiftçiye yeni sezon öncesi sevindiren haber! Barajlardaki su hacmi 34,51 milyar metreküpe ulaştı",
       "url": "https://www.tarimdanhaber.com/ciftciye-yeni-sezon-oncesi-sevindiren-haber-barajlardaki-su-hacmi-3451-milyar-metrekupe-ulasti",
@@ -93,14 +101,6 @@
       "date": "2026-12-22",
       "summary": "Türkiye hayvancılığında plastik küpelerin yerini alan yerli mikroçipli takip sisteminde ilk saha adımı atıldı. Tarım ve Orman Bakanlığı ile ASELSAN tarafından geliştirilen Güvenli Elektronik Küpe ve İzleme Sistemi (GEKİS), Kayseri’de bir damızlık süt sığırı işletmesinde uygulamaya alındı.",
       "content": "Türkiye hayvancılığında plastik küpelerin yerini alan yerli mikroçipli takip sisteminde ilk saha adımı atıldı. Tarım ve Orman Bakanlığı ile ASELSAN tarafından geliştirilen Güvenli Elektronik Küpe ve İzleme Sistemi (GEKİS), Kayseri’de bir damızlık süt sığırı işletmesinde uygulamaya alındı."
-    },
-    {
-      "title": "Dünyada 1 milyar ton gıda atığa dönüşüyor! Türkiye'nin tablosu düşündürücü",
-      "url": "https://www.tarimdanhaber.com/dunyada-1-milyar-ton-gida-atiga-donusuyor-turkiyenin-tablosu-dusundurucu",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "Dünya Bankasının yayımladığı atık yönetimi raporuna göre, küresel belediye katı atıklarının yüzde 38,3'ünü gıda atıkları oluşturuyor. Verileri değerlendiren tarım politikaları uzmanı Ergin Kahveci, gıda atıklarının yalnızca çevre sorunu olarak görülmemesi gerektiğine dikkat çekti. Türkiye'de atıklar",
-      "content": "Dünya Bankasının yayımladığı atık yönetimi raporuna göre, küresel belediye katı atıklarının yüzde 38,3'ünü gıda atıkları oluşturuyor. Verileri değerlendiren tarım politikaları uzmanı Ergin Kahveci, gıda atıklarının yalnızca çevre sorunu olarak görülmemesi gerektiğine dikkat çekti. Türkiye'de atıkların yüzde 81,15'inin depolamaya yönlendirilmesi, ekonomik değere dönüştürülemeyen kaynakları yeniden gündeme taşıdı."
     }
   ],
   "commoditiesByBorsa": {
@@ -305,8 +305,5 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
-  "errors": [
-    "borsa 5KO10: fetch failed"
-  ]
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
 }
