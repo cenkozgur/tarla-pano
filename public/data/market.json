@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-12-24T08:29:13.814Z",
+  "updatedAt": "2026-12-24T15:51:24.362Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.62,
+      "buy": 51.63,
       "sell": 51.63,
       "change": 0.28
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.18,
-      "sell": 55.19,
-      "change": 0.11
+      "buy": 55.32,
+      "sell": 55.35,
+      "change": 0.38
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6069.48,
-      "sell": 6070.29,
-      "change": 1.29
+      "buy": 6037.3,
+      "sell": 6038.23,
+      "change": 0.76
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9942,
-      "sell": 10039,
-      "change": 0.45
+      "buy": 9877,
+      "sell": 9995,
+      "change": 0.01
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40787,
-      "sell": 41041,
-      "change": 0.44
+      "buy": 40520,
+      "sell": 40862,
+      "change": 0
     }
   ],
   "news": [
+    {
+      "title": "Belgeler ortaya çıktı, 10 gün geçti! Tarım Bakanlığı iki boz ayıyla ilgili neden sessiz?",
+      "url": "https://www.tarimdanhaber.com/belgeler-ortaya-cikti-10-gun-gecti-tarim-bakanligi-iki-boz-ayiyla-ilgili-neden-sessiz",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-24",
+      "summary": "Soğuksu’da anne boz ayı ve kardeşinin öldürülmesine giden süreçte Genel Müdür Yardımcısı Paşa Enver Baysa’nın imzasını taşıyan resmi yazışmaları Tarımdan Haber 10 gün önce kamuoyuna duyurdu. Milli Park Müdürü görevden alınırken, talimatı imzalayan Genel Müdür Yardımcısı hakkında herhangi bir idari i",
+      "content": "Soğuksu’da anne boz ayı ve kardeşinin öldürülmesine giden süreçte Genel Müdür Yardımcısı Paşa Enver Baysa’nın imzasını taşıyan resmi yazışmaları Tarımdan Haber 10 gün önce kamuoyuna duyurdu. Milli Park Müdürü görevden alınırken, talimatı imzalayan Genel Müdür Yardımcısı hakkında herhangi bir idari işlem yapılıp yapılmadığına ilişkin Bakanlıktan henüz kamuoyuna bir açıklama gelmedi."
+    },
     {
       "title": "ESK’nın ithalat bilançosu ortaya çıktı: Kasaplık hayvan ithalatını neredeyse ikiye katladı!",
       "url": "https://www.tarimdanhaber.com/esknin-ithalat-bilancosu-ortaya-cikti-kasaplik-hayvan-ithalatini-neredeyse-ikiye-katladi",
@@ -93,14 +101,6 @@
       "date": "2026-12-23",
       "summary": "Sonbahar döneminde yaşanan aşırı yağışlar nedeniyle birçok bölgede tarım ürünlerinin hasat edilemeyerek tarlada kalması, tohumculuk sektörünü de finansman sıkıntısıyla karşı karşıya bıraktı. Tohum Sanayicileri ve Üreticileri Alt Birliği (TSÜAB), Ziraat Bankası Genel Müdürlüğüne resmi yazı göndererek",
       "content": "Sonbahar döneminde yaşanan aşırı yağışlar nedeniyle birçok bölgede tarım ürünlerinin hasat edilemeyerek tarlada kalması, tohumculuk sektörünü de finansman sıkıntısıyla karşı karşıya bıraktı. Tohum Sanayicileri ve Üreticileri Alt Birliği (TSÜAB), Ziraat Bankası Genel Müdürlüğüne resmi yazı göndererek 6 aylık kredi vadelerinin 12 aya çıkarılmasını talep etti. Birlik, yaşanan sıkıntının gelecek yılın sertifikalı tohumluk üretimini ve gıda arz güvenliğini olumsuz etkileyebileceği uyarısında bulundu."
-    },
-    {
-      "title": "Hayvancılıkta 2 milyar TL’lik hibenin listesi açıklandı! Hangi il kaç proje ile destek alacak?",
-      "url": "https://www.tarimdanhaber.com/hayvancilikta-2-milyar-tllik-hibenin-listesi-aciklandi-hangi-il-kac-proje-ile-destek-alacak",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-23",
-      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın duyurduğu 2 milyar TL’lik IPARD hibe desteğinin sektörel ve il bazında dağılımı belli oldu. TKDK tarafından yayımlanan listeye göre desteklenecek 157 projenin 125’i kırmızı et, 22’si süt, 8’i kanatlı eti ve 2’si yumurta üretimine yönelik. Kahramanmaraş 16 pr",
-      "content": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın duyurduğu 2 milyar TL’lik IPARD hibe desteğinin sektörel ve il bazında dağılımı belli oldu. TKDK tarafından yayımlanan listeye göre desteklenecek 157 projenin 125’i kırmızı et, 22’si süt, 8’i kanatlı eti ve 2’si yumurta üretimine yönelik. Kahramanmaraş 16 projeyle ilk sırada yer alırken, Konya’nın listede sadece bir projeyle yer alması dikkat çekti."
     }
   ],
   "commoditiesByBorsa": {
