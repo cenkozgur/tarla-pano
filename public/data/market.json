@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-12-24T15:51:24.362Z",
+  "updatedAt": "2026-12-24T21:08:43.701Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.63,
-      "sell": 51.63,
-      "change": 0.28
+      "buy": 51.61,
+      "sell": 51.62,
+      "change": 0
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.32,
-      "sell": 55.35,
-      "change": 0.38
+      "buy": 55.29,
+      "sell": 55.33,
+      "change": -0.01
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6037.3,
-      "sell": 6038.23,
-      "change": 0.76
+      "buy": 6034.52,
+      "sell": 6035.51,
+      "change": 0
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
       "buy": 9877,
-      "sell": 9995,
-      "change": 0.01
+      "sell": 9997,
+      "change": 0
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40520,
-      "sell": 40862,
+      "buy": 40523,
+      "sell": 40868,
       "change": 0
     }
   ],
   "news": [
+    {
+      "title": "TÜRKŞEKER'in iki yıldır açıklanmayan bilançosu Sayıştay raporunda! 23 milyar zarar, 15 milyar faiz gideri",
+      "url": "https://www.tarimdanhaber.com/turksekerin-iki-yildir-aciklanmayan-bilancosu-sayistay-raporunda-23-milyar-zarar-15-milyar-faiz-gideri",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-24",
+      "summary": "Sayıştay kökenli Genel Müdür Muhiddin Şahin döneminde, iki firmaya ilan ve duyuru yapılmadan gerçekleştirilen 100 bin tonluk şeker satışıyla yaklaşık 600 milyon liralık kamu zararı gündeme gelirken, TÜRKŞEKER'in ayrıntılı bilançosu bu yıl da faaliyet raporunda yayımlanmadı. Sayıştay raporuna göre ku",
+      "content": "Sayıştay kökenli Genel Müdür Muhiddin Şahin döneminde, iki firmaya ilan ve duyuru yapılmadan gerçekleştirilen 100 bin tonluk şeker satışıyla yaklaşık 600 milyon liralık kamu zararı gündeme gelirken, TÜRKŞEKER'in ayrıntılı bilançosu bu yıl da faaliyet raporunda yayımlanmadı. Sayıştay raporuna göre kurumun son iki yıllık zararı 23,2 milyar liraya, finansman giderleri ise 15,4 milyar liraya ulaştı."
+    },
     {
       "title": "Belgeler ortaya çıktı, 10 gün geçti! Tarım Bakanlığı iki boz ayıyla ilgili neden sessiz?",
       "url": "https://www.tarimdanhaber.com/belgeler-ortaya-cikti-10-gun-gecti-tarim-bakanligi-iki-boz-ayiyla-ilgili-neden-sessiz",
@@ -93,14 +101,6 @@
       "date": "2026-12-23",
       "summary": "Muş’un Bulanık ilçesindeki özel lisanslı depoda TMO’ya ait 13 bin 400 ton buğdayın eksik çıkmasıyla ilgili Türk Tarım Orman-Sen Genel Başkanı Ahmet Demirci’den dikkat çeken bir açıklama geldi. TMO’nun suç duyurusunda bulunduğu olayla ilgili kurum yönetimini de savunan Demirci, “TMO’nun bir gram buğd",
       "content": "Muş’un Bulanık ilçesindeki özel lisanslı depoda TMO’ya ait 13 bin 400 ton buğdayın eksik çıkmasıyla ilgili Türk Tarım Orman-Sen Genel Başkanı Ahmet Demirci’den dikkat çeken bir açıklama geldi. TMO’nun suç duyurusunda bulunduğu olayla ilgili kurum yönetimini de savunan Demirci, “TMO’nun bir gram buğdayı çalınmamıştır” dedi. Kaybolan buğdayın bedelinin tazmin fonundan karşılanacağını belirten Demirci, kamuoyundaki tartışmalardan ise sosyal medyayı sorumlu tuttu."
-    },
-    {
-      "title": "Çiftçi ürününü satamadı, tohum sanayicisi alacağını tahsil edemedi! Ziraat Bankasına kredi vadesi başvurusu",
-      "url": "https://www.tarimdanhaber.com/ciftci-urununu-satamadi-tohum-sanayicisi-alacagini-tahsil-edemedi-ziraat-bankasina-kredi-vadesi-basvurusu",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-23",
-      "summary": "Sonbahar döneminde yaşanan aşırı yağışlar nedeniyle birçok bölgede tarım ürünlerinin hasat edilemeyerek tarlada kalması, tohumculuk sektörünü de finansman sıkıntısıyla karşı karşıya bıraktı. Tohum Sanayicileri ve Üreticileri Alt Birliği (TSÜAB), Ziraat Bankası Genel Müdürlüğüne resmi yazı göndererek",
-      "content": "Sonbahar döneminde yaşanan aşırı yağışlar nedeniyle birçok bölgede tarım ürünlerinin hasat edilemeyerek tarlada kalması, tohumculuk sektörünü de finansman sıkıntısıyla karşı karşıya bıraktı. Tohum Sanayicileri ve Üreticileri Alt Birliği (TSÜAB), Ziraat Bankası Genel Müdürlüğüne resmi yazı göndererek 6 aylık kredi vadelerinin 12 aya çıkarılmasını talep etti. Birlik, yaşanan sıkıntının gelecek yılın sertifikalı tohumluk üretimini ve gıda arz güvenliğini olumsuz etkileyebileceği uyarısında bulundu."
     }
   ],
   "commoditiesByBorsa": {
