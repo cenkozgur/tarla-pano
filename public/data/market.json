@@ -1,43 +1,59 @@
 {
-  "updatedAt": "2026-12-23T21:36:34.154Z",
+  "updatedAt": "2026-12-24T01:57:04.881Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.48,
-      "sell": 51.49,
-      "change": 0
+      "buy": 51.62,
+      "sell": 51.64,
+      "change": 0.28
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.09,
-      "sell": 55.16,
-      "change": 0
+      "buy": 55.2,
+      "sell": 55.22,
+      "change": 0.15
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5996.46,
-      "sell": 5997.44,
-      "change": 0.08
+      "buy": 6012.98,
+      "sell": 6013.93,
+      "change": 0.35
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9893,
-      "sell": 10001,
-      "change": 0.07
+      "buy": 9920,
+      "sell": 10028,
+      "change": 0.34
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40587,
-      "sell": 40890,
-      "change": 0.07
+      "buy": 40698,
+      "sell": 41000,
+      "change": 0.34
     }
   ],
   "news": [
+    {
+      "title": "ESK’nın ithalat bilançosu ortaya çıktı: Kasaplık hayvan ithalatını neredeyse ikiye katladı!",
+      "url": "https://www.tarimdanhaber.com/esknin-ithalat-bilancosu-ortaya-cikti-kasaplik-hayvan-ithalatini-neredeyse-ikiye-katladi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-23",
+      "summary": "Et fiyatlarına müdahale etmek için kasaplık hayvan ithalatına ağırlık veren Et ve Süt Kurumu, 2025 yılında kasaplık sığır ithalatını yüzde 85,5 artırdı. İthal canlı hayvan satışlarından 5,86 milyar TL kar elde eden ESK’nin mali bilançosu ile artan girdi maliyetleri karşısında kesim fiyatlarının bask",
+      "content": "Et fiyatlarına müdahale etmek için kasaplık hayvan ithalatına ağırlık veren Et ve Süt Kurumu, 2025 yılında kasaplık sığır ithalatını yüzde 85,5 artırdı. İthal canlı hayvan satışlarından 5,86 milyar TL kar elde eden ESK’nin mali bilançosu ile artan girdi maliyetleri karşısında kesim fiyatlarının baskılanmasından şikayet eden besicilerin ekonomik tablosu arasındaki fark dikkat çekti."
+    },
+    {
+      "title": "TMO’nun çalınan buğdaylarıyla ilgili Meclis araştırması talebi reddedildi!",
+      "url": "https://www.tarimdanhaber.com/tmonun-calinan-bugdaylariyla-ilgili-meclis-arastirmasi-talebi-reddedildi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-23",
+      "summary": "CHP Kars Milletvekili İnan Akgün Alp, çalınan buğdaylarla ilgili Meclis araştırması yapılması talebinin reddedilmesine tepki gösterdi. Alp, Meclis araştırması yapılması halinde zararın boyutunun yanı sıra geçmiş yıllarda benzer olayların yaşanıp yaşanmadığının da ortaya çıkarılabileceğini belirtti.",
+      "content": "CHP Kars Milletvekili İnan Akgün Alp, çalınan buğdaylarla ilgili Meclis araştırması yapılması talebinin reddedilmesine tepki gösterdi. Alp, Meclis araştırması yapılması halinde zararın boyutunun yanı sıra geçmiş yıllarda benzer olayların yaşanıp yaşanmadığının da ortaya çıkarılabileceğini belirtti."
+    },
     {
       "title": "TMO’nun çalınan buğdayında 3 aylık sır! Temmuz’da tespit edildi, 1 Ekim’de savcılığa başvuruldu",
       "url": "https://www.tarimdanhaber.com/tmonun-calinan-bugdayinda-3-aylik-sir-temmuzda-tespit-edildi-1-ekimde-savciliga-basvuruldu",
@@ -85,22 +101,6 @@
       "date": "2026-12-23",
       "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın duyurduğu 2 milyar TL’lik IPARD hibe desteğinin sektörel ve il bazında dağılımı belli oldu. TKDK tarafından yayımlanan listeye göre desteklenecek 157 projenin 125’i kırmızı et, 22’si süt, 8’i kanatlı eti ve 2’si yumurta üretimine yönelik. Kahramanmaraş 16 pr",
       "content": "Tarım ve Orman Bakanı İbrahim Yumaklı’nın duyurduğu 2 milyar TL’lik IPARD hibe desteğinin sektörel ve il bazında dağılımı belli oldu. TKDK tarafından yayımlanan listeye göre desteklenecek 157 projenin 125’i kırmızı et, 22’si süt, 8’i kanatlı eti ve 2’si yumurta üretimine yönelik. Kahramanmaraş 16 projeyle ilk sırada yer alırken, Konya’nın listede sadece bir projeyle yer alması dikkat çekti."
-    },
-    {
-      "title": "Meyveli içecekte yüzde 4 meyve yeterli olacak! Bakanlıktan yeni düzenleme",
-      "url": "https://www.tarimdanhaber.com/meyveli-icecekte-yuzde-4-meyve-yeterli-olacak-bakanliktan-yeni-duzenleme",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "Tarım ve Orman Bakanlığı, Türk Gıda Kodeksi Alkolsüz İçecekler Tebliği’nde kapsamlı değişiklik öngören taslağı bugün kamuoyu görüşüne açtı. Yeni düzenlemeyle meyveli ve sebzeli içeceklerde gerçek meyve-sebze oranı zorunlu hale getirilirken, kafein miktarlarının etikette açıkça yazılması şart koşuluy",
-      "content": "Tarım ve Orman Bakanlığı, Türk Gıda Kodeksi Alkolsüz İçecekler Tebliği’nde kapsamlı değişiklik öngören taslağı bugün kamuoyu görüşüne açtı. Yeni düzenlemeyle meyveli ve sebzeli içeceklerde gerçek meyve-sebze oranı zorunlu hale getirilirken, kafein miktarlarının etikette açıkça yazılması şart koşuluyor. Ayrıca \"Dibek\" ibaresi yalnızca taş veya ahşap havanda dövülen kahveler için kullanılabilecek."
-    },
-    {
-      "title": "Hayvancılıkta yerli çip dönemi başladı! ASELSAN'ın geliştirdiği sistem sahaya indi",
-      "url": "https://www.tarimdanhaber.com/hayvancilikta-yerli-cip-donemi-basladi-aselsanin-gelistirdigi-sistem-sahaya-indi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-22",
-      "summary": "Türkiye hayvancılığında plastik küpelerin yerini alan yerli mikroçipli takip sisteminde ilk saha adımı atıldı. Tarım ve Orman Bakanlığı ile ASELSAN tarafından geliştirilen Güvenli Elektronik Küpe ve İzleme Sistemi (GEKİS), Kayseri’de bir damızlık süt sığırı işletmesinde uygulamaya alındı.",
-      "content": "Türkiye hayvancılığında plastik küpelerin yerini alan yerli mikroçipli takip sisteminde ilk saha adımı atıldı. Tarım ve Orman Bakanlığı ile ASELSAN tarafından geliştirilen Güvenli Elektronik Küpe ve İzleme Sistemi (GEKİS), Kayseri’de bir damızlık süt sığırı işletmesinde uygulamaya alındı."
     }
   ],
   "commoditiesByBorsa": {
