@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:32:37.339Z",
+  "updatedAt": "2026-12-25T20:47:49.747Z",
   "fx": [
     {
       "code": "USD",
@@ -18,8 +18,8 @@
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6034.56,
-      "sell": 6035.66,
+      "buy": 6034.55,
+      "sell": 6035.65,
       "change": 0
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "news": [
+    {
+      "title": "Besiciler karkas et fiyatlarını tartışıyor: Bu maliyetlerle dana kaça kesilmeli?",
+      "url": "https://www.tarimdanhaber.com/besiciler-karkas-et-fiyatlarini-tartisiyor-bu-maliyetlerle-dana-kaca-kesilmeli",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-25",
+      "summary": "Dana karkas kesim fiyatlarında 650-700 liralık fiyatlar konuşulurken besiciler artan yem maliyetleri ve yüksek kredi faizlerinden şikayetçi. Üreticilerin paylaşımları, mevcut kesim fiyatlarının besicilik maliyetlerini karşılayıp karşılamadığı tartışmasını yeniden gündeme taşıdı.",
+      "content": "Dana karkas kesim fiyatlarında 650-700 liralık fiyatlar konuşulurken besiciler artan yem maliyetleri ve yüksek kredi faizlerinden şikayetçi. Üreticilerin paylaşımları, mevcut kesim fiyatlarının besicilik maliyetlerini karşılayıp karşılamadığı tartışmasını yeniden gündeme taşıdı."
+    },
+    {
+      "title": "Et kesim fiyatları 2026 | Güncel karkas et, dana ve kuzu kesim fiyatları",
+      "url": "https://www.tarimdanhaber.com/sigir-kesim-fiyatlari",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-25",
+      "summary": "Güncel et kesim fiyatları belli oldu. UKON’un 24 Aralık 2026 tarihli verilerine göre dana karkas kesim fiyatı 606,94 TL’ye, kuzu karkas kesim fiyatı 618,29 TL’ye yükseldi. Bursa’da kesim fiyatları değişmezken Ankara’da geriledi. İşte bölgelere göre güncel dana, kuzu, inek ve düve kesim fiyatları.",
+      "content": "Güncel et kesim fiyatları belli oldu. UKON’un 24 Aralık 2026 tarihli verilerine göre dana karkas kesim fiyatı 606,94 TL’ye, kuzu karkas kesim fiyatı 618,29 TL’ye yükseldi. Bursa’da kesim fiyatları değişmezken Ankara’da geriledi. İşte bölgelere göre güncel dana, kuzu, inek ve düve kesim fiyatları."
+    },
+    {
+      "title": "Meclis araştırması reddedildi, iki bakan lisanslı depoculuk için toplandı! Çalınan buğdaylarla ilgili yeni açıklama",
+      "url": "https://www.tarimdanhaber.com/meclis-arastirmasi-reddedildi-iki-bakan-lisansli-depoculuk-icin-toplandi-calinan-bugdaylarla-ilgili-yeni-aciklama",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-25",
+      "summary": "TMO’ya ait 18 bin 500 ton buğdayın lisanslı depolarda kaybolmasıyla ilgili Meclis araştırması talebinin reddedilmesinin ardından Tarım ve Orman Bakanı İbrahim Yumaklı, Ticaret Bakanı Ömer Bolat ve TOBB Başkanı Rifat Hisarcıklıoğlu bir araya geldi. Toplantının ardından yapılan ortak açıklamada sistem",
+      "content": "TMO’ya ait 18 bin 500 ton buğdayın lisanslı depolarda kaybolmasıyla ilgili Meclis araştırması talebinin reddedilmesinin ardından Tarım ve Orman Bakanı İbrahim Yumaklı, Ticaret Bakanı Ömer Bolat ve TOBB Başkanı Rifat Hisarcıklıoğlu bir araya geldi. Toplantının ardından yapılan ortak açıklamada sistemin güvenilirliğinin artırılmasına yönelik adımlar paylaşılırken, kaybolan buğdaylarla ilgili somut bilgi verilmedi."
+    },
     {
       "title": "Çiftçilere hafta sonu ÇKS kolaylığı: İl ve ilçe tarım müdürlükleri Cumartesi-Pazar açık olacak!",
       "url": "https://www.tarimdanhaber.com/ciftcilere-hafta-sonu-cks-kolayligi-il-ve-ilce-tarim-mudurlukleri-cumartesi-pazar-acik-olacak",
@@ -77,30 +101,6 @@
       "date": "2026-12-24",
       "summary": "Sayıştay kökenli Genel Müdür Muhiddin Şahin döneminde, iki firmaya ilan ve duyuru yapılmadan gerçekleştirilen 100 bin tonluk şeker satışıyla yaklaşık 600 milyon liralık kamu zararı gündeme gelirken, TÜRKŞEKER'in ayrıntılı bilançosu bu yıl da faaliyet raporunda yayımlanmadı. Sayıştay raporuna göre ku",
       "content": "Sayıştay kökenli Genel Müdür Muhiddin Şahin döneminde, iki firmaya ilan ve duyuru yapılmadan gerçekleştirilen 100 bin tonluk şeker satışıyla yaklaşık 600 milyon liralık kamu zararı gündeme gelirken, TÜRKŞEKER'in ayrıntılı bilançosu bu yıl da faaliyet raporunda yayımlanmadı. Sayıştay raporuna göre kurumun son iki yıllık zararı 23,2 milyar liraya, finansman giderleri ise 15,4 milyar liraya ulaştı."
-    },
-    {
-      "title": "Belgeler ortaya çıktı, 10 gün geçti! Tarım Bakanlığı iki boz ayıyla ilgili neden sessiz?",
-      "url": "https://www.tarimdanhaber.com/belgeler-ortaya-cikti-10-gun-gecti-tarim-bakanligi-iki-boz-ayiyla-ilgili-neden-sessiz",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-24",
-      "summary": "Soğuksu’da anne boz ayı ve kardeşinin öldürülmesine giden süreçte Genel Müdür Yardımcısı Paşa Enver Baysa’nın imzasını taşıyan resmi yazışmaları Tarımdan Haber 10 gün önce kamuoyuna duyurdu. Milli Park Müdürü görevden alınırken, talimatı imzalayan Genel Müdür Yardımcısı hakkında herhangi bir idari i",
-      "content": "Soğuksu’da anne boz ayı ve kardeşinin öldürülmesine giden süreçte Genel Müdür Yardımcısı Paşa Enver Baysa’nın imzasını taşıyan resmi yazışmaları Tarımdan Haber 10 gün önce kamuoyuna duyurdu. Milli Park Müdürü görevden alınırken, talimatı imzalayan Genel Müdür Yardımcısı hakkında herhangi bir idari işlem yapılıp yapılmadığına ilişkin Bakanlıktan henüz kamuoyuna bir açıklama gelmedi."
-    },
-    {
-      "title": "ESK’nın ithalat bilançosu ortaya çıktı: Kasaplık hayvan ithalatını neredeyse ikiye katladı!",
-      "url": "https://www.tarimdanhaber.com/esknin-ithalat-bilancosu-ortaya-cikti-kasaplik-hayvan-ithalatini-neredeyse-ikiye-katladi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-23",
-      "summary": "Et fiyatlarına müdahale etmek için kasaplık hayvan ithalatına ağırlık veren Et ve Süt Kurumu, 2025 yılında kasaplık sığır ithalatını yüzde 85,5 artırdı. İthal canlı hayvan satışlarından 5,86 milyar TL kar elde eden ESK’nin mali bilançosu ile artan girdi maliyetleri karşısında kesim fiyatlarının bask",
-      "content": "Et fiyatlarına müdahale etmek için kasaplık hayvan ithalatına ağırlık veren Et ve Süt Kurumu, 2025 yılında kasaplık sığır ithalatını yüzde 85,5 artırdı. İthal canlı hayvan satışlarından 5,86 milyar TL kar elde eden ESK’nin mali bilançosu ile artan girdi maliyetleri karşısında kesim fiyatlarının baskılanmasından şikayet eden besicilerin ekonomik tablosu arasındaki fark dikkat çekti."
-    },
-    {
-      "title": "TMO’nun çalınan buğdaylarıyla ilgili Meclis araştırması talebi reddedildi!",
-      "url": "https://www.tarimdanhaber.com/tmonun-calinan-bugdaylariyla-ilgili-meclis-arastirmasi-talebi-reddedildi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-23",
-      "summary": "CHP Kars Milletvekili İnan Akgün Alp, çalınan buğdaylarla ilgili Meclis araştırması yapılması talebinin reddedilmesine tepki gösterdi. Alp, Meclis araştırması yapılması halinde zararın boyutunun yanı sıra geçmiş yıllarda benzer olayların yaşanıp yaşanmadığının da ortaya çıkarılabileceğini belirtti.",
-      "content": "CHP Kars Milletvekili İnan Akgün Alp, çalınan buğdaylarla ilgili Meclis araştırması yapılması talebinin reddedilmesine tepki gösterdi. Alp, Meclis araştırması yapılması halinde zararın boyutunun yanı sıra geçmiş yıllarda benzer olayların yaşanıp yaşanmadığının da ortaya çıkarılabileceğini belirtti."
     }
   ],
   "commoditiesByBorsa": {
