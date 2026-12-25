@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T07:57:26.467Z",
+  "updatedAt": "2026-12-25T15:32:37.339Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.53,
-      "sell": 51.63,
-      "change": -0.07
+      "buy": 51.61,
+      "sell": 51.62,
+      "change": 0
     },
     {
       "code": "EUR",
@@ -18,26 +18,58 @@
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6030.15,
-      "sell": 6031.25,
-      "change": -0.07
+      "buy": 6034.56,
+      "sell": 6035.66,
+      "change": 0
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9864,
-      "sell": 9960,
-      "change": -0.37
+      "buy": 9845,
+      "sell": 9957,
+      "change": -0.4
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40468,
-      "sell": 40717,
-      "change": -0.37
+      "buy": 40389,
+      "sell": 40703,
+      "change": -0.4
     }
   ],
   "news": [
+    {
+      "title": "Çiftçilere hafta sonu ÇKS kolaylığı: İl ve ilçe tarım müdürlükleri Cumartesi-Pazar açık olacak!",
+      "url": "https://www.tarimdanhaber.com/ciftcilere-hafta-sonu-cks-kolayligi-il-ve-ilce-tarim-mudurlukleri-cumartesi-pazar-acik-olacak",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-25",
+      "summary": "2027 üretim yılı Çiftçi Kayıt Sistemi (ÇKS) başvurularının tamamlanmasına sayılı günler kala üreticiler için önemli bir kolaylık sağlandı. Son başvuru tarihi olan 31 Aralık öncesinde yoğunluk yaşanmaması amacıyla 26 Aralık Cumartesi ve 27 Aralık Pazar günleri il ve ilçe tarım müdürlükleri ile ziraat",
+      "content": "2027 üretim yılı Çiftçi Kayıt Sistemi (ÇKS) başvurularının tamamlanmasına sayılı günler kala üreticiler için önemli bir kolaylık sağlandı. Son başvuru tarihi olan 31 Aralık öncesinde yoğunluk yaşanmaması amacıyla 26 Aralık Cumartesi ve 27 Aralık Pazar günleri il ve ilçe tarım müdürlükleri ile ziraat odaları mesai yapacak."
+    },
+    {
+      "title": "TÜİK 2026 üretim rakamlarını açıkladı: Tahıl üretimi yüzde 31 arttı, kuru soğan ve mısırda düşüş yaşandı!",
+      "url": "https://www.tarimdanhaber.com/tuik-2026-uretim-rakamlarini-acikladi-tahil-uretimi-yuzde-31-artti-kuru-sogan-ve-misirda-dusus-yasandi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-25",
+      "summary": "Türkiye’nin 2026 yılına ilişkin kesinleşen bitkisel üretim bilançosu belli oldu. Açıklanan verilere göre tahıl üretimi bir önceki yıla göre yüzde 31 artışla 44,8 milyon tona, meyve üretimi ise yüzde 62,9 artışla 32 milyon tona yükselirken; kuru soğan üretiminde yüzde 30,8, mısırda ise yüzde 4,4 düşü",
+      "content": "Türkiye’nin 2026 yılına ilişkin kesinleşen bitkisel üretim bilançosu belli oldu. Açıklanan verilere göre tahıl üretimi bir önceki yıla göre yüzde 31 artışla 44,8 milyon tona, meyve üretimi ise yüzde 62,9 artışla 32 milyon tona yükselirken; kuru soğan üretiminde yüzde 30,8, mısırda ise yüzde 4,4 düşüş kaydedildi."
+    },
+    {
+      "title": "Çiftçiye yol gösteren tarım danışmanlarına 483 bin 630 lira destek: Başvurular bugün başlıyor!",
+      "url": "https://www.tarimdanhaber.com/ciftciye-yol-gosteren-tarim-danismanlarina-483-bin-630-lira-destek-basvurular-bugun-basliyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-25",
+      "summary": "Tarım ve Orman Bakanlığı’nın 2027 yılı Tarımsal Yayım ve Danışmanlık Desteği kapsamında tarım danışmanı başına ödeyeceği yıllık destek tutarı yüzde 40 artırılarak 483 bin 630 liraya çıkarıldı. Serbest tarım danışmanları, ziraat odaları ve üretici örgütlerini kapsayan destek programı için başvurular ",
+      "content": "Tarım ve Orman Bakanlığı’nın 2027 yılı Tarımsal Yayım ve Danışmanlık Desteği kapsamında tarım danışmanı başına ödeyeceği yıllık destek tutarı yüzde 40 artırılarak 483 bin 630 liraya çıkarıldı. Serbest tarım danışmanları, ziraat odaları ve üretici örgütlerini kapsayan destek programı için başvurular bugün (25 Aralık Cuma) başlıyor."
+    },
+    {
+      "title": "TÜRİB’de aracılık ve denetim kuralları değişti: Karar Resmi Gazete’de yayımlandı!",
+      "url": "https://www.tarimdanhaber.com/turibde-aracilik-ve-denetim-kurallari-degisti-karar-resmi-gazetede-yayimlandi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-25",
+      "summary": "Elektronik ürün senedi (ELÜS) ve hububat ticaretinin merkezi olan Türkiye Ürün İhtisas Borsası’nda (TÜRİB) aracılık faaliyetlerine yönelik yeni düzenleme yürürlüğe girdi. Dünkü Resmi Gazete’de yayımlanan yönetmelik değişikliğiyle aracı kurumların gözetim ve denetim esasları yeniden belirlendi.",
+      "content": "Elektronik ürün senedi (ELÜS) ve hububat ticaretinin merkezi olan Türkiye Ürün İhtisas Borsası’nda (TÜRİB) aracılık faaliyetlerine yönelik yeni düzenleme yürürlüğe girdi. Dünkü Resmi Gazete’de yayımlanan yönetmelik değişikliğiyle aracı kurumların gözetim ve denetim esasları yeniden belirlendi."
+    },
     {
       "title": "TÜRKŞEKER'in iki yıldır açıklanmayan bilançosu Sayıştay raporunda! 23 milyar zarar, 15 milyar faiz gideri",
       "url": "https://www.tarimdanhaber.com/turksekerin-iki-yildir-aciklanmayan-bilancosu-sayistay-raporunda-23-milyar-zarar-15-milyar-faiz-gideri",
@@ -69,38 +101,6 @@
       "date": "2026-12-23",
       "summary": "CHP Kars Milletvekili İnan Akgün Alp, çalınan buğdaylarla ilgili Meclis araştırması yapılması talebinin reddedilmesine tepki gösterdi. Alp, Meclis araştırması yapılması halinde zararın boyutunun yanı sıra geçmiş yıllarda benzer olayların yaşanıp yaşanmadığının da ortaya çıkarılabileceğini belirtti.",
       "content": "CHP Kars Milletvekili İnan Akgün Alp, çalınan buğdaylarla ilgili Meclis araştırması yapılması talebinin reddedilmesine tepki gösterdi. Alp, Meclis araştırması yapılması halinde zararın boyutunun yanı sıra geçmiş yıllarda benzer olayların yaşanıp yaşanmadığının da ortaya çıkarılabileceğini belirtti."
-    },
-    {
-      "title": "TMO’nun çalınan buğdayında 3 aylık sır! Temmuz’da tespit edildi, 1 Ekim’de savcılığa başvuruldu",
-      "url": "https://www.tarimdanhaber.com/tmonun-calinan-bugdayinda-3-aylik-sir-temmuzda-tespit-edildi-1-ekimde-savciliga-basvuruldu",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-23",
-      "summary": "Muş’un Bulanık ilçesindeki lisanslı depoda TMO’ya ait 13 bin 400 ton buğdayın kaybolmasıyla ilgili CHP Niğde Milletvekili Ömer Fethi Gürer dikkat çeken bilgiler paylaştı. Ticaret Bakanlığının buğday kaybını Temmuz ayında tespit ettiğini ancak savcılığa 1 Ekim’de başvurulduğunu belirten Gürer, buğday",
-      "content": "Muş’un Bulanık ilçesindeki lisanslı depoda TMO’ya ait 13 bin 400 ton buğdayın kaybolmasıyla ilgili CHP Niğde Milletvekili Ömer Fethi Gürer dikkat çeken bilgiler paylaştı. Ticaret Bakanlığının buğday kaybını Temmuz ayında tespit ettiğini ancak savcılığa 1 Ekim’de başvurulduğunu belirten Gürer, buğdayların yerine konulması için mi üç ay beklendiğini sordu."
-    },
-    {
-      "title": "Çiftçiye yeni sezon öncesi sevindiren haber! Barajlardaki su hacmi 34,51 milyar metreküpe ulaştı",
-      "url": "https://www.tarimdanhaber.com/ciftciye-yeni-sezon-oncesi-sevindiren-haber-barajlardaki-su-hacmi-3451-milyar-metrekupe-ulasti",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-23",
-      "summary": "Tarım ve Orman Bakanlığı, son dönemde etkili olan yağışların su kaynaklarına yansımasını analiz etti. Bakanlık verilerine göre ülke genelindeki barajlarda toplam aktif su hacmi 34,51 milyar metreküpe yükselirken, bu tablo yeni tarımsal sulama ve üretim sezonu öncesinde üreticiye umut verdi.",
-      "content": "Tarım ve Orman Bakanlığı, son dönemde etkili olan yağışların su kaynaklarına yansımasını analiz etti. Bakanlık verilerine göre ülke genelindeki barajlarda toplam aktif su hacmi 34,51 milyar metreküpe yükselirken, bu tablo yeni tarımsal sulama ve üretim sezonu öncesinde üreticiye umut verdi."
-    },
-    {
-      "title": "Canlısı yetmedi, sıra bağırsağına geldi! Brezilya’dan hayvancılıkta yeni ithalat kapısı",
-      "url": "https://www.tarimdanhaber.com/canlisi-yetmedi-sira-bagirsagina-geldi-brezilyadan-hayvancilikta-yeni-ithalat-kapisi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-23",
-      "summary": "Türkiye’nin canlı hayvan ithalatında en önemli tedarikçilerinden biri haline gelen Brezilya, şimdi de Türkiye’ye işlenmiş sığır bağırsağı ihraç etmeye hazırlanıyor. Brezilya hükümeti, sucuk ve sosis gibi et ürünlerinin üretiminde kullanılan doğal bağırsak kılıflarının Türkiye’ye ihracatı için yürütü",
-      "content": "Türkiye’nin canlı hayvan ithalatında en önemli tedarikçilerinden biri haline gelen Brezilya, şimdi de Türkiye’ye işlenmiş sığır bağırsağı ihraç etmeye hazırlanıyor. Brezilya hükümeti, sucuk ve sosis gibi et ürünlerinin üretiminde kullanılan doğal bağırsak kılıflarının Türkiye’ye ihracatı için yürütülen sağlık müzakerelerinin tamamlandığını duyurdu. Brezilya’nın Türkiye’ye yönelik hayvansal ürün ihracatını canlı hayvandan kesim sonrası elde edilen yan ürünlere kadar genişletmesi dikkat çekiyor."
-    },
-    {
-      "title": "TMO Genel Müdürünün yapmadığı savunmayı sendika başkanı yaptı! Bir gram buğday çalınmamış...",
-      "url": "https://www.tarimdanhaber.com/tmo-genel-mudurunun-yapmadigi-savunmayi-sendika-baskani-yapti-bir-gram-bugday-calinmamis",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-23",
-      "summary": "Muş’un Bulanık ilçesindeki özel lisanslı depoda TMO’ya ait 13 bin 400 ton buğdayın eksik çıkmasıyla ilgili Türk Tarım Orman-Sen Genel Başkanı Ahmet Demirci’den dikkat çeken bir açıklama geldi. TMO’nun suç duyurusunda bulunduğu olayla ilgili kurum yönetimini de savunan Demirci, “TMO’nun bir gram buğd",
-      "content": "Muş’un Bulanık ilçesindeki özel lisanslı depoda TMO’ya ait 13 bin 400 ton buğdayın eksik çıkmasıyla ilgili Türk Tarım Orman-Sen Genel Başkanı Ahmet Demirci’den dikkat çeken bir açıklama geldi. TMO’nun suç duyurusunda bulunduğu olayla ilgili kurum yönetimini de savunan Demirci, “TMO’nun bir gram buğdayı çalınmamıştır” dedi. Kaybolan buğdayın bedelinin tazmin fonundan karşılanacağını belirten Demirci, kamuoyundaki tartışmalardan ise sosyal medyayı sorumlu tuttu."
     }
   ],
   "commoditiesByBorsa": {
