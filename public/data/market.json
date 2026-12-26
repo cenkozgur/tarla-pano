@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T20:47:49.747Z",
+  "updatedAt": "2026-12-26T00:39:29.554Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
       "buy": 51.61,
       "sell": 51.62,
-      "change": 0
+      "change": 0.01
     },
     {
       "code": "EUR",
@@ -18,9 +18,9 @@
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6034.55,
-      "sell": 6035.65,
-      "change": 0
+      "buy": 6034.77,
+      "sell": 6035.87,
+      "change": 0.01
     },
     {
       "code": "CEYREKALTIN",
@@ -305,5 +305,8 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
+  "errors": [
+    "news: hiçbir haber kaynağı yanıt vermedi"
+  ]
 }
