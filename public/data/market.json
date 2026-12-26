@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:39:29.554Z",
+  "updatedAt": "2026-12-26T06:43:48.496Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,22 @@
     }
   ],
   "news": [
+    {
+      "title": "Rekolte arttı ama üreticinin yüzü gülmedi: Tarlada bolluk var, fiyatta maliyet makası açılıyor!",
+      "url": "https://www.tarimdanhaber.com/rekolte-artti-ama-ureticinin-yuzu-gulmedi-tarlada-bolluk-var-fiyatta-maliyet-makasi-aciliyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-26",
+      "summary": "2026 yılı bitkisel üretim verileri ile üretici fiyat endeksleri karşılaştırıldığında tarım ekonomisindeki kritik denklem netleşti. Tahıl ve meyve üretimindeki yüksek artışa rağmen üreticinin eline geçen fiyatlar genel maliyet artışının altında kalırken; üretimi gerileyen kuru soğan ve sebze grubunda",
+      "content": "2026 yılı bitkisel üretim verileri ile üretici fiyat endeksleri karşılaştırıldığında tarım ekonomisindeki kritik denklem netleşti. Tahıl ve meyve üretimindeki yüksek artışa rağmen üreticinin eline geçen fiyatlar genel maliyet artışının altında kalırken; üretimi gerileyen kuru soğan ve sebze grubunda fiyatlar sert yükseldi."
+    },
+    {
+      "title": "Anahtar Parti’nin tarım modeli: Devlet girdiyi verecek, çiftçinin mahsulünü kar garantili alacak!",
+      "url": "https://www.tarimdanhaber.com/anahtar-partinin-tarim-modeli-devlet-girdiyi-verecek-ciftcinin-mahsulunu-kar-garantili-alacak",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-26",
+      "summary": "Anahtar Parti Genel Başkan Yardımcısı Hasan Hüseyin Demiröz, tarımda destek ve hibeye karşı olduklarını belirterek, çiftçiye makul kar garantisi verilmesini savundu. Devletin sermayesi ve pazarlama gücüyle, çiftçinin ise tarlası, ahırı, bahçesi ve ekipmanıyla ortak olacağı bir üretim modeli önerdi.",
+      "content": "Anahtar Parti Genel Başkan Yardımcısı Hasan Hüseyin Demiröz, tarımda destek ve hibeye karşı olduklarını belirterek, çiftçiye makul kar garantisi verilmesini savundu. Devletin sermayesi ve pazarlama gücüyle, çiftçinin ise tarlası, ahırı, bahçesi ve ekipmanıyla ortak olacağı bir üretim modeli önerdi."
+    },
     {
       "title": "Besiciler karkas et fiyatlarını tartışıyor: Bu maliyetlerle dana kaça kesilmeli?",
       "url": "https://www.tarimdanhaber.com/besiciler-karkas-et-fiyatlarini-tartisiyor-bu-maliyetlerle-dana-kaca-kesilmeli",
@@ -85,22 +101,6 @@
       "date": "2026-12-25",
       "summary": "Tarım ve Orman Bakanlığı’nın 2027 yılı Tarımsal Yayım ve Danışmanlık Desteği kapsamında tarım danışmanı başına ödeyeceği yıllık destek tutarı yüzde 40 artırılarak 483 bin 630 liraya çıkarıldı. Serbest tarım danışmanları, ziraat odaları ve üretici örgütlerini kapsayan destek programı için başvurular ",
       "content": "Tarım ve Orman Bakanlığı’nın 2027 yılı Tarımsal Yayım ve Danışmanlık Desteği kapsamında tarım danışmanı başına ödeyeceği yıllık destek tutarı yüzde 40 artırılarak 483 bin 630 liraya çıkarıldı. Serbest tarım danışmanları, ziraat odaları ve üretici örgütlerini kapsayan destek programı için başvurular bugün (25 Aralık Cuma) başlıyor."
-    },
-    {
-      "title": "TÜRİB’de aracılık ve denetim kuralları değişti: Karar Resmi Gazete’de yayımlandı!",
-      "url": "https://www.tarimdanhaber.com/turibde-aracilik-ve-denetim-kurallari-degisti-karar-resmi-gazetede-yayimlandi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-25",
-      "summary": "Elektronik ürün senedi (ELÜS) ve hububat ticaretinin merkezi olan Türkiye Ürün İhtisas Borsası’nda (TÜRİB) aracılık faaliyetlerine yönelik yeni düzenleme yürürlüğe girdi. Dünkü Resmi Gazete’de yayımlanan yönetmelik değişikliğiyle aracı kurumların gözetim ve denetim esasları yeniden belirlendi.",
-      "content": "Elektronik ürün senedi (ELÜS) ve hububat ticaretinin merkezi olan Türkiye Ürün İhtisas Borsası’nda (TÜRİB) aracılık faaliyetlerine yönelik yeni düzenleme yürürlüğe girdi. Dünkü Resmi Gazete’de yayımlanan yönetmelik değişikliğiyle aracı kurumların gözetim ve denetim esasları yeniden belirlendi."
-    },
-    {
-      "title": "TÜRKŞEKER'in iki yıldır açıklanmayan bilançosu Sayıştay raporunda! 23 milyar zarar, 15 milyar faiz gideri",
-      "url": "https://www.tarimdanhaber.com/turksekerin-iki-yildir-aciklanmayan-bilancosu-sayistay-raporunda-23-milyar-zarar-15-milyar-faiz-gideri",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-24",
-      "summary": "Sayıştay kökenli Genel Müdür Muhiddin Şahin döneminde, iki firmaya ilan ve duyuru yapılmadan gerçekleştirilen 100 bin tonluk şeker satışıyla yaklaşık 600 milyon liralık kamu zararı gündeme gelirken, TÜRKŞEKER'in ayrıntılı bilançosu bu yıl da faaliyet raporunda yayımlanmadı. Sayıştay raporuna göre ku",
-      "content": "Sayıştay kökenli Genel Müdür Muhiddin Şahin döneminde, iki firmaya ilan ve duyuru yapılmadan gerçekleştirilen 100 bin tonluk şeker satışıyla yaklaşık 600 milyon liralık kamu zararı gündeme gelirken, TÜRKŞEKER'in ayrıntılı bilançosu bu yıl da faaliyet raporunda yayımlanmadı. Sayıştay raporuna göre kurumun son iki yıllık zararı 23,2 milyar liraya, finansman giderleri ise 15,4 milyar liraya ulaştı."
     }
   ],
   "commoditiesByBorsa": {
@@ -305,8 +305,5 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
-  "errors": [
-    "news: hiçbir haber kaynağı yanıt vermedi"
-  ]
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
 }
