@@ -1,43 +1,67 @@
 {
-  "updatedAt": "2026-12-27T19:29:26.324Z",
+  "updatedAt": "2026-12-27T23:08:30.648Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.61,
-      "sell": 51.62,
-      "change": 0.01
+      "buy": 51.63,
+      "sell": 51.65,
+      "change": 0.04
     },
     {
       "code": "EUR",
       "name": "Euro",
       "buy": 55.26,
-      "sell": 55.3,
-      "change": -0.07
+      "sell": 55.33,
+      "change": 0.03
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6034.77,
-      "sell": 6035.87,
-      "change": 0.01
+      "buy": 6035.91,
+      "sell": 6037.14,
+      "change": 0.02
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9845,
-      "sell": 9957,
-      "change": -0.4
+      "buy": 9842,
+      "sell": 9963,
+      "change": -0.34
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40389,
-      "sell": 40703,
-      "change": -0.4
+      "buy": 40379,
+      "sell": 40728,
+      "change": -0.34
     }
   ],
   "news": [
+    {
+      "title": "Tarım Bakanlığı personeli çiftçiyi tarımdan nasıl soğutuyor? ÇKS üzerinden dikkat çeken örnek!",
+      "url": "https://www.tarimdanhaber.com/tarim-bakanligi-personeli-ciftciyi-tarimdan-nasil-sogutuyor-cks-uzerinden-dikkat-ceken-ornek",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-27",
+      "summary": "Sosyal medyada tarımsal konulara ilişkin bilgilendirici paylaşımlarıyla tanınan Bekir Çelik, Tarım ve Orman Bakanlığının taşra teşkilatlarında bazı personelin çözüm odaklı olmayan yaklaşımının çiftçiyi üretimden soğuttuğuna dikkat çekti. Çelik, arazi toplulaştırması ve ÇKS işlemleri üzerinden verdiğ",
+      "content": "Sosyal medyada tarımsal konulara ilişkin bilgilendirici paylaşımlarıyla tanınan Bekir Çelik, Tarım ve Orman Bakanlığının taşra teşkilatlarında bazı personelin çözüm odaklı olmayan yaklaşımının çiftçiyi üretimden soğuttuğuna dikkat çekti. Çelik, arazi toplulaştırması ve ÇKS işlemleri üzerinden verdiği örnekle bürokratik mağduriyetlerin nasıl önlenebileceğini anlattı."
+    },
+    {
+      "title": "Zakkum çiçeği zehirli mi? Zakkum bitkisinin özellikleri, bakımı ve yetiştirilmesi",
+      "url": "https://www.tarimdanhaber.com/zakkum-cicegi-zehirli-mi-zakkum-bitkisinin-ozellikleri-bakimi-ve-yetistirilmesi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-27",
+      "summary": "Akdeniz ikliminin gözde süs bitkilerinden olan zakkum, renkli çiçekleri ve kuraklığa dayanıklılığıyla dikkat çekiyor. Ancak zehirli yapısı nedeniyle yetiştirilirken dikkat edilmesi gerekiyor. Peki, zakkum çiçeği bakımı nasıl yapılır, nasıl çoğaltılır ve insan sağlığı açısından hangi riskleri taşır?",
+      "content": "Akdeniz ikliminin gözde süs bitkilerinden olan zakkum, renkli çiçekleri ve kuraklığa dayanıklılığıyla dikkat çekiyor. Ancak zehirli yapısı nedeniyle yetiştirilirken dikkat edilmesi gerekiyor. Peki, zakkum çiçeği bakımı nasıl yapılır, nasıl çoğaltılır ve insan sağlığı açısından hangi riskleri taşır?"
+    },
+    {
+      "title": "Zamia (Zeze) çiçeği bakımı nasıl yapılır? Faydaları, sulama ve çoğaltma rehberi",
+      "url": "https://www.tarimdanhaber.com/zamia-zeze-cicegi-bakimi-nasil-yapilir-faydalari-sulama-ve-cogaltma-rehberi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-27",
+      "summary": "Parlak yeşil yaprakları ve susuzluğa karşı dayanıklılığıyla dikkat çeken Zamia (Zeze) çiçeği, ev ve ofislerde tercih edilen salon bitkileri arasında yer alıyor. Peki Zamia çiçeği nasıl sulanır, nerede yetiştirilir, nasıl çoğaltılır ve yaprakları neden sararır? İşte Zamia çiçeği hakkında merak edilen",
+      "content": "Parlak yeşil yaprakları ve susuzluğa karşı dayanıklılığıyla dikkat çeken Zamia (Zeze) çiçeği, ev ve ofislerde tercih edilen salon bitkileri arasında yer alıyor. Peki Zamia çiçeği nasıl sulanır, nerede yetiştirilir, nasıl çoğaltılır ve yaprakları neden sararır? İşte Zamia çiçeği hakkında merak edilenler…"
+    },
     {
       "title": "İthal etle sosyal belediyecilik mi? Gaziantep Büyükşehir Belediyesi eti nereden temin ediyor?",
       "url": "https://www.tarimdanhaber.com/ithal-etle-sosyal-belediyecilik-mi-gaziantep-buyuksehir-belediyesi-eti-nereden-temin-ediyor",
@@ -77,30 +101,6 @@
       "date": "2026-12-27",
       "summary": "Çiftçilerin 2026 üretim yılına ilişkin tarımsal destekleme ödemelerini ne zaman alacağı merak konusu oldu. Ocak ayında destekleme icmallerinin askıya çıkarılması, Şubat ayında temel destek, Nisan ayında ise planlı üretim desteği ödemelerinin başlaması bekleniyor.",
       "content": "Çiftçilerin 2026 üretim yılına ilişkin tarımsal destekleme ödemelerini ne zaman alacağı merak konusu oldu. Ocak ayında destekleme icmallerinin askıya çıkarılması, Şubat ayında temel destek, Nisan ayında ise planlı üretim desteği ödemelerinin başlaması bekleniyor."
-    },
-    {
-      "title": "Çiftçi 2027’de hangi ürüne ne kadar destek alacak? İşte ürün ürün ödeme tablosu!",
-      "url": "https://www.tarimdanhaber.com/ciftci-2027de-hangi-urune-ne-kadar-destek-alacak-iste-urun-urun-odeme-tablosu",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-26",
-      "summary": "2027 yılına girerken çiftçinin en çok merak ettiği konulardan biri de 2026 yılında yaptığı üretim karşılığında ne kadar destek alacağı. Temel destek ve planlı üretim desteği kapsamında buğday, arpa ve mısır üreticisi dekar başına 954,2 TL, pamuk üreticisi ise 1.651,5 TL destek alabilecek. Su kısıtı ",
-      "content": "2027 yılına girerken çiftçinin en çok merak ettiği konulardan biri de 2026 yılında yaptığı üretim karşılığında ne kadar destek alacağı. Temel destek ve planlı üretim desteği kapsamında buğday, arpa ve mısır üreticisi dekar başına 954,2 TL, pamuk üreticisi ise 1.651,5 TL destek alabilecek. Su kısıtı desteğiyle birlikte bazı ürünlerde bu tutarlar daha da yükselecek. Çiftçinin destek hesabını kolaylaştırmak için 2027 yılında ödenecek destek tutarlarını ürün ürün derledik."
-    },
-    {
-      "title": "Dünya tarım ekonomisi 4,2 trilyon dolara ulaştı! Asya’nın payı yüzde 65",
-      "url": "https://www.tarimdanhaber.com/dunya-tarim-ekonomisi-42-trilyon-dolara-ulasti-asyanin-payi-yuzde-65",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-26",
-      "summary": "Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO), 2026 Dünya Gıda ve Tarım İstatistik Yıllığı'nı yayımladı. Tarım politikaları uzmanı Ergin Kahveci’nin paylaştığı raporun temel bulgularına göre, küresel tarımsal katma değer son 24 yılda reel olarak iki kattan fazla artarken, tarım ilacı kullanımında d",
-      "content": "Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO), 2026 Dünya Gıda ve Tarım İstatistik Yıllığı'nı yayımladı. Tarım politikaları uzmanı Ergin Kahveci’nin paylaştığı raporun temel bulgularına göre, küresel tarımsal katma değer son 24 yılda reel olarak iki kattan fazla artarken, tarım ilacı kullanımında da yüzde 80’lik artış yaşandı."
-    },
-    {
-      "title": "Rekolte arttı ama üreticinin yüzü gülmedi: Tarlada bolluk var, fiyatta maliyet makası açılıyor!",
-      "url": "https://www.tarimdanhaber.com/rekolte-artti-ama-ureticinin-yuzu-gulmedi-tarlada-bolluk-var-fiyatta-maliyet-makasi-aciliyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-26",
-      "summary": "2026 yılı bitkisel üretim verileri ile üretici fiyat endeksleri karşılaştırıldığında tarım ekonomisindeki kritik denklem netleşti. Tahıl ve meyve üretimindeki yüksek artışa rağmen üreticinin eline geçen fiyatlar genel maliyet artışının altında kalırken; üretimi gerileyen kuru soğan ve sebze grubunda",
-      "content": "2026 yılı bitkisel üretim verileri ile üretici fiyat endeksleri karşılaştırıldığında tarım ekonomisindeki kritik denklem netleşti. Tahıl ve meyve üretimindeki yüksek artışa rağmen üreticinin eline geçen fiyatlar genel maliyet artışının altında kalırken; üretimi gerileyen kuru soğan ve sebze grubunda fiyatlar sert yükseldi."
     }
   ],
   "commoditiesByBorsa": {
