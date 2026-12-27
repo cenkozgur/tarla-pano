@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:48:23.538Z",
+  "updatedAt": "2026-12-27T14:50:34.581Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,22 @@
     }
   ],
   "news": [
+    {
+      "title": "Tapuda 50 dekar, gerçekte 36 dekar! ÇKS’de arazi bölümlendirme neden yapılıyor?",
+      "url": "https://www.tarimdanhaber.com/tapuda-50-dekar-gercekte-36-dekar-cksde-arazi-bolumlendirme-neden-yapiliyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-27",
+      "summary": "Çiftçi Kayıt Sistemi’nde (ÇKS) arazi bölümlendirme işlemi, özellikle hisseli arazilerde fiilen üretim yapılan alanın belirlenmesi açısından önem taşıyor. Tapuda kayıtlı arazi büyüklüğü ile ekilip biçilen alan arasında fark olması durumunda çiftçinin destekleme ödemesi nasıl hesaplanıyor? İşte 50 dek",
+      "content": "Çiftçi Kayıt Sistemi’nde (ÇKS) arazi bölümlendirme işlemi, özellikle hisseli arazilerde fiilen üretim yapılan alanın belirlenmesi açısından önem taşıyor. Tapuda kayıtlı arazi büyüklüğü ile ekilip biçilen alan arasında fark olması durumunda çiftçinin destekleme ödemesi nasıl hesaplanıyor? İşte 50 dekarlık hisseli bir tarla üzerinden arazi bölümlendirme uygulaması."
+    },
+    {
+      "title": "2027 çiftçi destekleme ödemeleri ne zaman yapılacak? Şubat ve Nisan ayları öne çıkıyor!",
+      "url": "https://www.tarimdanhaber.com/2027-ciftci-destekleme-odemeleri-ne-zaman-yapilacak-subat-ve-nisan-aylari-one-cikiyor",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-27",
+      "summary": "Çiftçilerin 2026 üretim yılına ilişkin tarımsal destekleme ödemelerini ne zaman alacağı merak konusu oldu. Ocak ayında destekleme icmallerinin askıya çıkarılması, Şubat ayında temel destek, Nisan ayında ise planlı üretim desteği ödemelerinin başlaması bekleniyor.",
+      "content": "Çiftçilerin 2026 üretim yılına ilişkin tarımsal destekleme ödemelerini ne zaman alacağı merak konusu oldu. Ocak ayında destekleme icmallerinin askıya çıkarılması, Şubat ayında temel destek, Nisan ayında ise planlı üretim desteği ödemelerinin başlaması bekleniyor."
+    },
     {
       "title": "Çiftçi 2027’de hangi ürüne ne kadar destek alacak? İşte ürün ürün ödeme tablosu!",
       "url": "https://www.tarimdanhaber.com/ciftci-2027de-hangi-urune-ne-kadar-destek-alacak-iste-urun-urun-odeme-tablosu",
@@ -83,24 +99,8 @@
       "url": "https://www.tarimdanhaber.com/sigir-kesim-fiyatlari",
       "source": "Tarımdan Haber",
       "date": "2026-12-25",
-      "summary": "Güncel et kesim fiyatları belli oldu. UKON’un 24 Aralık 2026 tarihli verilerine göre dana karkas kesim fiyatı 606,94 TL’ye, kuzu karkas kesim fiyatı 618,29 TL’ye yükseldi. Bursa’da kesim fiyatları değişmezken Ankara’da geriledi. İşte bölgelere göre güncel dana, kuzu, inek ve düve kesim fiyatları.",
-      "content": "Güncel et kesim fiyatları belli oldu. UKON’un 24 Aralık 2026 tarihli verilerine göre dana karkas kesim fiyatı 606,94 TL’ye, kuzu karkas kesim fiyatı 618,29 TL’ye yükseldi. Bursa’da kesim fiyatları değişmezken Ankara’da geriledi. İşte bölgelere göre güncel dana, kuzu, inek ve düve kesim fiyatları."
-    },
-    {
-      "title": "Meclis araştırması reddedildi, iki bakan lisanslı depoculuk için toplandı! Çalınan buğdaylarla ilgili yeni açıklama",
-      "url": "https://www.tarimdanhaber.com/meclis-arastirmasi-reddedildi-iki-bakan-lisansli-depoculuk-icin-toplandi-calinan-bugdaylarla-ilgili-yeni-aciklama",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-25",
-      "summary": "TMO’ya ait 18 bin 500 ton buğdayın lisanslı depolarda kaybolmasıyla ilgili Meclis araştırması talebinin reddedilmesinin ardından Tarım ve Orman Bakanı İbrahim Yumaklı, Ticaret Bakanı Ömer Bolat ve TOBB Başkanı Rifat Hisarcıklıoğlu bir araya geldi. Toplantının ardından yapılan ortak açıklamada sistem",
-      "content": "TMO’ya ait 18 bin 500 ton buğdayın lisanslı depolarda kaybolmasıyla ilgili Meclis araştırması talebinin reddedilmesinin ardından Tarım ve Orman Bakanı İbrahim Yumaklı, Ticaret Bakanı Ömer Bolat ve TOBB Başkanı Rifat Hisarcıklıoğlu bir araya geldi. Toplantının ardından yapılan ortak açıklamada sistemin güvenilirliğinin artırılmasına yönelik adımlar paylaşılırken, kaybolan buğdaylarla ilgili somut bilgi verilmedi."
-    },
-    {
-      "title": "Çiftçilere hafta sonu ÇKS kolaylığı: İl ve ilçe tarım müdürlükleri Cumartesi-Pazar açık olacak!",
-      "url": "https://www.tarimdanhaber.com/ciftcilere-hafta-sonu-cks-kolayligi-il-ve-ilce-tarim-mudurlukleri-cumartesi-pazar-acik-olacak",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-25",
-      "summary": "2027 üretim yılı Çiftçi Kayıt Sistemi (ÇKS) başvurularının tamamlanmasına sayılı günler kala üreticiler için önemli bir kolaylık sağlandı. Son başvuru tarihi olan 31 Aralık öncesinde yoğunluk yaşanmaması amacıyla 26 Aralık Cumartesi ve 27 Aralık Pazar günleri il ve ilçe tarım müdürlükleri ile ziraat",
-      "content": "2027 üretim yılı Çiftçi Kayıt Sistemi (ÇKS) başvurularının tamamlanmasına sayılı günler kala üreticiler için önemli bir kolaylık sağlandı. Son başvuru tarihi olan 31 Aralık öncesinde yoğunluk yaşanmaması amacıyla 26 Aralık Cumartesi ve 27 Aralık Pazar günleri il ve ilçe tarım müdürlükleri ile ziraat odaları mesai yapacak."
+      "summary": "Haftalık güncel et kesim fiyatları belli oldu. UKON’un 24 Aralık 2026 tarihli verilerine göre dana karkas kesim fiyatı 606,94 TL’ye, kuzu karkas kesim fiyatı 618,29 TL’ye yükseldi. Bursa’da kesim fiyatları değişmezken Ankara’da geriledi. İşte bölgelere göre güncel dana, kuzu, inek ve düve kesim fiya",
+      "content": "Haftalık güncel et kesim fiyatları belli oldu. UKON’un 24 Aralık 2026 tarihli verilerine göre dana karkas kesim fiyatı 606,94 TL’ye, kuzu karkas kesim fiyatı 618,29 TL’ye yükseldi. Bursa’da kesim fiyatları değişmezken Ankara’da geriledi. İşte bölgelere göre güncel dana, kuzu, inek ve düve kesim fiyatları."
     }
   ],
   "commoditiesByBorsa": {
