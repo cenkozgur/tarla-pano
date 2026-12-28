@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:08:30.648Z",
+  "updatedAt": "2026-12-28T02:52:01.853Z",
   "fx": [
     {
       "code": "USD",
@@ -38,6 +38,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Söküm maliyeti ikiye katlanan çiftçi pancar fiyatına zam istedi! TÜRKŞEKER ne cevap verdi?",
+      "url": "https://www.tarimdanhaber.com/sokum-maliyeti-ikiye-katlanan-ciftci-pancar-fiyatina-zam-istedi-turkseker-ne-cevap-verdi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-27",
+      "summary": "Aşırı yağışlar nedeniyle pancar söküm ücretinin dekar başına 2 bin 500 liradan 5 bin liraya çıktığını belirten çiftçi, TÜRKŞEKER'den pancar fiyatına zam yapılmasını istedi. Kurumun çiftçiye verdiği yanıtta ise artan söküm maliyetlerine ilişkin herhangi bir çözüm önerisi yer almadı.",
+      "content": "Aşırı yağışlar nedeniyle pancar söküm ücretinin dekar başına 2 bin 500 liradan 5 bin liraya çıktığını belirten çiftçi, TÜRKŞEKER'den pancar fiyatına zam yapılmasını istedi. Kurumun çiftçiye verdiği yanıtta ise artan söküm maliyetlerine ilişkin herhangi bir çözüm önerisi yer almadı."
+    },
     {
       "title": "Tarım Bakanlığı personeli çiftçiyi tarımdan nasıl soğutuyor? ÇKS üzerinden dikkat çeken örnek!",
       "url": "https://www.tarimdanhaber.com/tarim-bakanligi-personeli-ciftciyi-tarimdan-nasil-sogutuyor-cks-uzerinden-dikkat-ceken-ornek",
@@ -93,14 +101,6 @@
       "date": "2026-12-27",
       "summary": "Çiftçi Kayıt Sistemi’nde (ÇKS) arazi bölümlendirme işlemi, özellikle hisseli arazilerde fiilen üretim yapılan alanın belirlenmesi açısından önem taşıyor. Tapuda kayıtlı arazi büyüklüğü ile ekilip biçilen alan arasında fark olması durumunda çiftçinin destekleme ödemesi nasıl hesaplanıyor? İşte 50 dek",
       "content": "Çiftçi Kayıt Sistemi’nde (ÇKS) arazi bölümlendirme işlemi, özellikle hisseli arazilerde fiilen üretim yapılan alanın belirlenmesi açısından önem taşıyor. Tapuda kayıtlı arazi büyüklüğü ile ekilip biçilen alan arasında fark olması durumunda çiftçinin destekleme ödemesi nasıl hesaplanıyor? İşte 50 dekarlık hisseli bir tarla üzerinden arazi bölümlendirme uygulaması."
-    },
-    {
-      "title": "2027 çiftçi destekleme ödemeleri ne zaman yapılacak? Şubat ve Nisan ayları öne çıkıyor!",
-      "url": "https://www.tarimdanhaber.com/2027-ciftci-destekleme-odemeleri-ne-zaman-yapilacak-subat-ve-nisan-aylari-one-cikiyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-27",
-      "summary": "Çiftçilerin 2026 üretim yılına ilişkin tarımsal destekleme ödemelerini ne zaman alacağı merak konusu oldu. Ocak ayında destekleme icmallerinin askıya çıkarılması, Şubat ayında temel destek, Nisan ayında ise planlı üretim desteği ödemelerinin başlaması bekleniyor.",
-      "content": "Çiftçilerin 2026 üretim yılına ilişkin tarımsal destekleme ödemelerini ne zaman alacağı merak konusu oldu. Ocak ayında destekleme icmallerinin askıya çıkarılması, Şubat ayında temel destek, Nisan ayında ise planlı üretim desteği ödemelerinin başlaması bekleniyor."
     }
   ],
   "commoditiesByBorsa": {
@@ -305,5 +305,8 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
+  "errors": [
+    "fx: fetch failed"
+  ]
 }
