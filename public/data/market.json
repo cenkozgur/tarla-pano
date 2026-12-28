@@ -1,43 +1,59 @@
 {
-  "updatedAt": "2026-12-28T10:59:10.140Z",
+  "updatedAt": "2026-12-28T21:24:12.066Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.65,
-      "sell": 51.66,
-      "change": 0.07
+      "buy": 516418,
+      "sell": 516528,
+      "change": 0
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.22,
-      "sell": 55.24,
-      "change": -0.09
+      "buy": 551339,
+      "sell": 551476,
+      "change": 1
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5978.21,
-      "sell": 5979.17,
-      "change": -0.94
+      "buy": 597014,
+      "sell": 597117,
+      "change": 6
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9740,
-      "sell": 9866,
-      "change": -1.31
+      "buy": 9767,
+      "sell": 9895,
+      "change": 6
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 39960,
-      "sell": 40349,
-      "change": -1.27
+      "buy": 40118,
+      "sell": 40470,
+      "change": 6
     }
   ],
   "news": [
+    {
+      "title": "Hububat fiyatlarında yılın son haftası! Buğday yükseldi, arpa geriledi, mısırda 398 liralık artış",
+      "url": "https://www.tarimdanhaber.com/hububat-fiyatlarinda-yilin-son-haftasi-bugday-yukseldi-arpa-geriledi-misirda-398-liralik-artis",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-28",
+      "summary": "Ticaret borsalarında 25 Aralık itibarıyla ekmeklik buğdayın ortalama ton fiyatı 18 bin 239 liraya, makarnalık buğdayın fiyatı 18 bin 867 liraya çıktı. Önceki haftanın son işlem gününe göre en yüksek artış mısırda yaşanırken, arpa fiyatı geriledi. Haftalık ortalamalarda ise yulaf fiyatındaki artış di",
+      "content": "Ticaret borsalarında 25 Aralık itibarıyla ekmeklik buğdayın ortalama ton fiyatı 18 bin 239 liraya, makarnalık buğdayın fiyatı 18 bin 867 liraya çıktı. Önceki haftanın son işlem gününe göre en yüksek artış mısırda yaşanırken, arpa fiyatı geriledi. Haftalık ortalamalarda ise yulaf fiyatındaki artış dikkat çekti."
+    },
+    {
+      "title": "TÜRKŞEKER 200 sürekli işçi alacak! Başvurular başladı, işte son başvuru tarihi",
+      "url": "https://www.tarimdanhaber.com/turkseker-200-surekli-isci-alacak-basvurular-basladi-iste-son-basvuru-tarihi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-28",
+      "summary": "TÜRKŞEKER, şeker fabrikalarında istihdam edilmek üzere 200 sürekli işçi alımı yapacağını duyurdu. İŞKUR üzerinden başlayan başvurular 4 Ocak 2027 tarihine kadar devam edecek. Kura çekimi ise gerekli şartların oluşması halinde 25 Şubat 2027 tarihinde gerçekleştirilecek.",
+      "content": "TÜRKŞEKER, şeker fabrikalarında istihdam edilmek üzere 200 sürekli işçi alımı yapacağını duyurdu. İŞKUR üzerinden başlayan başvurular 4 Ocak 2027 tarihine kadar devam edecek. Kura çekimi ise gerekli şartların oluşması halinde 25 Şubat 2027 tarihinde gerçekleştirilecek."
+    },
     {
       "title": "Söküm maliyeti ikiye katlanan çiftçi pancar fiyatına zam istedi! TÜRKŞEKER ne cevap verdi?",
       "url": "https://www.tarimdanhaber.com/sokum-maliyeti-ikiye-katlanan-ciftci-pancar-fiyatina-zam-istedi-turkseker-ne-cevap-verdi",
@@ -85,22 +101,6 @@
       "date": "2026-12-27",
       "summary": "Tarım sektörünün en önemli meslek örgütleri olan ziraat odalarında seçim heyecanı başladı. 6964 sayılı Ziraat Odaları ve Ziraat Odaları Birliği Kanunu kapsamında bugün (27 Aralık Pazar) Türkiye genelindeki birçok ilçe ve mahalle muhtarlığında delege seçimleri gerçekleştirildi. Sabah saat 08.00’de ba",
       "content": "Tarım sektörünün en önemli meslek örgütleri olan ziraat odalarında seçim heyecanı başladı. 6964 sayılı Ziraat Odaları ve Ziraat Odaları Birliği Kanunu kapsamında bugün (27 Aralık Pazar) Türkiye genelindeki birçok ilçe ve mahalle muhtarlığında delege seçimleri gerçekleştirildi. Sabah saat 08.00’de başlayan oy kullanma işlemi saat 17.00’de sona erdi."
-    },
-    {
-      "title": "24 yıl sonra yapılan tarım sayımının sonuçları 29 Aralık’ta açıklanacak!",
-      "url": "https://www.tarimdanhaber.com/24-yil-sonra-yapilan-tarim-sayiminin-sonuclari-29-aralikta-aciklanacak",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-27",
-      "summary": "Türkiye’nin 2001’den bu yana ilk kez gerçekleştirdiği Genel Tarım Sayımı tamamlandı. Yaklaşık 4,2 milyon kişilik hedef kitlenin yüzde 96’sıyla görüşülürken, Türkiye’nin tarımsal yapısına ilişkin temel sonuçların 29 Aralık Salı günü açıklanması bekleniyor.",
-      "content": "Türkiye’nin 2001’den bu yana ilk kez gerçekleştirdiği Genel Tarım Sayımı tamamlandı. Yaklaşık 4,2 milyon kişilik hedef kitlenin yüzde 96’sıyla görüşülürken, Türkiye’nin tarımsal yapısına ilişkin temel sonuçların 29 Aralık Salı günü açıklanması bekleniyor."
-    },
-    {
-      "title": "Tapuda 50 dekar, gerçekte 36 dekar! ÇKS’de arazi bölümlendirme neden yapılıyor?",
-      "url": "https://www.tarimdanhaber.com/tapuda-50-dekar-gercekte-36-dekar-cksde-arazi-bolumlendirme-neden-yapiliyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-27",
-      "summary": "Çiftçi Kayıt Sistemi’nde (ÇKS) arazi bölümlendirme işlemi, özellikle hisseli arazilerde fiilen üretim yapılan alanın belirlenmesi açısından önem taşıyor. Tapuda kayıtlı arazi büyüklüğü ile ekilip biçilen alan arasında fark olması durumunda çiftçinin destekleme ödemesi nasıl hesaplanıyor? İşte 50 dek",
-      "content": "Çiftçi Kayıt Sistemi’nde (ÇKS) arazi bölümlendirme işlemi, özellikle hisseli arazilerde fiilen üretim yapılan alanın belirlenmesi açısından önem taşıyor. Tapuda kayıtlı arazi büyüklüğü ile ekilip biçilen alan arasında fark olması durumunda çiftçinin destekleme ödemesi nasıl hesaplanıyor? İşte 50 dekarlık hisseli bir tarla üzerinden arazi bölümlendirme uygulaması."
     }
   ],
   "commoditiesByBorsa": {
@@ -130,7 +130,7 @@
           "name": "Ayçiçeği (yağlık)",
           "unit": "₺/kg",
           "price": 32.39,
-          "change": -1.79,
+          "change": 0,
           "source": "Edirne TB",
           "date": "2026-12-28"
         },
@@ -240,7 +240,7 @@
       "name": "Ayçiçeği (yağlık)",
       "unit": "₺/kg",
       "price": 32.39,
-      "change": -1.79,
+      "change": 0,
       "source": "Edirne TB",
       "date": "2026-12-28"
     },
