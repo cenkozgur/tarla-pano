@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-28T02:52:01.853Z",
+  "updatedAt": "2026-12-28T10:59:10.140Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.63,
-      "sell": 51.65,
-      "change": 0.04
+      "buy": 51.65,
+      "sell": 51.66,
+      "change": 0.07
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.26,
-      "sell": 55.33,
-      "change": 0.03
+      "buy": 55.22,
+      "sell": 55.24,
+      "change": -0.09
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6035.91,
-      "sell": 6037.14,
-      "change": 0.02
+      "buy": 5978.21,
+      "sell": 5979.17,
+      "change": -0.94
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9842,
-      "sell": 9963,
-      "change": -0.34
+      "buy": 9740,
+      "sell": 9866,
+      "change": -1.31
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40379,
-      "sell": 40728,
-      "change": -0.34
+      "buy": 39960,
+      "sell": 40349,
+      "change": -1.27
     }
   ],
   "news": [
@@ -129,10 +129,10 @@
           "key": "aycicegi",
           "name": "Ayçiçeği (yağlık)",
           "unit": "₺/kg",
-          "price": 32.98,
-          "change": 0,
+          "price": 32.39,
+          "change": -1.79,
           "source": "Edirne TB",
-          "date": "2026-12-21"
+          "date": "2026-12-28"
         },
         {
           "key": "kanola",
@@ -239,10 +239,10 @@
       "key": "aycicegi",
       "name": "Ayçiçeği (yağlık)",
       "unit": "₺/kg",
-      "price": 32.98,
-      "change": 0,
+      "price": 32.39,
+      "change": -1.79,
       "source": "Edirne TB",
-      "date": "2026-12-21"
+      "date": "2026-12-28"
     },
     {
       "key": "kanola",
@@ -305,8 +305,5 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
-  "errors": [
-    "fx: fetch failed"
-  ]
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
 }
