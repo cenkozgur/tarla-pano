@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-12-28T21:24:12.066Z",
+  "updatedAt": "2026-12-29T03:54:35.270Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 516418,
-      "sell": 516528,
-      "change": 0
+      "buy": 51.66,
+      "sell": 51.68,
+      "change": 0.05
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 551339,
-      "sell": 551476,
-      "change": 1
+      "buy": 55.13,
+      "sell": 55.18,
+      "change": 0.04
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 597014,
-      "sell": 597117,
-      "change": 6
+      "buy": 6006.96,
+      "sell": 6007.76,
+      "change": 0.67
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9767,
-      "sell": 9895,
-      "change": 6
+      "buy": 9826,
+      "sell": 9956,
+      "change": 0.68
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40118,
-      "sell": 40470,
-      "change": 6
+      "buy": 40362,
+      "sell": 40717,
+      "change": 0.68
     }
   ],
   "news": [
+    {
+      "title": "TÜRKŞEKER, SGK bürokratlarına kadro yeri mi oldu? 14 şeker fabrikası kimlere emanet?",
+      "url": "https://www.tarimdanhaber.com/turkseker-sgk-burokratlarina-kadro-yeri-mi-oldu-14-seker-fabrikasi-kimlere-emanet",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-28",
+      "summary": "İki yılda 23,2 milyar lira zarar eden, 15,4 milyar lira finansman giderine katlanan TÜRKŞEKER’in yönetim kadrosu, liyakat tartışmasını gündeme getirdi. Genel müdürden genel müdür yardımcılarına kadar sosyal güvenlik ve çalışma bürokrasisinden gelen isimler dikkat çekerken, şeker üretimindeki görev d",
+      "content": "İki yılda 23,2 milyar lira zarar eden, 15,4 milyar lira finansman giderine katlanan TÜRKŞEKER’in yönetim kadrosu, liyakat tartışmasını gündeme getirdi. Genel müdürden genel müdür yardımcılarına kadar sosyal güvenlik ve çalışma bürokrasisinden gelen isimler dikkat çekerken, şeker üretimindeki görev dağılımı da çarpıcı bir tabloyu ortaya koyuyor."
+    },
     {
       "title": "Hububat fiyatlarında yılın son haftası! Buğday yükseldi, arpa geriledi, mısırda 398 liralık artış",
       "url": "https://www.tarimdanhaber.com/hububat-fiyatlarinda-yilin-son-haftasi-bugday-yukseldi-arpa-geriledi-misirda-398-liralik-artis",
@@ -93,14 +101,6 @@
       "date": "2026-12-27",
       "summary": "Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin, aracıları devreden çıkararak vatandaşlara uygun fiyatlı et sunduklarını açıkladı. Ancak etin tedarik kaynağı, belediyenin yaptığı yatırımın maliyeti ve mevcut piyasa fiyatlarına göre sağlanan avantaj, projenin ekonomik boyutunu gündeme getirdi.",
       "content": "Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin, aracıları devreden çıkararak vatandaşlara uygun fiyatlı et sunduklarını açıkladı. Ancak etin tedarik kaynağı, belediyenin yaptığı yatırımın maliyeti ve mevcut piyasa fiyatlarına göre sağlanan avantaj, projenin ekonomik boyutunu gündeme getirdi."
-    },
-    {
-      "title": "Çiftçi sandık başına gitti! Birçok ilçede Ziraat Odası delege seçimleri tamamlandı",
-      "url": "https://www.tarimdanhaber.com/ciftci-sandik-basina-gitti-bircok-ilcede-ziraat-odasi-delege-secimleri-tamamlandi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-27",
-      "summary": "Tarım sektörünün en önemli meslek örgütleri olan ziraat odalarında seçim heyecanı başladı. 6964 sayılı Ziraat Odaları ve Ziraat Odaları Birliği Kanunu kapsamında bugün (27 Aralık Pazar) Türkiye genelindeki birçok ilçe ve mahalle muhtarlığında delege seçimleri gerçekleştirildi. Sabah saat 08.00’de ba",
-      "content": "Tarım sektörünün en önemli meslek örgütleri olan ziraat odalarında seçim heyecanı başladı. 6964 sayılı Ziraat Odaları ve Ziraat Odaları Birliği Kanunu kapsamında bugün (27 Aralık Pazar) Türkiye genelindeki birçok ilçe ve mahalle muhtarlığında delege seçimleri gerçekleştirildi. Sabah saat 08.00’de başlayan oy kullanma işlemi saat 17.00’de sona erdi."
     }
   ],
   "commoditiesByBorsa": {
