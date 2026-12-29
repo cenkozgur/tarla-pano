@@ -1,106 +1,106 @@
 {
-  "updatedAt": "2026-12-29T12:06:35.252Z",
+  "updatedAt": "2026-12-29T19:59:14.553Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 516702,
-      "sell": 51685,
-      "change": 6
+      "buy": 51.67,
+      "sell": 51.68,
+      "change": 0.05
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 552157,
-      "sell": 552269,
-      "change": 16
+      "buy": 54.94,
+      "sell": 54.97,
+      "change": -0.32
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 596507,
-      "sell": 596585,
-      "change": -3
+      "buy": 5884.67,
+      "sell": 5885.55,
+      "change": -1.38
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9745,
-      "sell": 9852,
-      "change": -37
+      "buy": 9628,
+      "sell": 9755,
+      "change": -1.36
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40028,
-      "sell": 40295,
-      "change": -37
+      "buy": 39548,
+      "sell": 39898,
+      "change": -1.35
     }
   ],
   "news": [
     {
-      "title": "Kayseri Şeker’in üretim modeli Suriye’ye taşınıyor! Katar ile iş birliğinde yeni adım",
-      "url": "https://www.tarimdanhaber.com/kayseri-sekerin-uretim-modeli-suriyeye-tasiniyor-katar-ile-is-birliginde-yeni-adim",
+      "title": "Ankara Şeker Fabrikası’nda 3 gündür yük boşaltılamıyor! Kamyonculardan korna eylemi",
+      "url": "https://www.tarimdanhaber.com/ankara-seker-fabrikasinda-3-gundur-yuk-bosaltilamiyor-kamyonculardan-korna-eylemi",
       "source": "Tarımdan Haber",
       "date": "2026-12-29",
-      "summary": "Katar merkezli Baladna Grubu’nun Suriye’de hayata geçirmeyi planladığı şeker üretim projesinde Kayseri Şeker’in kooperatifçilik ve sözleşmeli pancar üretim modeli örnek alınacak. Kayseri Şeker Yönetim Kurulu, Doha’da imzalanan mutabakat metnini onaylayarak iş birliği sürecinin şirket tarafından yürü",
-      "content": "Katar merkezli Baladna Grubu’nun Suriye’de hayata geçirmeyi planladığı şeker üretim projesinde Kayseri Şeker’in kooperatifçilik ve sözleşmeli pancar üretim modeli örnek alınacak. Kayseri Şeker Yönetim Kurulu, Doha’da imzalanan mutabakat metnini onaylayarak iş birliği sürecinin şirket tarafından yürütülmesine karar verdi."
+      "summary": "Ankara Şeker Fabrikası’nda ürün alımı ve yük boşaltma işlemlerinin üç gündür durma noktasına gelmesi, nakliyeci esnafını ve üreticiyi isyan ettirdi. Uzun kuyruklar oluşturan kamyon şoförleri, yaşadıkları mağduriyeti korna çalarak protesto etti.",
+      "content": "Ankara Şeker Fabrikası’nda ürün alımı ve yük boşaltma işlemlerinin üç gündür durma noktasına gelmesi, nakliyeci esnafını ve üreticiyi isyan ettirdi. Uzun kuyruklar oluşturan kamyon şoförleri, yaşadıkları mağduriyeti korna çalarak protesto etti."
     },
     {
-      "title": "Konya’da yeniden şap endişesi! Mahallede hayvan satışı yasaklandı, pazar açık kalacak",
-      "url": "https://www.tarimdanhaber.com/konyada-yeniden-sap-endisesi-mahallede-hayvan-satisi-yasaklandi-pazar-acik-kalacak",
+      "title": "Çiftçiyi hedef alan gübre sahteciliği! Aksaray'da 26 ton sahte gübre ele geçirildi",
+      "url": "https://www.tarimdanhaber.com/ciftciyi-hedef-alan-gubre-sahteciligi-aksarayda-26-ton-sahte-gubre-ele-gecirildi",
       "source": "Tarımdan Haber",
       "date": "2026-12-29",
-      "summary": "Konya’nın Ilgın ilçesine bağlı Argıthanı Mahallesi’nde şap hastalığı tespit edilmesi üzerine hayvan satışları durduruldu. Hastalık nedeniyle 10 kilometrelik tedbir alanı belirlenirken Ilgın Bölge Hayvan Pazarı’nın faaliyetlerine devam edeceği bildirildi.",
-      "content": "Konya’nın Ilgın ilçesine bağlı Argıthanı Mahallesi’nde şap hastalığı tespit edilmesi üzerine hayvan satışları durduruldu. Hastalık nedeniyle 10 kilometrelik tedbir alanı belirlenirken Ilgın Bölge Hayvan Pazarı’nın faaliyetlerine devam edeceği bildirildi."
+      "summary": "Aksaray'ın Eskil ilçesinde gerçekleştirilen jandarma operasyonunda yaklaşık 3 milyon 250 bin TL değerinde 26 ton sahte ve tağşiş edilmiş gübreye el konuldu. Gübre satışı sırasında yakalanan bir şüpheli adliyeye sevk edildi.",
+      "content": "Aksaray'ın Eskil ilçesinde gerçekleştirilen jandarma operasyonunda yaklaşık 3 milyon 250 bin TL değerinde 26 ton sahte ve tağşiş edilmiş gübreye el konuldu. Gübre satışı sırasında yakalanan bir şüpheli adliyeye sevk edildi."
     },
     {
-      "title": "Tarımda bereket tablosunun diğer yüzü! 58 üründe 5,2 milyon tonluk üretim kaybı",
-      "url": "https://www.tarimdanhaber.com/tarimda-bereket-tablosunun-diger-yuzu-58-urunde-52-milyon-tonluk-uretim-kaybi",
+      "title": "Hayvancılık yapmak için yatırım yaptı, şimdi suya ulaşmak için hukuk mücadelesi veriyor!",
+      "url": "https://www.tarimdanhaber.com/hayvancilik-yapmak-icin-yatirim-yapti-simdi-suya-ulasmak-icin-hukuk-mucadelesi-veriyor",
       "source": "Tarımdan Haber",
       "date": "2026-12-29",
-      "summary": "CHP Niğde Milletvekili Ömer Fethi Gürer, TÜİK’in 2026 yılı bitkisel üretim verilerini 2024 yılıyla karşılaştırdı. 58 üründe üretimin gerilediğini belirten Gürer, 27 üründe ise iki yıl üst üste üretim kaybı yaşandığına dikkat çekti.",
-      "content": "CHP Niğde Milletvekili Ömer Fethi Gürer, TÜİK’in 2026 yılı bitkisel üretim verilerini 2024 yılıyla karşılaştırdı. 58 üründe üretimin gerilediğini belirten Gürer, 27 üründe ise iki yıl üst üste üretim kaybı yaşandığına dikkat çekti."
+      "summary": "Konya'nın Ereğli ilçesinde bütün yasal izinlerini alarak hayvancılık tesisi kuran bir işletme, beş yıldır şebeke suyuna ulaşamadığını bildirdi. Çevredeki kaçak yapılara su verildiğini, kendi tesisinden ise su bağlantısı için 2,4 milyon TL istendiğini ileri süren işletme, yaşadığı mağduriyeti yargıya",
+      "content": "Konya'nın Ereğli ilçesinde bütün yasal izinlerini alarak hayvancılık tesisi kuran bir işletme, beş yıldır şebeke suyuna ulaşamadığını bildirdi. Çevredeki kaçak yapılara su verildiğini, kendi tesisinden ise su bağlantısı için 2,4 milyon TL istendiğini ileri süren işletme, yaşadığı mağduriyeti yargıya taşıdı."
     },
     {
-      "title": "Dünyanın inanç haritası değişiyor! Artan nüfusun gıda ve su ihtiyacı nasıl karşılanacak?",
-      "url": "https://www.tarimdanhaber.com/dunyanin-inanc-haritasi-degisiyor-artan-nufusun-gida-ve-su-ihtiyaci-nasil-karsilanacak",
+      "title": "Traktör pazarı üç yılda yüzde 70 daraldı! Yeni kredi dönemi öncesi 3 kritik talep",
+      "url": "https://www.tarimdanhaber.com/traktor-pazari-uc-yilda-yuzde-70-daraldi-yeni-kredi-donemi-oncesi-3-kritik-talep",
       "source": "Tarımdan Haber",
       "date": "2026-12-29",
-      "summary": "2035 yılında Müslüman nüfusun Hristiyan nüfusunu geçerek dünyanın en kalabalık dini topluluğu haline gelmesi bekleniyor. Ergin Kahveci, küresel nüfus dengelerindeki değişimi tarım ve iklim krizi açısından değerlendirerek nüfusun en hızlı artacağı coğrafyalardaki gıda ve su güvenliği risklerine dikka",
-      "content": "2035 yılında Müslüman nüfusun Hristiyan nüfusunu geçerek dünyanın en kalabalık dini topluluğu haline gelmesi bekleniyor. Ergin Kahveci, küresel nüfus dengelerindeki değişimi tarım ve iklim krizi açısından değerlendirerek nüfusun en hızlı artacağı coğrafyalardaki gıda ve su güvenliği risklerine dikkat çekti."
+      "summary": "Türkiye'de yeni traktör tescilleri 2023'ün aynı dönemine göre yüzde 70,1 gerilerken, kayıtlı traktörlerin yaklaşık 650 bininin 40 yaş ve üzerinde olduğu açıklandı. Hazine faiz destekli tarımsal kredilere ilişkin mevcut kararın süresi 31 Aralık'ta dolarken TARMAKBİR, çiftçinin finansmana erişiminin k",
+      "content": "Türkiye'de yeni traktör tescilleri 2023'ün aynı dönemine göre yüzde 70,1 gerilerken, kayıtlı traktörlerin yaklaşık 650 bininin 40 yaş ve üzerinde olduğu açıklandı. Hazine faiz destekli tarımsal kredilere ilişkin mevcut kararın süresi 31 Aralık'ta dolarken TARMAKBİR, çiftçinin finansmana erişiminin kolaylaştırılması çağrısında bulundu."
     },
     {
-      "title": "TÜRKŞEKER, SGK bürokratlarına kadro yeri mi oldu? 14 şeker fabrikası kimlere emanet?",
-      "url": "https://www.tarimdanhaber.com/turkseker-sgk-burokratlarina-kadro-yeri-mi-oldu-14-seker-fabrikasi-kimlere-emanet",
+      "title": "Yeni süt sözleşmelerine itiraz! Yemini sütüyle ödeyen üretici ne yapacak?",
+      "url": "https://www.tarimdanhaber.com/yeni-sut-sozlesmelerine-itiraz-yemini-sutuyle-odeyen-uretici-ne-yapacak",
       "source": "Tarımdan Haber",
-      "date": "2026-12-28",
-      "summary": "İki yılda 23,2 milyar lira zarar eden, 15,4 milyar lira finansman giderine katlanan TÜRKŞEKER’in yönetim kadrosu, liyakat tartışmasını gündeme getirdi. Genel müdürden genel müdür yardımcılarına kadar sosyal güvenlik ve çalışma bürokrasisinden gelen isimler dikkat çekerken, şeker üretimindeki görev d",
-      "content": "İki yılda 23,2 milyar lira zarar eden, 15,4 milyar lira finansman giderine katlanan TÜRKŞEKER’in yönetim kadrosu, liyakat tartışmasını gündeme getirdi. Genel müdürden genel müdür yardımcılarına kadar sosyal güvenlik ve çalışma bürokrasisinden gelen isimler dikkat çekerken, şeker üretimindeki görev dağılımı da çarpıcı bir tabloyu ortaya koyuyor."
+      "date": "2026-12-29",
+      "summary": "20 Aralık'ta uygulamaya giren çiğ süt tip sözleşmelerine süt tedarikçisinden itiraz geldi. Manisa'nın Kula ilçesinde faaliyet gösteren Egeli Süt'ten Alaattin Ata Sönmez, yeni düzenlemenin küçük üreticileri ve süt tedarik işletmelerini zor durumda bırakacağını belirtti.",
+      "content": "20 Aralık'ta uygulamaya giren çiğ süt tip sözleşmelerine süt tedarikçisinden itiraz geldi. Manisa'nın Kula ilçesinde faaliyet gösteren Egeli Süt'ten Alaattin Ata Sönmez, yeni düzenlemenin küçük üreticileri ve süt tedarik işletmelerini zor durumda bırakacağını belirtti."
     },
     {
-      "title": "Hububat fiyatlarında yılın son haftası! Buğday yükseldi, arpa geriledi, mısırda 398 liralık artış",
-      "url": "https://www.tarimdanhaber.com/hububat-fiyatlarinda-yilin-son-haftasi-bugday-yukseldi-arpa-geriledi-misirda-398-liralik-artis",
+      "title": "Süt üreticileri dikkat! Ocak ayından önce sözleşme imzalayanların süt fiyatı ne olacak?",
+      "url": "https://www.tarimdanhaber.com/sut-ureticileri-dikkat-ocak-ayindan-once-sozlesme-imzalayanlarin-sut-fiyati-ne-olacak",
       "source": "Tarımdan Haber",
-      "date": "2026-12-28",
-      "summary": "Ticaret borsalarında 25 Aralık itibarıyla ekmeklik buğdayın ortalama ton fiyatı 18 bin 239 liraya, makarnalık buğdayın fiyatı 18 bin 867 liraya çıktı. Önceki haftanın son işlem gününe göre en yüksek artış mısırda yaşanırken, arpa fiyatı geriledi. Haftalık ortalamalarda ise yulaf fiyatındaki artış di",
-      "content": "Ticaret borsalarında 25 Aralık itibarıyla ekmeklik buğdayın ortalama ton fiyatı 18 bin 239 liraya, makarnalık buğdayın fiyatı 18 bin 867 liraya çıktı. Önceki haftanın son işlem gününe göre en yüksek artış mısırda yaşanırken, arpa fiyatı geriledi. Haftalık ortalamalarda ise yulaf fiyatındaki artış dikkat çekti."
+      "date": "2026-12-29",
+      "summary": "Ulusal Süt Konseyi’nin Ocak 2027’de çiğ süt tavsiye fiyatını yeniden belirleyecek olması, bu dönemde sözleşme imzalayan üreticilerin durumunu gündeme getirdi. Yeni tip sözleşmeler kapsamında mevcut süt fiyatları, Konseyin açıklayacağı fiyatın değişim oranına göre otomatik olarak güncellenecek.",
+      "content": "Ulusal Süt Konseyi’nin Ocak 2027’de çiğ süt tavsiye fiyatını yeniden belirleyecek olması, bu dönemde sözleşme imzalayan üreticilerin durumunu gündeme getirdi. Yeni tip sözleşmeler kapsamında mevcut süt fiyatları, Konseyin açıklayacağı fiyatın değişim oranına göre otomatik olarak güncellenecek."
     },
     {
-      "title": "TÜRKŞEKER 200 sürekli işçi alacak! Başvurular başladı, işte son başvuru tarihi",
-      "url": "https://www.tarimdanhaber.com/turkseker-200-surekli-isci-alacak-basvurular-basladi-iste-son-basvuru-tarihi",
+      "title": "Adam otu nedir, faydaları nelerdir? Zehirli adam otu hakkında bilinmesi gerekenler",
+      "url": "https://www.tarimdanhaber.com/adam-otu-nedir-faydalari-nelerdir-zehirli-adam-otu-hakkinda-bilinmesi-gerekenler",
       "source": "Tarımdan Haber",
-      "date": "2026-12-28",
-      "summary": "TÜRKŞEKER, şeker fabrikalarında istihdam edilmek üzere 200 sürekli işçi alımı yapacağını duyurdu. İŞKUR üzerinden başlayan başvurular 4 Ocak 2027 tarihine kadar devam edecek. Kura çekimi ise gerekli şartların oluşması halinde 25 Şubat 2027 tarihinde gerçekleştirilecek.",
-      "content": "TÜRKŞEKER, şeker fabrikalarında istihdam edilmek üzere 200 sürekli işçi alımı yapacağını duyurdu. İŞKUR üzerinden başlayan başvurular 4 Ocak 2027 tarihine kadar devam edecek. Kura çekimi ise gerekli şartların oluşması halinde 25 Şubat 2027 tarihinde gerçekleştirilecek."
+      "date": "2026-12-29",
+      "summary": "İnsana benzeyen kökleriyle dikkat çeken adam otu, halk arasında şifalı bitki olarak bilinse de ciddi zehirlenmelere yol açabilmektedir. Peki, adam otu nedir, nerede yetişir, faydaları hakkındaki iddialar doğru mu? İşte adam otunun özellikleri ve sağlık açısından taşıdığı riskler.",
+      "content": "İnsana benzeyen kökleriyle dikkat çeken adam otu, halk arasında şifalı bitki olarak bilinse de ciddi zehirlenmelere yol açabilmektedir. Peki, adam otu nedir, nerede yetişir, faydaları hakkındaki iddialar doğru mu? İşte adam otunun özellikleri ve sağlık açısından taşıdığı riskler."
     },
     {
-      "title": "Söküm maliyeti ikiye katlanan çiftçi pancar fiyatına zam istedi! TÜRKŞEKER ne cevap verdi?",
-      "url": "https://www.tarimdanhaber.com/sokum-maliyeti-ikiye-katlanan-ciftci-pancar-fiyatina-zam-istedi-turkseker-ne-cevap-verdi",
+      "title": "Resmi Gazete’de yayımlandı: Gıda ve su ambalajında kullanılan PET cips ithalatına gümrük muafiyeti!",
+      "url": "https://www.tarimdanhaber.com/resmi-gazetede-yayimlandi-gida-ve-su-ambalajinda-kullanilan-pet-cips-ithalatina-gumruk-muafiyeti",
       "source": "Tarımdan Haber",
-      "date": "2026-12-27",
-      "summary": "Aşırı yağışlar nedeniyle pancar söküm ücretinin dekar başına 2 bin 500 liradan 5 bin liraya çıktığını belirten çiftçi, TÜRKŞEKER'den pancar fiyatına zam yapılmasını istedi. Kurumun çiftçiye verdiği yanıtta ise artan söküm maliyetlerine ilişkin herhangi bir çözüm önerisi yer almadı.",
-      "content": "Aşırı yağışlar nedeniyle pancar söküm ücretinin dekar başına 2 bin 500 liradan 5 bin liraya çıktığını belirten çiftçi, TÜRKŞEKER'den pancar fiyatına zam yapılmasını istedi. Kurumun çiftçiye verdiği yanıtta ise artan söküm maliyetlerine ilişkin herhangi bir çözüm önerisi yer almadı."
+      "date": "2026-12-29",
+      "summary": "Ticaret Bakanlığı tarafından hazırlanan İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ, bugünkü (29 Aralık Salı) Resmî Gazete’de yayımlanarak yürürlüğe girdi. Düzenlemeyle birlikte özellikle içme suyu, süt ve gıda ambalaj sanayisinde hammadde olarak kullanılan 10 bin 926 ton polietilen",
+      "content": "Ticaret Bakanlığı tarafından hazırlanan İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ, bugünkü (29 Aralık Salı) Resmî Gazete’de yayımlanarak yürürlüğe girdi. Düzenlemeyle birlikte özellikle içme suyu, süt ve gıda ambalaj sanayisinde hammadde olarak kullanılan 10 bin 926 ton polietilen tereftalat (PET) cips ithalatı için ek mali yükümlülük muafiyeti tanımlandı."
     }
   ],
   "commoditiesByBorsa": {
