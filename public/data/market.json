@@ -1,43 +1,75 @@
 {
-  "updatedAt": "2026-12-29T03:54:35.270Z",
+  "updatedAt": "2026-12-29T12:06:35.252Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.66,
-      "sell": 51.68,
-      "change": 0.05
+      "buy": 516702,
+      "sell": 51685,
+      "change": 6
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.13,
-      "sell": 55.18,
-      "change": 0.04
+      "buy": 552157,
+      "sell": 552269,
+      "change": 16
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 6006.96,
-      "sell": 6007.76,
-      "change": 0.67
+      "buy": 596507,
+      "sell": 596585,
+      "change": -3
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9826,
-      "sell": 9956,
-      "change": 0.68
+      "buy": 9745,
+      "sell": 9852,
+      "change": -37
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 40362,
-      "sell": 40717,
-      "change": 0.68
+      "buy": 40028,
+      "sell": 40295,
+      "change": -37
     }
   ],
   "news": [
+    {
+      "title": "Kayseri Şeker’in üretim modeli Suriye’ye taşınıyor! Katar ile iş birliğinde yeni adım",
+      "url": "https://www.tarimdanhaber.com/kayseri-sekerin-uretim-modeli-suriyeye-tasiniyor-katar-ile-is-birliginde-yeni-adim",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-29",
+      "summary": "Katar merkezli Baladna Grubu’nun Suriye’de hayata geçirmeyi planladığı şeker üretim projesinde Kayseri Şeker’in kooperatifçilik ve sözleşmeli pancar üretim modeli örnek alınacak. Kayseri Şeker Yönetim Kurulu, Doha’da imzalanan mutabakat metnini onaylayarak iş birliği sürecinin şirket tarafından yürü",
+      "content": "Katar merkezli Baladna Grubu’nun Suriye’de hayata geçirmeyi planladığı şeker üretim projesinde Kayseri Şeker’in kooperatifçilik ve sözleşmeli pancar üretim modeli örnek alınacak. Kayseri Şeker Yönetim Kurulu, Doha’da imzalanan mutabakat metnini onaylayarak iş birliği sürecinin şirket tarafından yürütülmesine karar verdi."
+    },
+    {
+      "title": "Konya’da yeniden şap endişesi! Mahallede hayvan satışı yasaklandı, pazar açık kalacak",
+      "url": "https://www.tarimdanhaber.com/konyada-yeniden-sap-endisesi-mahallede-hayvan-satisi-yasaklandi-pazar-acik-kalacak",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-29",
+      "summary": "Konya’nın Ilgın ilçesine bağlı Argıthanı Mahallesi’nde şap hastalığı tespit edilmesi üzerine hayvan satışları durduruldu. Hastalık nedeniyle 10 kilometrelik tedbir alanı belirlenirken Ilgın Bölge Hayvan Pazarı’nın faaliyetlerine devam edeceği bildirildi.",
+      "content": "Konya’nın Ilgın ilçesine bağlı Argıthanı Mahallesi’nde şap hastalığı tespit edilmesi üzerine hayvan satışları durduruldu. Hastalık nedeniyle 10 kilometrelik tedbir alanı belirlenirken Ilgın Bölge Hayvan Pazarı’nın faaliyetlerine devam edeceği bildirildi."
+    },
+    {
+      "title": "Tarımda bereket tablosunun diğer yüzü! 58 üründe 5,2 milyon tonluk üretim kaybı",
+      "url": "https://www.tarimdanhaber.com/tarimda-bereket-tablosunun-diger-yuzu-58-urunde-52-milyon-tonluk-uretim-kaybi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-29",
+      "summary": "CHP Niğde Milletvekili Ömer Fethi Gürer, TÜİK’in 2026 yılı bitkisel üretim verilerini 2024 yılıyla karşılaştırdı. 58 üründe üretimin gerilediğini belirten Gürer, 27 üründe ise iki yıl üst üste üretim kaybı yaşandığına dikkat çekti.",
+      "content": "CHP Niğde Milletvekili Ömer Fethi Gürer, TÜİK’in 2026 yılı bitkisel üretim verilerini 2024 yılıyla karşılaştırdı. 58 üründe üretimin gerilediğini belirten Gürer, 27 üründe ise iki yıl üst üste üretim kaybı yaşandığına dikkat çekti."
+    },
+    {
+      "title": "Dünyanın inanç haritası değişiyor! Artan nüfusun gıda ve su ihtiyacı nasıl karşılanacak?",
+      "url": "https://www.tarimdanhaber.com/dunyanin-inanc-haritasi-degisiyor-artan-nufusun-gida-ve-su-ihtiyaci-nasil-karsilanacak",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-29",
+      "summary": "2035 yılında Müslüman nüfusun Hristiyan nüfusunu geçerek dünyanın en kalabalık dini topluluğu haline gelmesi bekleniyor. Ergin Kahveci, küresel nüfus dengelerindeki değişimi tarım ve iklim krizi açısından değerlendirerek nüfusun en hızlı artacağı coğrafyalardaki gıda ve su güvenliği risklerine dikka",
+      "content": "2035 yılında Müslüman nüfusun Hristiyan nüfusunu geçerek dünyanın en kalabalık dini topluluğu haline gelmesi bekleniyor. Ergin Kahveci, küresel nüfus dengelerindeki değişimi tarım ve iklim krizi açısından değerlendirerek nüfusun en hızlı artacağı coğrafyalardaki gıda ve su güvenliği risklerine dikkat çekti."
+    },
     {
       "title": "TÜRKŞEKER, SGK bürokratlarına kadro yeri mi oldu? 14 şeker fabrikası kimlere emanet?",
       "url": "https://www.tarimdanhaber.com/turkseker-sgk-burokratlarina-kadro-yeri-mi-oldu-14-seker-fabrikasi-kimlere-emanet",
@@ -69,38 +101,6 @@
       "date": "2026-12-27",
       "summary": "Aşırı yağışlar nedeniyle pancar söküm ücretinin dekar başına 2 bin 500 liradan 5 bin liraya çıktığını belirten çiftçi, TÜRKŞEKER'den pancar fiyatına zam yapılmasını istedi. Kurumun çiftçiye verdiği yanıtta ise artan söküm maliyetlerine ilişkin herhangi bir çözüm önerisi yer almadı.",
       "content": "Aşırı yağışlar nedeniyle pancar söküm ücretinin dekar başına 2 bin 500 liradan 5 bin liraya çıktığını belirten çiftçi, TÜRKŞEKER'den pancar fiyatına zam yapılmasını istedi. Kurumun çiftçiye verdiği yanıtta ise artan söküm maliyetlerine ilişkin herhangi bir çözüm önerisi yer almadı."
-    },
-    {
-      "title": "Tarım Bakanlığı personeli çiftçiyi tarımdan nasıl soğutuyor? ÇKS üzerinden dikkat çeken örnek!",
-      "url": "https://www.tarimdanhaber.com/tarim-bakanligi-personeli-ciftciyi-tarimdan-nasil-sogutuyor-cks-uzerinden-dikkat-ceken-ornek",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-27",
-      "summary": "Sosyal medyada tarımsal konulara ilişkin bilgilendirici paylaşımlarıyla tanınan Bekir Çelik, Tarım ve Orman Bakanlığının taşra teşkilatlarında bazı personelin çözüm odaklı olmayan yaklaşımının çiftçiyi üretimden soğuttuğuna dikkat çekti. Çelik, arazi toplulaştırması ve ÇKS işlemleri üzerinden verdiğ",
-      "content": "Sosyal medyada tarımsal konulara ilişkin bilgilendirici paylaşımlarıyla tanınan Bekir Çelik, Tarım ve Orman Bakanlığının taşra teşkilatlarında bazı personelin çözüm odaklı olmayan yaklaşımının çiftçiyi üretimden soğuttuğuna dikkat çekti. Çelik, arazi toplulaştırması ve ÇKS işlemleri üzerinden verdiği örnekle bürokratik mağduriyetlerin nasıl önlenebileceğini anlattı."
-    },
-    {
-      "title": "Zakkum çiçeği zehirli mi? Zakkum bitkisinin özellikleri, bakımı ve yetiştirilmesi",
-      "url": "https://www.tarimdanhaber.com/zakkum-cicegi-zehirli-mi-zakkum-bitkisinin-ozellikleri-bakimi-ve-yetistirilmesi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-27",
-      "summary": "Akdeniz ikliminin gözde süs bitkilerinden olan zakkum, renkli çiçekleri ve kuraklığa dayanıklılığıyla dikkat çekiyor. Ancak zehirli yapısı nedeniyle yetiştirilirken dikkat edilmesi gerekiyor. Peki, zakkum çiçeği bakımı nasıl yapılır, nasıl çoğaltılır ve insan sağlığı açısından hangi riskleri taşır?",
-      "content": "Akdeniz ikliminin gözde süs bitkilerinden olan zakkum, renkli çiçekleri ve kuraklığa dayanıklılığıyla dikkat çekiyor. Ancak zehirli yapısı nedeniyle yetiştirilirken dikkat edilmesi gerekiyor. Peki, zakkum çiçeği bakımı nasıl yapılır, nasıl çoğaltılır ve insan sağlığı açısından hangi riskleri taşır?"
-    },
-    {
-      "title": "Zamia (Zeze) çiçeği bakımı nasıl yapılır? Faydaları, sulama ve çoğaltma rehberi",
-      "url": "https://www.tarimdanhaber.com/zamia-zeze-cicegi-bakimi-nasil-yapilir-faydalari-sulama-ve-cogaltma-rehberi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-27",
-      "summary": "Parlak yeşil yaprakları ve susuzluğa karşı dayanıklılığıyla dikkat çeken Zamia (Zeze) çiçeği, ev ve ofislerde tercih edilen salon bitkileri arasında yer alıyor. Peki Zamia çiçeği nasıl sulanır, nerede yetiştirilir, nasıl çoğaltılır ve yaprakları neden sararır? İşte Zamia çiçeği hakkında merak edilen",
-      "content": "Parlak yeşil yaprakları ve susuzluğa karşı dayanıklılığıyla dikkat çeken Zamia (Zeze) çiçeği, ev ve ofislerde tercih edilen salon bitkileri arasında yer alıyor. Peki Zamia çiçeği nasıl sulanır, nerede yetiştirilir, nasıl çoğaltılır ve yaprakları neden sararır? İşte Zamia çiçeği hakkında merak edilenler…"
-    },
-    {
-      "title": "İthal etle sosyal belediyecilik mi? Gaziantep Büyükşehir Belediyesi eti nereden temin ediyor?",
-      "url": "https://www.tarimdanhaber.com/ithal-etle-sosyal-belediyecilik-mi-gaziantep-buyuksehir-belediyesi-eti-nereden-temin-ediyor",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-27",
-      "summary": "Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin, aracıları devreden çıkararak vatandaşlara uygun fiyatlı et sunduklarını açıkladı. Ancak etin tedarik kaynağı, belediyenin yaptığı yatırımın maliyeti ve mevcut piyasa fiyatlarına göre sağlanan avantaj, projenin ekonomik boyutunu gündeme getirdi.",
-      "content": "Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin, aracıları devreden çıkararak vatandaşlara uygun fiyatlı et sunduklarını açıkladı. Ancak etin tedarik kaynağı, belediyenin yaptığı yatırımın maliyeti ve mevcut piyasa fiyatlarına göre sağlanan avantaj, projenin ekonomik boyutunu gündeme getirdi."
     }
   ],
   "commoditiesByBorsa": {
