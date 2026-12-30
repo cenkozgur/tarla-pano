@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-29T19:59:14.553Z",
+  "updatedAt": "2026-12-30T01:14:25.793Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.67,
-      "sell": 51.68,
+      "buy": 51.69,
+      "sell": 51.71,
       "change": 0.05
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 54.94,
-      "sell": 54.97,
-      "change": -0.32
+      "buy": 55.07,
+      "sell": 55.13,
+      "change": 0.27
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5884.67,
-      "sell": 5885.55,
-      "change": -1.38
+      "buy": 5878.3,
+      "sell": 5879.36,
+      "change": -0.09
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9628,
-      "sell": 9755,
-      "change": -1.36
+      "buy": 9616,
+      "sell": 9745,
+      "change": -0.08
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 39548,
-      "sell": 39898,
-      "change": -1.35
+      "buy": 39501,
+      "sell": 39857,
+      "change": -0.08
     }
   ],
   "news": [
@@ -305,5 +305,8 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
+  "errors": [
+    "news: hiçbir haber kaynağı yanıt vermedi"
+  ]
 }
