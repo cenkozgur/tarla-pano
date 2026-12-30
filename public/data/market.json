@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T01:14:25.793Z",
+  "updatedAt": "2026-12-30T07:55:41.120Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.69,
+      "buy": 51.7,
       "sell": 51.71,
       "change": 0.05
     },
@@ -12,32 +12,40 @@
       "code": "EUR",
       "name": "Euro",
       "buy": 55.07,
-      "sell": 55.13,
-      "change": 0.27
+      "sell": 55.09,
+      "change": 0.23
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5878.3,
-      "sell": 5879.36,
-      "change": -0.09
+      "buy": 5917.12,
+      "sell": 5917.97,
+      "change": 0.57
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9616,
-      "sell": 9745,
-      "change": -0.08
+      "buy": 9672,
+      "sell": 9792,
+      "change": 0.4
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 39501,
-      "sell": 39857,
-      "change": -0.08
+      "buy": 39730,
+      "sell": 40036,
+      "change": 0.37
     }
   ],
   "news": [
+    {
+      "title": "Türkşeker'de C pancarı fiyatı krizi! Resmi açıklama yok, 1.650 TL iddiasına çiftçiden büyük tepki",
+      "url": "https://www.tarimdanhaber.com/turksekerde-c-pancari-fiyati-krizi-resmi-aciklama-yok-1650-tl-iddiasina-ciftciden-buyuk-tepki",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-29",
+      "summary": "Özel ve kooperatif şeker fabrikaları C pancarı alım fiyatlarını açıklarken Türkşeker'in sessizliği sürüyor. Pancar üreticilerinin sosyal medya gruplarında yayılan 2.150 ve 1.650 TL'lik kademeli alım fiyatları büyük tepki çekti. Eskişehir Pancar Ekicileri Kooperatifi Başkanı Halil Ünal da fiyatın rev",
+      "content": "Özel ve kooperatif şeker fabrikaları C pancarı alım fiyatlarını açıklarken Türkşeker'in sessizliği sürüyor. Pancar üreticilerinin sosyal medya gruplarında yayılan 2.150 ve 1.650 TL'lik kademeli alım fiyatları büyük tepki çekti. Eskişehir Pancar Ekicileri Kooperatifi Başkanı Halil Ünal da fiyatın revize edilmesini istedi."
+    },
     {
       "title": "Ankara Şeker Fabrikası’nda 3 gündür yük boşaltılamıyor! Kamyonculardan korna eylemi",
       "url": "https://www.tarimdanhaber.com/ankara-seker-fabrikasinda-3-gundur-yuk-bosaltilamiyor-kamyonculardan-korna-eylemi",
@@ -93,14 +101,6 @@
       "date": "2026-12-29",
       "summary": "İnsana benzeyen kökleriyle dikkat çeken adam otu, halk arasında şifalı bitki olarak bilinse de ciddi zehirlenmelere yol açabilmektedir. Peki, adam otu nedir, nerede yetişir, faydaları hakkındaki iddialar doğru mu? İşte adam otunun özellikleri ve sağlık açısından taşıdığı riskler.",
       "content": "İnsana benzeyen kökleriyle dikkat çeken adam otu, halk arasında şifalı bitki olarak bilinse de ciddi zehirlenmelere yol açabilmektedir. Peki, adam otu nedir, nerede yetişir, faydaları hakkındaki iddialar doğru mu? İşte adam otunun özellikleri ve sağlık açısından taşıdığı riskler."
-    },
-    {
-      "title": "Resmi Gazete’de yayımlandı: Gıda ve su ambalajında kullanılan PET cips ithalatına gümrük muafiyeti!",
-      "url": "https://www.tarimdanhaber.com/resmi-gazetede-yayimlandi-gida-ve-su-ambalajinda-kullanilan-pet-cips-ithalatina-gumruk-muafiyeti",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-29",
-      "summary": "Ticaret Bakanlığı tarafından hazırlanan İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ, bugünkü (29 Aralık Salı) Resmî Gazete’de yayımlanarak yürürlüğe girdi. Düzenlemeyle birlikte özellikle içme suyu, süt ve gıda ambalaj sanayisinde hammadde olarak kullanılan 10 bin 926 ton polietilen",
-      "content": "Ticaret Bakanlığı tarafından hazırlanan İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ, bugünkü (29 Aralık Salı) Resmî Gazete’de yayımlanarak yürürlüğe girdi. Düzenlemeyle birlikte özellikle içme suyu, süt ve gıda ambalaj sanayisinde hammadde olarak kullanılan 10 bin 926 ton polietilen tereftalat (PET) cips ithalatı için ek mali yükümlülük muafiyeti tanımlandı."
     }
   ],
   "commoditiesByBorsa": {
@@ -305,8 +305,5 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
-  "errors": [
-    "news: hiçbir haber kaynağı yanıt vermedi"
-  ]
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
 }
