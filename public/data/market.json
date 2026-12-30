@@ -1,43 +1,51 @@
 {
-  "updatedAt": "2026-12-30T15:53:13.467Z",
+  "updatedAt": "2026-12-30T21:54:22.504Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 51.7,
-      "sell": 51.71,
-      "change": 0.05
+      "buy": 517102,
+      "sell": 518204,
+      "change": 12
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.02,
-      "sell": 55.06,
-      "change": 0.16
+      "buy": 549055,
+      "sell": 550673,
+      "change": 11
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5881.74,
-      "sell": 5882.62,
-      "change": -0.03
+      "buy": 58671,
+      "sell": 5868,
+      "change": 22
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9605,
-      "sell": 9747,
-      "change": -0.06
+      "buy": 9579,
+      "sell": 9728,
+      "change": 26
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 39456,
-      "sell": 39852,
-      "change": -0.09
+      "buy": 39346,
+      "sell": 39774,
+      "change": 26
     }
   ],
   "news": [
+    {
+      "title": "TİGEM'de iki farklı mali tablo! Birinde 879 milyon TL kar, diğerinde 41 milyar TL zarar",
+      "url": "https://www.tarimdanhaber.com/tigemde-iki-farkli-mali-tablo-birinde-879-milyon-tl-kar-digerinde-41-milyar-tl-zarar",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-30",
+      "summary": "22. Dönem Diyarbakır Milletvekili Mesut Değer, Independent Türkçe için kaleme aldığı makalesinde TİGEM'in mali yapısını ve üretim performansını mercek altına aldı. TİGEM'in 2025 yılı yasal muhasebe kayıtlarında 879,8 milyon TL kar, uluslararası standartlara uygun mali tablolarında ise 41,384 milyar ",
+      "content": "22. Dönem Diyarbakır Milletvekili Mesut Değer, Independent Türkçe için kaleme aldığı makalesinde TİGEM'in mali yapısını ve üretim performansını mercek altına aldı. TİGEM'in 2025 yılı yasal muhasebe kayıtlarında 879,8 milyon TL kar, uluslararası standartlara uygun mali tablolarında ise 41,384 milyar TL zarar açıkladığına dikkat çeken Değer, kurumun son 10 yıllık üretim ve tohum tedarik verilerinin sorgulanması gerektiğini belirtti."
+    },
     {
       "title": "Türkşeker'de C pancarı fiyatı krizi! Resmi açıklama yok, 1.650 TL iddiasına çiftçiden büyük tepki",
       "url": "https://www.tarimdanhaber.com/turksekerde-c-pancari-fiyati-krizi-resmi-aciklama-yok-1650-tl-iddiasina-ciftciden-buyuk-tepki",
@@ -93,14 +101,6 @@
       "date": "2026-12-29",
       "summary": "Ulusal Süt Konseyi’nin Ocak 2027’de çiğ süt tavsiye fiyatını yeniden belirleyecek olması, bu dönemde sözleşme imzalayan üreticilerin durumunu gündeme getirdi. Yeni tip sözleşmeler kapsamında mevcut süt fiyatları, Konseyin açıklayacağı fiyatın değişim oranına göre otomatik olarak güncellenecek.",
       "content": "Ulusal Süt Konseyi’nin Ocak 2027’de çiğ süt tavsiye fiyatını yeniden belirleyecek olması, bu dönemde sözleşme imzalayan üreticilerin durumunu gündeme getirdi. Yeni tip sözleşmeler kapsamında mevcut süt fiyatları, Konseyin açıklayacağı fiyatın değişim oranına göre otomatik olarak güncellenecek."
-    },
-    {
-      "title": "Adam otu nedir, faydaları nelerdir? Zehirli adam otu hakkında bilinmesi gerekenler",
-      "url": "https://www.tarimdanhaber.com/adam-otu-nedir-faydalari-nelerdir-zehirli-adam-otu-hakkinda-bilinmesi-gerekenler",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-29",
-      "summary": "İnsana benzeyen kökleriyle dikkat çeken adam otu, halk arasında şifalı bitki olarak bilinse de ciddi zehirlenmelere yol açabilmektedir. Peki, adam otu nedir, nerede yetişir, faydaları hakkındaki iddialar doğru mu? İşte adam otunun özellikleri ve sağlık açısından taşıdığı riskler.",
-      "content": "İnsana benzeyen kökleriyle dikkat çeken adam otu, halk arasında şifalı bitki olarak bilinse de ciddi zehirlenmelere yol açabilmektedir. Peki, adam otu nedir, nerede yetişir, faydaları hakkındaki iddialar doğru mu? İşte adam otunun özellikleri ve sağlık açısından taşıdığı riskler."
     }
   ],
   "commoditiesByBorsa": {
@@ -305,5 +305,20 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
+  "errors": [
+    "borsa 5ED10: fetch failed",
+    "borsa 5KO10: fetch failed",
+    "borsa 5ES10: fetch failed",
+    "mazot ANKARA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot ISTANBUL: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot IZMIR: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot KONYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot ADANA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot BURSA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot ANTALYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot SAMSUN: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot TEKIRDAG: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "mazot CANAKKALE: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  ]
 }
