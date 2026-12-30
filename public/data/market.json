@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:55:41.120Z",
+  "updatedAt": "2026-12-30T15:53:13.467Z",
   "fx": [
     {
       "code": "USD",
@@ -11,30 +11,30 @@
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 55.07,
-      "sell": 55.09,
-      "change": 0.23
+      "buy": 55.02,
+      "sell": 55.06,
+      "change": 0.16
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5917.12,
-      "sell": 5917.97,
-      "change": 0.57
+      "buy": 5881.74,
+      "sell": 5882.62,
+      "change": -0.03
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9672,
-      "sell": 9792,
-      "change": 0.4
+      "buy": 9605,
+      "sell": 9747,
+      "change": -0.06
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 39730,
-      "sell": 40036,
-      "change": 0.37
+      "buy": 39456,
+      "sell": 39852,
+      "change": -0.09
     }
   ],
   "news": [
