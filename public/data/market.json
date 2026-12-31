@@ -1,43 +1,59 @@
 {
-  "updatedAt": "2026-12-31T02:18:22.850Z",
+  "updatedAt": "2026-12-31T09:33:06.289Z",
   "fx": [
     {
       "code": "USD",
       "name": "Dolar",
-      "buy": 518244,
-      "sell": 51847,
+      "buy": 518357,
+      "sell": 518395,
       "change": 26
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "buy": 549246,
-      "sell": 549603,
-      "change": 3
+      "buy": 549643,
+      "sell": 549791,
+      "change": 8
     },
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 589029,
-      "sell": 589107,
-      "change": 62
+      "buy": 594941,
+      "sell": 595045,
+      "change": 163
     },
     {
       "code": "CEYREKALTIN",
       "name": "Çeyrek Altın",
-      "buy": 9617,
-      "sell": 9764,
-      "change": 63
+      "buy": 9717,
+      "sell": 9826,
+      "change": 127
     },
     {
       "code": "CUMHURIYETALTINI",
       "name": "Cumhuriyet Altını",
-      "buy": 39502,
-      "sell": 39921,
-      "change": 63
+      "buy": 39915,
+      "sell": 40177,
+      "change": 128
     }
   ],
   "news": [
+    {
+      "title": "Kırsal kalkınma desteklerinde yeni dönem! 2029'a kadar yüzde 70'e varan hibe desteği",
+      "url": "https://www.tarimdanhaber.com/kirsal-kalkinma-desteklerinde-yeni-donem-2029a-kadar-yuzde-70e-varan-hibe-destegi",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-31",
+      "summary": "Kırsal kalkınma desteklerine ilişkin Cumhurbaşkanı Kararı Resmi Gazete'de yayımlandı. 2027-2029 dönemini kapsayan kararla yüzde 50 ile 70 arasında değişen hibe oranları korunurken, yatırım kapsamı genişletildi. Yeni dönemde uygulanacak proje üst limitleri ise Bakanlık tarafından belirlenecek.",
+      "content": "Kırsal kalkınma desteklerine ilişkin Cumhurbaşkanı Kararı Resmi Gazete'de yayımlandı. 2027-2029 dönemini kapsayan kararla yüzde 50 ile 70 arasında değişen hibe oranları korunurken, yatırım kapsamı genişletildi. Yeni dönemde uygulanacak proje üst limitleri ise Bakanlık tarafından belirlenecek."
+    },
+    {
+      "title": "2027 tarım kredilerinde limitler artırıldı, faiz destekleri budandı! İşte değişen şartlar",
+      "url": "https://www.tarimdanhaber.com/2027-tarim-kredilerinde-limitler-artirildi-faiz-destekleri-budandi-iste-degisen-sartlar",
+      "source": "Tarımdan Haber",
+      "date": "2026-12-31",
+      "summary": "Ziraat Bankası ve Tarım Kredi Kooperatiflerinin 2027-2029 döneminde kullandıracağı Hazine faiz destekli tarım kredilerine ilişkin Cumhurbaşkanı Kararı yayımlandı. Kredi limitleri birçok üretim alanında artırılırken yerli tohum üretimi, tarımsal elektrik, basınçlı sulama ve yenilenebilir enerji yatır",
+      "content": "Ziraat Bankası ve Tarım Kredi Kooperatiflerinin 2027-2029 döneminde kullandıracağı Hazine faiz destekli tarım kredilerine ilişkin Cumhurbaşkanı Kararı yayımlandı. Kredi limitleri birçok üretim alanında artırılırken yerli tohum üretimi, tarımsal elektrik, basınçlı sulama ve yenilenebilir enerji yatırımlarında faiz indirimleri düşürüldü. Kadın ve genç çiftçilere sağlanan ilave faiz indirimleri de azaltıldı."
+    },
     {
       "title": "TİGEM'de iki farklı mali tablo! Birinde 879 milyon TL kar, diğerinde 41 milyar TL zarar",
       "url": "https://www.tarimdanhaber.com/tigemde-iki-farkli-mali-tablo-birinde-879-milyon-tl-kar-digerinde-41-milyar-tl-zarar",
@@ -85,22 +101,6 @@
       "date": "2026-12-29",
       "summary": "Türkiye'de yeni traktör tescilleri 2023'ün aynı dönemine göre yüzde 70,1 gerilerken, kayıtlı traktörlerin yaklaşık 650 bininin 40 yaş ve üzerinde olduğu açıklandı. Hazine faiz destekli tarımsal kredilere ilişkin mevcut kararın süresi 31 Aralık'ta dolarken TARMAKBİR, çiftçinin finansmana erişiminin k",
       "content": "Türkiye'de yeni traktör tescilleri 2023'ün aynı dönemine göre yüzde 70,1 gerilerken, kayıtlı traktörlerin yaklaşık 650 bininin 40 yaş ve üzerinde olduğu açıklandı. Hazine faiz destekli tarımsal kredilere ilişkin mevcut kararın süresi 31 Aralık'ta dolarken TARMAKBİR, çiftçinin finansmana erişiminin kolaylaştırılması çağrısında bulundu."
-    },
-    {
-      "title": "Yeni süt sözleşmelerine itiraz! Yemini sütüyle ödeyen üretici ne yapacak?",
-      "url": "https://www.tarimdanhaber.com/yeni-sut-sozlesmelerine-itiraz-yemini-sutuyle-odeyen-uretici-ne-yapacak",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-29",
-      "summary": "20 Aralık'ta uygulamaya giren çiğ süt tip sözleşmelerine süt tedarikçisinden itiraz geldi. Manisa'nın Kula ilçesinde faaliyet gösteren Egeli Süt'ten Alaattin Ata Sönmez, yeni düzenlemenin küçük üreticileri ve süt tedarik işletmelerini zor durumda bırakacağını belirtti.",
-      "content": "20 Aralık'ta uygulamaya giren çiğ süt tip sözleşmelerine süt tedarikçisinden itiraz geldi. Manisa'nın Kula ilçesinde faaliyet gösteren Egeli Süt'ten Alaattin Ata Sönmez, yeni düzenlemenin küçük üreticileri ve süt tedarik işletmelerini zor durumda bırakacağını belirtti."
-    },
-    {
-      "title": "Süt üreticileri dikkat! Ocak ayından önce sözleşme imzalayanların süt fiyatı ne olacak?",
-      "url": "https://www.tarimdanhaber.com/sut-ureticileri-dikkat-ocak-ayindan-once-sozlesme-imzalayanlarin-sut-fiyati-ne-olacak",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-29",
-      "summary": "Ulusal Süt Konseyi’nin Ocak 2027’de çiğ süt tavsiye fiyatını yeniden belirleyecek olması, bu dönemde sözleşme imzalayan üreticilerin durumunu gündeme getirdi. Yeni tip sözleşmeler kapsamında mevcut süt fiyatları, Konseyin açıklayacağı fiyatın değişim oranına göre otomatik olarak güncellenecek.",
-      "content": "Ulusal Süt Konseyi’nin Ocak 2027’de çiğ süt tavsiye fiyatını yeniden belirleyecek olması, bu dönemde sözleşme imzalayan üreticilerin durumunu gündeme getirdi. Yeni tip sözleşmeler kapsamında mevcut süt fiyatları, Konseyin açıklayacağı fiyatın değişim oranına göre otomatik olarak güncellenecek."
     }
   ],
   "commoditiesByBorsa": {
@@ -129,10 +129,10 @@
           "key": "aycicegi",
           "name": "Ayçiçeği (yağlık)",
           "unit": "₺/kg",
-          "price": 32.39,
-          "change": 0,
+          "price": 32.72,
+          "change": 1.02,
           "source": "Edirne TB",
-          "date": "2026-12-28"
+          "date": "2026-12-31"
         },
         {
           "key": "kanola",
@@ -239,10 +239,10 @@
       "key": "aycicegi",
       "name": "Ayçiçeği (yağlık)",
       "unit": "₺/kg",
-      "price": 32.39,
-      "change": 0,
+      "price": 32.72,
+      "change": 1.02,
       "source": "Edirne TB",
-      "date": "2026-12-28"
+      "date": "2026-12-31"
     },
     {
       "key": "kanola",
@@ -254,24 +254,24 @@
     }
   ],
   "dieselByCity": {
-    "ANKARA": 90.3,
-    "ISTANBUL": 89.1,
-    "IZMIR": 90.5,
-    "KONYA": 91.4,
-    "ADANA": 91.1,
-    "BURSA": 90.21,
-    "ANTALYA": 91.6,
-    "SAMSUN": 90.9,
-    "TEKIRDAG": 90,
-    "CANAKKALE": 90.9
+    "ANKARA": 87.2,
+    "ISTANBUL": 86,
+    "IZMIR": 87.4,
+    "KONYA": 88.3,
+    "ADANA": 88,
+    "BURSA": 87.11,
+    "ANTALYA": 88.5,
+    "SAMSUN": 87.8,
+    "TEKIRDAG": 86.9,
+    "CANAKKALE": 87.8
   },
   "inputs": [
     {
       "key": "motorin",
       "name": "Motorin (mazot)",
       "unit": "₺/lt",
-      "price": 90.9,
-      "change": 0,
+      "price": 87.8,
+      "change": -3.41,
       "source": "CANAKKALE ort."
     },
     {
@@ -305,20 +305,5 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
-  "errors": [
-    "borsa 5ED10: fetch failed",
-    "borsa 5KO10: fetch failed",
-    "borsa 5ES10: fetch failed",
-    "mazot ANKARA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ISTANBUL: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot IZMIR: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot KONYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ADANA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot BURSA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot ANTALYA: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot SAMSUN: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot TEKIRDAG: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "mazot CANAKKALE: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  ]
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
 }
