@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:16:22.352Z",
+  "updatedAt": "2027-01-01T18:52:56.794Z",
   "fx": [
     {
       "code": "USD",
@@ -18,8 +18,8 @@
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5960.34,
-      "sell": 5963.83,
+      "buy": 5960.6,
+      "sell": 5963.8,
       "change": 0.21
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "news": [
+    {
+      "title": "Tavuk eti üreticileri üretimi durdurdu, Bakanlıktan açıklama geldi! Beyaz et arzında sıkıntı yaşanacak mı?",
+      "url": "https://www.tarimdanhaber.com/tavuk-eti-ureticileri-uretimi-durdurdu-bakanliktan-aciklama-geldi-beyaz-et-arzinda-sikinti-yasanacak-mi",
+      "source": "Tarımdan Haber",
+      "date": "2027-01-01",
+      "summary": "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin 1 Ocak 2027 itibarıyla üretimi durdurma açıklamasının ardından Tarım ve Orman Bakanlığı harekete geçti. Bakanlık, mevcut katılım düzeyi itibarıyla üretimi durdurma kararının beyaz et arz güvenliğini tehdit edecek boyutta olmadığını bildirirken",
+      "content": "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin 1 Ocak 2027 itibarıyla üretimi durdurma açıklamasının ardından Tarım ve Orman Bakanlığı harekete geçti. Bakanlık, mevcut katılım düzeyi itibarıyla üretimi durdurma kararının beyaz et arz güvenliğini tehdit edecek boyutta olmadığını bildirirken, gerekçesiz fiyat artışlarına karşı gerekli tedbirlerin alındığını açıkladı."
+    },
+    {
+      "title": "Tarım Bakanı Yumaklı'nın tohum müjdesi Hazine'ye takıldı: Kredi arttı, faiz indirimi yüzde 50'ye çekildi",
+      "url": "https://www.tarimdanhaber.com/tarim-bakani-yumaklinin-tohum-mujdesi-hazineye-takildi-kredi-artti-faiz-indirimi-yuzde-50ye-cekildi",
+      "source": "Tarımdan Haber",
+      "date": "2027-01-01",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, bir ay önce Asya Tohumculuk Kongresi'nde, yurt içi sertifikalı tohum üretiminde 80 milyon liralık yüzde 100 faiz indirimli kredi limitinin artırılacağını müjdelemişti. Yeni kararla limit 100 milyon liraya çıkarılırken standart faiz indiriminin yüzde 50'ye düşür",
+      "content": "Tarım ve Orman Bakanı İbrahim Yumaklı, bir ay önce Asya Tohumculuk Kongresi'nde, yurt içi sertifikalı tohum üretiminde 80 milyon liralık yüzde 100 faiz indirimli kredi limitinin artırılacağını müjdelemişti. Yeni kararla limit 100 milyon liraya çıkarılırken standart faiz indiriminin yüzde 50'ye düşürülmesi sektörde şaşkınlık karşılandı. Düzenleme, Hazine ile Tarım Bakanlığı arasındaki tarımsal finansman politikalarının uyumunu da tartışmaya açtı."
+    },
+    {
+      "title": "5 milyon çiftçinin örgütünde demokrasi sandığa sığmadı: 316 delegeyle 24 yıllık saltanat!",
+      "url": "https://www.tarimdanhaber.com/5-milyon-ciftcinin-orgutunde-demokrasi-sandiga-sigmadi-316-delegeyle-24-yillik-saltanat",
+      "source": "Tarımdan Haber",
+      "date": "2027-01-01",
+      "summary": "Türkiye’nin en büyük çiftçi meslek örgütü olan Türkiye Ziraat Odaları Birliği’nde (TZOB) seçim takvimi işlerken, gözler bir kez daha çok kademeli ve müdahaleye açık seçim sistemine çevrildi. 750’yi aşkın ziraat odasının bile tamamının temsil edilmediği Ankara’daki genel kurulda, 5 milyon çiftçinin k",
+      "content": "Türkiye’nin en büyük çiftçi meslek örgütü olan Türkiye Ziraat Odaları Birliği’nde (TZOB) seçim takvimi işlerken, gözler bir kez daha çok kademeli ve müdahaleye açık seçim sistemine çevrildi. 750’yi aşkın ziraat odasının bile tamamının temsil edilmediği Ankara’daki genel kurulda, 5 milyon çiftçinin kaderini sadece 316 üst kurul delegesi belirliyor. 2004’te kanuna eklenen tartışmalı madde ise muhalif odaların başında adeta \"Demokles’in Kılıcı\" gibi sallanıyor."
+    },
     {
       "title": "TMO'dan 2027'nin ilk hububat satış kararı! Arpa ve buğday kaç liradan satılacak?",
       "url": "https://www.tarimdanhaber.com/tmodan-2027nin-ilk-hububat-satis-karari-arpa-ve-bugday-kac-liradan-satilacak",
@@ -77,30 +101,6 @@
       "date": "2026-12-31",
       "summary": "Türkiye’nin en önemli hububat ticaret merkezlerinden Polatlı Ticaret Borsası’nda 2026 yılının son işlem günleri tamamlandı. Yıl sonu kapanış verilerine göre kırmızı ekmeklik buğdayda en yüksek fiyat 23 bin 950 TL/ton seviyesine ulaşırken, üreticiler bir yandan 2027’nin ilk iş haftasındaki piyasa açı",
       "content": "Türkiye’nin en önemli hububat ticaret merkezlerinden Polatlı Ticaret Borsası’nda 2026 yılının son işlem günleri tamamlandı. Yıl sonu kapanış verilerine göre kırmızı ekmeklik buğdayda en yüksek fiyat 23 bin 950 TL/ton seviyesine ulaşırken, üreticiler bir yandan 2027’nin ilk iş haftasındaki piyasa açılışını beklerken diğer yandan bugün (31 Aralık) mesai bitiminde sona erecek ÇKS kayıt işlemleri için yoğun mesai harcıyor."
-    },
-    {
-      "title": "Vergi ve SGK borcu olan çiftçiler dikkat! Yeni kredi kararında 500 bin TL detayı",
-      "url": "https://www.tarimdanhaber.com/vergi-ve-sgk-borcu-olan-ciftciler-dikkat-yeni-kredi-kararinda-500-bin-tl-detayi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-31",
-      "summary": "1 Ocak 2027 itibarıyla yürürlüğe girecek olan 2027-2029 dönemi tarımsal kredi kararının detayları netleşti. Düzenlemeye göre vadesi geçmiş vergi ve SGK prim borcu bulunan üreticilerin kullanacağı sübvansiyonlu krediden yapılacak otomatik kesinti tavanı yıllık 300 bin liradan 500 bin liraya yükseltil",
-      "content": "1 Ocak 2027 itibarıyla yürürlüğe girecek olan 2027-2029 dönemi tarımsal kredi kararının detayları netleşti. Düzenlemeye göre vadesi geçmiş vergi ve SGK prim borcu bulunan üreticilerin kullanacağı sübvansiyonlu krediden yapılacak otomatik kesinti tavanı yıllık 300 bin liradan 500 bin liraya yükseltilirken, kredi kapsamındaki varlıklar için TARSİM sigortası zorunlu tutuldu."
-    },
-    {
-      "title": "Türkşeker 3 özel fabrika için pancar ektirdi, 103 milyon TL zarar etti! UHM Tarım'a tahsis edilen kota yeniden gündemde",
-      "url": "https://www.tarimdanhaber.com/turkseker-3-ozel-fabrika-icin-pancar-ektirdi-103-milyon-tl-zarar-etti-uhm-tarima-tahsis-edilen-kota-yeniden-gundemde",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-31",
-      "summary": "Türkşeker'in dış bölge olarak tabir edilen Alpullu, Amasya ve Adapazarı şeker fabrikalarına pancar tedarikinden 2025 yılında 103 milyon 627 bin TL faaliyet zararı ettiği ortaya çıktı. Karapınar'da ağırlıklı olarak UHM Tarım üzerinden yürütülen pancar üretiminde şirkete ne kadar kota tahsis edildiği ",
-      "content": "Türkşeker'in dış bölge olarak tabir edilen Alpullu, Amasya ve Adapazarı şeker fabrikalarına pancar tedarikinden 2025 yılında 103 milyon 627 bin TL faaliyet zararı ettiği ortaya çıktı. Karapınar'da ağırlıklı olarak UHM Tarım üzerinden yürütülen pancar üretiminde şirkete ne kadar kota tahsis edildiği açıklanmazken, Sayıştay raporuna yansıyan zarar, kota tahsislerini yeniden gündeme getirdi."
-    },
-    {
-      "title": "Kırsal kalkınma desteklerinde yeni dönem! 2029'a kadar yüzde 70'e varan hibe desteği",
-      "url": "https://www.tarimdanhaber.com/kirsal-kalkinma-desteklerinde-yeni-donem-2029a-kadar-yuzde-70e-varan-hibe-destegi",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-31",
-      "summary": "Kırsal kalkınma desteklerine ilişkin Cumhurbaşkanı Kararı Resmi Gazete'de yayımlandı. 2027-2029 dönemini kapsayan kararla yüzde 50 ile 70 arasında değişen hibe oranları korunurken, yatırım kapsamı genişletildi. Yeni dönemde uygulanacak proje üst limitleri ise Bakanlık tarafından belirlenecek.",
-      "content": "Kırsal kalkınma desteklerine ilişkin Cumhurbaşkanı Kararı Resmi Gazete'de yayımlandı. 2027-2029 dönemini kapsayan kararla yüzde 50 ile 70 arasında değişen hibe oranları korunurken, yatırım kapsamı genişletildi. Yeni dönemde uygulanacak proje üst limitleri ise Bakanlık tarafından belirlenecek."
     }
   ],
   "commoditiesByBorsa": {
@@ -206,8 +206,5 @@
   "defaultBorsa": "5ED10",
   "defaultCity": "CANAKKALE",
   "note": "Fiyatlar TOBB ticaret borsasından (borsa seçilebilir). Kanola manuel (Trakya 2025).",
-  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık).",
-  "errors": [
-    "fx: fetch failed"
-  ]
+  "inputsNote": "Mazot: akaryakıt bayi fiyatı, günlük (şehir seçilebilir). Gübre: manuel (yaklaşık)."
 }
