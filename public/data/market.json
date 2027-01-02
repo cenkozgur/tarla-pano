@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:52:56.794Z",
+  "updatedAt": "2027-01-02T00:30:19.853Z",
   "fx": [
     {
       "code": "USD",
@@ -18,8 +18,8 @@
     {
       "code": "GRA",
       "name": "Gram Altın",
-      "buy": 5960.6,
-      "sell": 5963.8,
+      "buy": 5960.42,
+      "sell": 5963.99,
       "change": 0.21
     },
     {
@@ -38,6 +38,14 @@
     }
   ],
   "news": [
+    {
+      "title": "\"Birlikleri korumak hangi Bakanlığın görevi?” Bakanlığın beyaz et açıklamasına tepki",
+      "url": "https://www.tarimdanhaber.com/birlikleri-korumak-hangi-bakanligin-gorevi-bakanligin-beyaz-et-aciklamasina-tepki",
+      "source": "Tarımdan Haber",
+      "date": "2027-01-01",
+      "summary": "Tavuk eti üreticilerinin üretimi durdurma kararına karşı Tarım Bakanlığının yaptığı açıklamaya Tarım Politikaları Uzmanı Ergin Kahveci'den dikkat çeken bir tepki geldi. Bakanlığın, üretici birliğinin temsil gücünün düşüklüğünü gerekçe göstermesini eleştiren Kahveci, üretici örgütlerini güçlendirmekl",
+      "content": "Tavuk eti üreticilerinin üretimi durdurma kararına karşı Tarım Bakanlığının yaptığı açıklamaya Tarım Politikaları Uzmanı Ergin Kahveci'den dikkat çeken bir tepki geldi. Bakanlığın, üretici birliğinin temsil gücünün düşüklüğünü gerekçe göstermesini eleştiren Kahveci, üretici örgütlerini güçlendirmekle görevli Bakanlığın kendi kurumsal sorumluluğunu sorgulaması gerektiğini belirtti."
+    },
     {
       "title": "Tavuk eti üreticileri üretimi durdurdu, Bakanlıktan açıklama geldi! Beyaz et arzında sıkıntı yaşanacak mı?",
       "url": "https://www.tarimdanhaber.com/tavuk-eti-ureticileri-uretimi-durdurdu-bakanliktan-aciklama-geldi-beyaz-et-arzinda-sikinti-yasanacak-mi",
@@ -93,14 +101,6 @@
       "date": "2026-12-31",
       "summary": "Yeni tarım kredisi kararında kredi vadeleri ve tahsis kriterlerinin tamamen Ziraat Bankasına bırakıldığı, Hazine'nin ise devreden çıkarıldığı yönünde iddialar gündeme geldi. Eski ve yeni Cumhurbaşkanı kararları karşılaştırıldığında söz konusu hükmün yeni olmadığı görülürken, kredi üst limitlerinin h",
       "content": "Yeni tarım kredisi kararında kredi vadeleri ve tahsis kriterlerinin tamamen Ziraat Bankasına bırakıldığı, Hazine'nin ise devreden çıkarıldığı yönünde iddialar gündeme geldi. Eski ve yeni Cumhurbaşkanı kararları karşılaştırıldığında söz konusu hükmün yeni olmadığı görülürken, kredi üst limitlerinin her yıl otomatik olarak artırılmasına ilişkin düzenlemenin yeni kararda yer almaması dikkat çekti."
-    },
-    {
-      "title": "Buğday fiyatları 2027'ye nasıl giriyor? Polatlı'da dikkat çeken rakam",
-      "url": "https://www.tarimdanhaber.com/bugday-fiyatlari-2027ye-nasil-giriyor-polatlida-dikkat-ceken-rakam",
-      "source": "Tarımdan Haber",
-      "date": "2026-12-31",
-      "summary": "Türkiye’nin en önemli hububat ticaret merkezlerinden Polatlı Ticaret Borsası’nda 2026 yılının son işlem günleri tamamlandı. Yıl sonu kapanış verilerine göre kırmızı ekmeklik buğdayda en yüksek fiyat 23 bin 950 TL/ton seviyesine ulaşırken, üreticiler bir yandan 2027’nin ilk iş haftasındaki piyasa açı",
-      "content": "Türkiye’nin en önemli hububat ticaret merkezlerinden Polatlı Ticaret Borsası’nda 2026 yılının son işlem günleri tamamlandı. Yıl sonu kapanış verilerine göre kırmızı ekmeklik buğdayda en yüksek fiyat 23 bin 950 TL/ton seviyesine ulaşırken, üreticiler bir yandan 2027’nin ilk iş haftasındaki piyasa açılışını beklerken diğer yandan bugün (31 Aralık) mesai bitiminde sona erecek ÇKS kayıt işlemleri için yoğun mesai harcıyor."
     }
   ],
   "commoditiesByBorsa": {
